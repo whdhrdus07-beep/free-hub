@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:58:43.598735+09:00",
+ "updated": "2026-11-30T08:39:41.185338+09:00",
  "items": [
   {
    "id": "8f0881bdc688",
@@ -34,7 +34,7 @@
     "정가 $17.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -52,7 +52,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -70,7 +70,25 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-11-18T00:27:08.524278+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
+   "notified": false
+  },
+  {
+   "id": "f4a42c7d9e1e",
+   "category": "game",
+   "title": "OUTBREAK BREAKER (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-03T08:59:00+09:00",
+   "summary": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+   "image": "https://www.gamerpower.com/offers/1/6b0c6dc1bd9f4.jpg",
+   "tags": [
+    "PC",
+    "Itch.io",
+    "정가 $3.99"
+   ],
+   "first_seen": "2026-11-30T08:39:41.185338+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -87,7 +105,7 @@
     "정가 $3.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -104,7 +122,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-11-27T01:18:32.741230+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -121,7 +139,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-11-27T01:18:32.741230+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -139,7 +157,7 @@
     "정가 $3.99"
    ],
    "first_seen": "2026-11-27T10:27:31.646633+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -157,7 +175,7 @@
     "정가 $14.99"
    ],
    "first_seen": "2026-11-27T10:27:31.646633+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -175,7 +193,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -193,7 +211,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -211,7 +229,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -229,7 +247,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -247,7 +265,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -283,7 +301,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -301,7 +319,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -319,7 +337,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -336,7 +354,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -353,7 +371,7 @@
     "정가 $1.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -371,7 +389,7 @@
     "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -389,7 +407,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -407,7 +425,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   },
   {
@@ -553,7 +571,71 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-11-29T23:58:43.598735+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
+   "notified": false
+  },
+  {
+   "id": "533f2df89fc8",
+   "category": "design",
+   "title": "QR Master Pro - PHP Generator",
+   "url": "https://www.codester.com/items/58810/qr-master-pro-php-generator",
+   "source": "Codester",
+   "deadline": null,
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/058/58810/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-11-30T08:39:41.185338+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
+   "notified": false
+  },
+  {
+   "id": "5413d22e6d3c",
+   "category": "design",
+   "title": "Lockify - Stop Copycats WordPress Plugin",
+   "url": "https://www.codester.com/items/58743/lockify-stop-copycats-wordpress-plugin",
+   "source": "Codester",
+   "deadline": null,
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/058/58743/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-11-30T08:39:41.185338+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
+   "notified": false
+  },
+  {
+   "id": "8a5fc5b4a134",
+   "category": "design",
+   "title": "Appointment Reminder System - Python",
+   "url": "https://www.codester.com/items/58394/appointment-reminder-system-python",
+   "source": "Codester",
+   "deadline": null,
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/058/58394/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-11-30T08:39:41.185338+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
+   "notified": false
+  },
+  {
+   "id": "8bfdccf88e22",
+   "category": "design",
+   "title": "OmniAI Professional iOS ChatGPT GPT-5 Native App",
+   "url": "https://www.codester.com/items/57690/omniai-professional-ios-chatgpt-gpt-5-native-app",
+   "source": "Codester",
+   "deadline": null,
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/057/57690/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-11-30T08:39:41.185338+09:00",
+   "last_seen": "2026-11-30T08:39:41.185338+09:00",
    "notified": false
   }
  ]
