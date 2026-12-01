@@ -273,7 +273,9 @@
 
   function persistLocal() { store.set(K_LOCAL, state.items.filter((i) => i.checked).map((i) => i.row)); }
   function applyLocal() {
-    const ls = new Set(store.get(K_LOCAL, []));
+    const raw = store.get(K_LOCAL, null);
+    if (!Array.isArray(raw)) return; // 저장된 선택이 없으면 예시 데이터의 확인 표시를 그대로 둠
+    const ls = new Set(raw);
     for (const it of state.items) it.checked = ls.has(it.row);
   }
 
@@ -297,8 +299,10 @@
     const r = await fetch(u.toString(), { cache: "no-store", redirect: "follow" });
     if (!r.ok) throw new Error("HTTP" + r.status);
     const d = await r.json();
-    if (!d || d.ok !== true || !Array.isArray(d.items)) throw new Error((d && d.error) || "응답 형식이 달라요");
-    return { items: d.items.map(normalize), updated: d.updated || new Date().toISOString() };
+    const arr = Array.isArray(d) ? d : d && Array.isArray(d.items) ? d.items : null;
+    if (!arr) throw new Error((d && d.error) || "응답에 items 목록이 없어요");
+    if (d && d.ok === false) throw new Error(d.error || "스크립트가 오류를 돌려줬어요");
+    return { items: arr.map(normalize), updated: (d && d.updated) || new Date().toISOString() };
   }
 
   async function load() {
@@ -348,16 +352,10 @@
 
   async function post(payload) {
     if (!key()) { persistLocal(); return { ok: true, local: true }; }
-    try {
-      const r = await postBody(payload);
-      const d = await r.json();
-      if (!d || d.ok !== true) throw new Error((d && d.error) || "스크립트가 저장을 거절했어요");
-      return d;
-    } catch (e) {
-      // 응답을 못 읽어도 값은 이미 들어갔을 수 있어요. 한 번 더 보내 두고(같은 값이라 안전) 확인은 새로고침으로 해요.
-      try { await postBody(payload, "no-cors"); } catch {}
-      throw e;
-    }
+    const r = await postBody(payload);
+    const d = await r.json();
+    if (!d || d.ok !== true) throw new Error((d && d.error) || "스크립트가 저장을 거절했어요");
+    return d;
   }
 
   const byRow = () => new Map(state.items.map((i) => [i.row, i]));
@@ -376,10 +374,27 @@
       if (!quiet) toast(checked ? want.length + "개를 확인함으로 옮겼어요" : want.length + "개를 미확인으로 되돌렸어요");
       if (d && d.updated != null && d.updated !== want.length) toast("시트에는 " + d.updated + "개만 반영됐어요. 새로고침해서 확인해 주세요.", true);
     } catch (e) {
+      // 응답을 못 읽어도 값은 이미 들어갔을 수 있어요. 한 번 더 보내 두고(true/false 를 쓰는 거라 같은 값이면 안전),
+      // 시트를 다시 읽어 실제로 들어갔는지 확인해요.
+      try { await postBody({ action: "markChecked", rows: want, checked: checked, sheet: SHEET_TAB }, "no-cors"); } catch {}
+      const ok = await verify(rows, checked);
+      if (ok) { if (!quiet) toast(want.length + "개가 시트에 반영된 걸 확인했어요"); return; }
       for (const [r, was] of before) { const it = map.get(r); if (it && was != null) it.checked = was; }
       render();
-      toast("시트에 쓰지 못했어요. 연결 설정과 앱 액세스를 확인하고 다시 눌러 주세요.", true);
+      toast("시트에 쓰지 못했어요. 연결 설정과 웹 앱 액세스(모든 사용자)를 확인하고 다시 눌러 주세요.", true);
     }
+  }
+
+  // 쓰기 응답을 못 받았을 때: 실제로 시트에 들어갔는지 다시 읽어 확인해요.
+  async function verify(rows, checked) {
+    if (!key()) return true;
+    try {
+      const d = await fetchItems(key());
+      const map = new Map(d.items.map((i) => [i.row, i]));
+      const ok = rows.every((r) => { const it = map.get(r); return !it || it.checked === checked; });
+      if (ok) { state.items = d.items; state.updated = d.updated; store.set(K_CACHE, { items: d.items, updated: d.updated }); render(); }
+      return ok;
+    } catch { return false; }
   }
 
   // 지금 탭/카테고리/검색에 걸린 목록 (정렬 포함)
@@ -581,7 +596,7 @@
       const d = await fetchItems(v);
       toast("연결됐어요. " + d.items.length + "건을 읽었어요");
     } catch (e) {
-      toast("연결하지 못했어요. 액세스가 모든 사용자인지, 배포 후 나온 주소인지 확인해 주세요.", true);
+      toast("연결하지 못했어요. 액세스가 모든 사용자인지, 배포 후 나온 주소인지 확인해 주세요." + (e && e.message ? " (" + e.message + ")" : ""), true);
     }
   });
 
