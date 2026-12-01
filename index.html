@@ -27,7 +27,10 @@
   .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
   a { color: inherit; }
 
-  .top { padding: 28px 0 8px; }
+  .top { padding: 24px 0 8px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .tab { padding: 5px 12px; font: 600 13px var(--body); text-decoration: none; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; }
+  .tab[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   h1 { margin: 0; font: 400 34px/1.1 var(--display); letter-spacing: -0.01em; }
   .meta { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
   .notice { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--yellow); background: var(--surface); font-size: 13px; }
@@ -91,6 +94,10 @@
 <body>
 <div class="wrap">
   <header class="top">
+    <nav class="nav" aria-label="페이지">
+      <a class="tab" href="./" aria-current="page">무료 정보 허브</a>
+      <a class="tab" href="archive.html">한정무료 아카이브</a>
+    </nav>
     <h1>무료 정보 허브</h1>
     <p id="meta" class="meta"></p>
     <p id="notice" class="notice" hidden></p>

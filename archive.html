@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한정무료 아카이브</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #E8EDF1; --surface: #FFFFFF; --ink: #16202E; --muted: #5B6A79;
+    --line: #CBD4DC; --red: #D0313A; --on-red: #FFFFFF; --yellow: #FFD84A;
+    --on-yellow: #16202E; --teal: #137A78; --focus: #1B5FD1;
+    --display: "Black Han Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121A24; --surface: #1A2431; --ink: #E8EEF4; --muted: #95A5B5;
+      --line: #2C3A4A; --red: #FF6B70; --on-red: #16202E; --teal: #4CC3BF; --focus: #7FB0FF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.55 var(--body); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+  a { color: inherit; }
+
+  /* 상단 */
+  .top { padding: 24px 0 6px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .tab { padding: 5px 12px; font: 600 13px var(--body); text-decoration: none; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; }
+  .tab[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .headline { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  h1 { margin: 0; font: 400 34px/1.1 var(--display); letter-spacing: -0.01em; }
+  .meta { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .btn { padding: 6px 12px; font: 600 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+  .btn:hover { border-color: var(--ink); }
+  .btn.primary { color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .btn.ghost { background: transparent; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .notice { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--yellow); background: var(--surface); font-size: 13px; }
+  .notice.warn { border-left-color: var(--red); }
+  .notice .x { float: right; margin-left: 8px; padding: 0 4px; font-size: 15px; line-height: 1; color: var(--muted); background: none; border: 0; cursor: pointer; }
+
+  /* 도구줄 */
+  .bar { position: sticky; top: 0; z-index: 3; margin-top: 14px; padding: 10px 0 8px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .tabs { display: flex; gap: 6px; margin-bottom: 8px; }
+  .seg { flex: 0 0 auto; padding: 7px 14px; font: 600 14px var(--body); color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  .seg[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .seg .n { margin-left: 6px; font-weight: 400; opacity: .7; }
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; }
+  .chip { flex: none; padding: 5px 12px; font: 600 13px var(--body); color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .chip .n { margin-left: 4px; font-weight: 400; opacity: .7; }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font-size: 13px; }
+  .tools input[type=search] { flex: 1 1 200px; min-width: 0; padding: 7px 10px; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+  .tools select { padding: 7px 10px; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+  .bulk { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .bulk .hint { color: var(--muted); font-size: 12px; }
+  .selinfo { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 12px; color: var(--muted); }
+  .selinfo a { color: var(--teal); }
+
+  /* 목록 */
+  main { margin-top: 8px; }
+  .daygroup { margin-top: 22px; }
+  .daygroup > h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; font: 400 20px var(--display); }
+  .count { color: var(--muted); font: 600 12px var(--body); }
+  .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .item { display: grid; grid-template-columns: 22px 1fr auto; gap: 4px 10px; align-items: start; padding: 11px 12px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--cat, var(--line)); border-radius: 8px; }
+  .item.on { opacity: .55; }
+  .item .pick { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--teal); cursor: pointer; }
+  .item .main { min-width: 0; }
+  .item .title { display: inline-block; font-weight: 600; font-size: 15px; line-height: 1.4; color: var(--ink); text-decoration: none; word-break: break-word; }
+  .item .title:hover { text-decoration: underline; text-decoration-color: var(--teal); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .flags { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 6px 0 0; }
+  .flag { padding: 1px 7px; font-size: 11px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; white-space: nowrap; }
+  .flag.cat { font-weight: 600; color: var(--cat, var(--ink)); border-color: var(--cat, var(--line)); }
+  .flag.file { color: var(--teal); border-color: var(--teal); }
+  .flag.checked { color: var(--on-red); background: var(--red); border-color: var(--red); font-weight: 600; }
+  .line { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+  .line .k { color: var(--ink); font-weight: 600; }
+  .item .acts { display: flex; flex-direction: column; gap: 6px; align-items: stretch; min-width: 84px; }
+  .item .acts .btn { padding: 5px 9px; font-size: 12px; white-space: nowrap; }
+  .empty { margin: 44px 0; color: var(--muted); text-align: center; }
+  .empty b { display: block; margin-bottom: 6px; color: var(--ink); font: 400 20px var(--display); }
+  footer { padding: 34px 0 48px; color: var(--muted); font-size: 12px; }
+  footer code { padding: 1px 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font-size: 11px; }
+
+  /* 설정 창 */
+  dialog { width: min(520px, calc(100% - 32px)); padding: 0; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  dialog::backdrop { background: rgba(10, 16, 24, .55); }
+  .dlg { padding: 18px 18px 16px; }
+  .dlg h2 { margin: 0 0 4px; font: 400 22px var(--display); }
+  .dlg p { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+  .dlg label { display: block; margin: 0 0 4px; font-size: 12px; font-weight: 600; }
+  .dlg input[type=url] { width: 100%; padding: 8px 10px; font: 13px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+  .dlg ol { margin: 12px 0 0; padding-left: 18px; font-size: 12px; color: var(--muted); }
+  .dlg ol li { margin: 3px 0; }
+  .dlg .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .dlg .grow { flex: 1; }
+  .toast { position: fixed; left: 50%; bottom: 18px; z-index: 9; max-width: min(560px, calc(100% - 24px)); transform: translateX(-50%); padding: 10px 14px; font-size: 13px; color: var(--on-red); background: var(--ink); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.28); }
+  .toast.bad { background: var(--red); }
+  @media (max-width: 600px) {
+    h1 { font-size: 27px; }
+    .item { grid-template-columns: 20px 1fr; padding: 10px; }
+    .item .acts { grid-column: 2; flex-direction: row; min-width: 0; }
+    .item .acts .btn { flex: 1; }
+    .seg { padding: 6px 10px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <nav class="nav" aria-label="페이지">
+      <a class="tab" href="./">무료 정보 허브</a>
+      <a class="tab" href="archive.html" aria-current="page">한정무료 아카이브</a>
+    </nav>
+    <div class="headline">
+      <div>
+        <h1>한정무료 아카이브</h1>
+        <p id="meta" class="meta"></p>
+      </div>
+      <button id="settings" class="btn ghost" type="button">시트 연결</button>
+    </div>
+    <p id="notice" class="notice" hidden></p>
+  </header>
+
+  <div class="bar">
+    <div class="tabs" role="group" aria-label="보기">
+      <button class="seg" type="button" data-tab="todo" aria-pressed="true">미확인<span class="n" id="n-todo">0</span></button>
+      <button class="seg" type="button" data-tab="archive" aria-pressed="false">아카이브<span class="n" id="n-arch">0</span></button>
+      <button class="seg" type="button" data-tab="all" aria-pressed="false">전체<span class="n" id="n-all">0</span></button>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="카테고리"></div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="이름, 카테고리, 라이선스, 비고 검색" aria-label="검색">
+      <select id="sort" aria-label="정렬">
+        <option value="new">최신 발견순</option>
+        <option value="old">오래된 발견순</option>
+        <option value="sheet">시트 순서</option>
+      </select>
+      <button id="reload" class="btn" type="button">새로고침</button>
+    </div>
+    <div class="bulk">
+      <button id="openSel" class="btn" type="button">열기</button>
+      <button id="markSel" class="btn primary" type="button">확인함</button>
+      <button id="unmarkSel" class="btn" type="button">미확인으로</button>
+      <span class="hint" id="bulkhint"></span>
+    </div>
+    <div class="selinfo">
+      <label><input type="checkbox" id="pickAll"> 지금 보이는 항목 전부 선택</label>
+      <span id="selcount">선택 없음</span>
+      <a href="#" id="copyLinks" role="button">링크 복사</a>
+    </div>
+  </div>
+
+  <main id="list"></main>
+  <footer>
+    확인 상태는 시트 <code>시트1</code>의 H열(확인여부)에 저장돼요. 확인함을 누르면 이 화면에서 사라지고 아카이브 탭으로 옮겨져요.
+  </footer>
+</div>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlg" id="dlgForm">
+    <h2>시트 연결</h2>
+    <p>한정무료 리소스 아카이브 시트를 읽고 확인 상태를 쓰는 Apps Script 웹 앱 주소를 넣어 주세요.</p>
+    <label for="url">웹 앱 주소 (/exec)</label>
+    <input id="url" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec">
+    <ol>
+      <li>시트에서 확장 프로그램 &gt; Apps Script를 열어요.</li>
+      <li>저장소의 <code>apps_script/archive.gs</code> 내용을 그대로 붙여 넣고 저장해요.</li>
+      <li>배포 &gt; 새 배포 &gt; 웹 앱, 실행 계정은 나, 액세스는 모든 사용자로 배포해요.</li>
+      <li>나온 웹 앱 주소를 위에 붙여 넣으면 끝이에요.</li>
+    </ol>
+    <div class="row">
+      <button id="testBtn" class="btn" type="button">연결 확인</button>
+      <span class="grow"></span>
+      <button id="clearBtn" class="btn ghost" type="button">주소 지우기</button>
+      <button id="saveBtn" class="btn primary" type="button">저장</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(() => {
+  // 여기에 /exec 주소를 넣어 두면 설정 없이도 바로 열려요. 비워 두면 화면 오른쪽 위 시트 연결에서 넣은 주소를 써요.
+  const ARCHIVE_SCRIPT_URL = "";
+  const SHEET_TAB = "시트1";
+  const K_URL = "fih.arc.url", K_CACHE = "fih.arc.cache", K_LOCAL = "fih.arc.local";
+  // 카테고리별 왼쪽 띠 색. 목록에 없는 카테고리는 순서대로 돌려 써요.
+  const PALETTE = ["#137A78", "#1B5FD1", "#B4472C", "#7A4BA8", "#C08A15", "#2F6F45", "#A83247", "#37698F"];
+  const COLOR_FIX = [
+    [/폰트|서체/, "#137A78"], [/3D|에셋|스케치업|모델/, "#1B5FD1"], [/브러시|클튜|오토액션/, "#7A4BA8"],
+    [/해외 ?마켓|Creative|Envato|Fab/, "#B4472C"], [/웹툰|일러스트|패턴|소재/, "#C08A15"],
+    [/프로그램|툴|AI/, "#2F6F45"],
+  ];
+
+  const $ = (s) => document.querySelector(s);
+  const store = {
+    get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+    del(k) { try { localStorage.removeItem(k); } catch {} },
+  };
+
+  const state = {
+    items: [], updated: null, demo: false, offline: false,
+    tab: "todo", cat: "all", q: "", sort: "new",
+    url: (store.get(K_URL, "") || "").trim(),
+    pick: new Set(),
+  };
+
+  function h(tag, attrs = {}, ...kids) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v === false || v == null) continue;
+      if (k === "class") el.className = v;
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    for (const kid of kids.flat()) {
+      if (kid == null || kid === false) continue;
+      el.append(kid && kid.nodeType ? kid : document.createTextNode(String(kid)));
+    }
+    return el;
+  }
+  const safeUrl = (u) => (/^https?:\/\/\S+$/i.test(String(u || "").trim()) ? String(u).trim() : null);
+  const key = () => (state.url || ARCHIVE_SCRIPT_URL || "").trim();
+
+  let toastTimer = null;
+  function toast(msg, bad) {
+    let el = $(".toast");
+    if (!el) { el = h("div", { class: "toast", role: "status", "aria-live": "polite" }); document.body.append(el); }
+    el.textContent = msg;
+    el.className = "toast" + (bad ? " bad" : "");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.remove(), 5200);
+  }
+  function notice(msg, bad) {
+    const n = $("#notice");
+    if (!msg) { n.hidden = true; n.replaceChildren(); return; }
+    n.hidden = false;
+    n.className = "notice" + (bad ? " warn" : "");
+    n.replaceChildren(document.createTextNode(msg), h("button", { class: "x", type: "button", "aria-label": "안내 닫기", onclick: () => notice("") }, "×"));
+  }
+
+  function colorOf(cat) {
+    for (const [re, c] of COLOR_FIX) if (re.test(cat)) return c;
+    let s = 0;
+    for (const ch of cat) s = (s * 31 + ch.codePointAt(0)) % 9973;
+    return PALETTE[s % PALETTE.length];
+  }
+  const catOf = (it) => (it.category || "기타").trim() || "기타";
+
+  // 시트의 한 줄을 화면용 객체로. row 는 시트 행 번호(헤더가 1행이라 데이터는 2행부터).
+  function normalize(raw, i) {
+    const row = Number(raw.row) || i + 2;
+    return {
+      row,
+      date: String(raw.date || raw["발견일"] || "").trim(),
+      category: String(raw.category || raw["카테고리"] || "").trim(),
+      title: String(raw.title || raw["리소스명"] || "").trim() || "(이름 없음)",
+      license: String(raw.license || raw["라이선스 · 조건"] || raw["라이선스"] || "").trim(),
+      format: String(raw.format || raw["파일/형태"] || raw["파일형태"] || "").trim(),
+      link: String(raw.link || raw["링크"] || "").trim(),
+      note: String(raw.note || raw["비고"] || "").trim(),
+      checked: raw.checked === true || raw.checked === "확인" || raw.checked === "TRUE",
+    };
+  }
+
+  function persistLocal() { store.set(K_LOCAL, state.items.filter((i) => i.checked).map((i) => i.row)); }
+  function applyLocal() {
+    const ls = new Set(store.get(K_LOCAL, []));
+    for (const it of state.items) it.checked = ls.has(it.row);
+  }
+
+  function demoItems() {
+    const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+    const S = (row, date, category, title, license, format, link, note, checked) =>
+      ({ row, date, category, title, license, format, link, note, checked: !!checked });
+    return [
+      S(2, d(1), "폰트", "[예시] NINGILSH-trendy 영문 폰트", "비상업·상업 가능, 수정 자유", "영문 폰트", "https://www.postype.com/", "기간한정 무료 배포"),
+      S(3, d(1), "3D/소재", "[예시] 3D 마법진 무료 소재", "BOOTH 발매 기념 기간한정 무료", "3D 마법진 소재", "https://x.com/", "X 배포"),
+      S(4, d(2), "브러시/클튜", "[예시] 보로 브러시 세트", "CLIP STUDIO ASSETS", "펜·소재집", "https://assets.clip-studio.com/", "클립스튜디오 소재"),
+      S(5, d(2), "해외 마켓 (Creative Market)", "[예시] Christmas Grand Hotel Clipart", "주간 무료, 상업 가능", "PNG·EPS", "https://creativemarket.com/", "이번 주 무료"),
+      S(6, d(3), "AI/자작 프로그램", "[예시] HCL 올인원 캘린더", "기간한정 무료", "EXE (Windows)", "https://example.com/", "바이브코딩 제작"),
+      S(7, d(4), "3D/스케치업 (서울시)", "[예시] 서울 명소 3D 디지털 애셋 13종", "공공누리 출처 표시", "SKP", "https://example.com/", "서울시 배포", true),
+    ];
+  }
+
+  async function fetchItems(target) {
+    const u = new URL(target);
+    u.searchParams.set("t", String(Date.now()));
+    const r = await fetch(u.toString(), { cache: "no-store", redirect: "follow" });
+    if (!r.ok) throw new Error("HTTP" + r.status);
+    const d = await r.json();
+    if (!d || d.ok !== true || !Array.isArray(d.items)) throw new Error((d && d.error) || "응답 형식이 달라요");
+    return { items: d.items.map(normalize), updated: d.updated || new Date().toISOString() };
+  }
+
+  async function load() {
+    const url = key();
+    state.offline = false;
+    if (!url) {
+      const cached = store.get(K_CACHE, null);
+      if (cached && Array.isArray(cached.items) && cached.items.length) {
+        state.items = cached.items.map(normalize); state.updated = cached.updated; state.demo = false;
+        notice("저장해 둔 목록을 보여주는 중이에요. 시트 연결을 하면 최신 내용으로 바뀌어요.");
+      } else {
+        state.items = demoItems(); state.updated = null; state.demo = true;
+        notice("아직 시트에 연결하지 않아 예시 데이터를 보여주는 중이에요. 오른쪽 위 시트 연결을 눌러 Apps Script 주소를 넣어 주세요.");
+      }
+      applyLocal();
+      render();
+      return;
+    }
+    try {
+      const d = await fetchItems(url);
+      state.items = d.items; state.updated = d.updated; state.demo = false;
+      store.set(K_CACHE, { items: d.items, updated: d.updated });
+      notice("");
+    } catch (e) {
+      const cached = store.get(K_CACHE, null);
+      if (cached && Array.isArray(cached.items) && cached.items.length) {
+        state.items = cached.items.map(normalize); state.updated = cached.updated;
+        notice("지금은 시트를 못 읽어서 마지막으로 받아 둔 목록을 보여줘요. 새로고침을 다시 눌러 보세요.", true);
+      } else {
+        state.items = []; state.updated = null;
+        notice("시트를 읽지 못했어요. 주소가 맞는지, 웹 앱 액세스가 모든 사용자인지 확인해 주세요. " + (e && e.message ? "(" + e.message + ")" : ""), true);
+      }
+      render();
+    }
+  }
+
+  // Apps Script 는 Content-Type 이 text/plain 이면 CORS 사전 요청 없이 POST 를 받아요.
+  function postBody(payload, mode) {
+    return fetch(key(), {
+      method: "POST",
+      mode: mode || "cors",
+      body: JSON.stringify(payload),
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      redirect: "follow",
+    });
+  }
+
+  async function post(payload) {
+    if (!key()) { persistLocal(); return { ok: true, local: true }; }
+    try {
+      const r = await postBody(payload);
+      const d = await r.json();
+      if (!d || d.ok !== true) throw new Error((d && d.error) || "스크립트가 저장을 거절했어요");
+      return d;
+    } catch (e) {
+      // 응답을 못 읽어도 값은 이미 들어갔을 수 있어요. 한 번 더 보내 두고(같은 값이라 안전) 확인은 새로고침으로 해요.
+      try { await postBody(payload, "no-cors"); } catch {}
+      throw e;
+    }
+  }
+
+  const byRow = () => new Map(state.items.map((i) => [i.row, i]));
+
+  async function setChecked(rows, checked, quiet) {
+    const want = rows.filter((r) => Number.isFinite(r));
+    if (!want.length) return;
+    const map = byRow();
+    const before = want.map((r) => [r, map.get(r) ? map.get(r).checked : null]);
+    for (const r of want) { const it = map.get(r); if (it) it.checked = checked; }
+    if (!key()) persistLocal();
+    state.pick.clear();
+    render();
+    try {
+      const d = await post({ action: "markChecked", rows: want, checked, sheet: SHEET_TAB });
+      if (!quiet) toast(checked ? want.length + "개를 확인함으로 옮겼어요" : want.length + "개를 미확인으로 되돌렸어요");
+      if (d && d.updated != null && d.updated !== want.length) toast("시트에는 " + d.updated + "개만 반영됐어요. 새로고침해서 확인해 주세요.", true);
+    } catch (e) {
+      for (const [r, was] of before) { const it = map.get(r); if (it && was != null) it.checked = was; }
+      render();
+      toast("시트에 쓰지 못했어요. 연결 설정과 앱 액세스를 확인하고 다시 눌러 주세요.", true);
+    }
+  }
+
+  // 지금 탭/카테고리/검색에 걸린 목록 (정렬 포함)
+  function filtered(ignoreTab) {
+    const q = state.q.trim().toLowerCase();
+    const rows = state.items.filter((it) => {
+      if (!ignoreTab && state.tab === "todo" && it.checked) return false;
+      if (!ignoreTab && state.tab === "archive" && !it.checked) return false;
+      if (state.cat !== "all" && catOf(it) !== state.cat) return false;
+      if (q) {
+        const hay = [it.title, it.category, it.license, it.format, it.note, it.date].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    const cmp = (a, b) => {
+      if (state.sort === "sheet") return a.row - b.row;
+      const da = (a.date || "") + String(1e6 - a.row), db = (b.date || "") + String(1e6 - b.row);
+      return state.sort === "old" ? da.localeCompare(db) : db.localeCompare(da);
+    };
+    return rows.sort(cmp);
+  }
+
+  function target() {
+    if (state.pick.size) return state.items.filter((i) => state.pick.has(i.row));
+    return filtered();
+  }
+
+  function openMany(list) {
+    const urls = [...new Set(list.map((i) => safeUrl(i.link)).filter(Boolean))];
+    if (!urls.length) { toast("열 링크가 없어요", true); return; }
+    let opened = 0;
+    for (const u of urls) {
+      let w = null;
+      try { w = window.open(u, "_blank"); } catch {}
+      if (w) { try { w.opener = null; } catch {} opened++; }
+    }
+    if (opened === 0) {
+      toast("브라우저가 새 탭을 막았어요. 주소창 오른쪽의 팝업 차단을 허용한 뒤 다시 눌러 주세요. 링크 복사로도 열 수 있어요.", true);
+    } else if (opened < urls.length) {
+      toast("팝업 차단 때문에 " + urls.length + "개 중 " + opened + "개만 열렸어요. 이 사이트의 팝업을 허용하고 다시 눌러 주세요.", true);
+    } else {
+      toast(urls.length + "개를 새 탭으로 열었어요");
+    }
+  }
+
+  async function copyLinks() {
+    const urls = [...new Set(target().map((i) => safeUrl(i.link)).filter(Boolean))];
+    if (!urls.length) { toast("복사할 링크가 없어요", true); return; }
+    const text = urls.join("\n");
+    try {
+      await navigator.clipboard.writeText(text);
+      toast(urls.length + "개 링크를 복사했어요");
+    } catch {
+      const ta = h("textarea", { style: "position:fixed;opacity:0" }, text);
+      document.body.append(ta); ta.select();
+      try { document.execCommand("copy"); toast(urls.length + "개 링크를 복사했어요"); }
+      catch { toast("복사가 안 됐어요. 항목을 하나씩 열어 주세요.", true); }
+      ta.remove();
+    }
+  }
+
+  function card(it, idx) {
+    const url = safeUrl(it.link);
+    const picked = state.pick.has(it.row);
+    const color = colorOf(catOf(it));
+    return h("li", { class: "item" + (it.checked ? " on" : ""), style: "--cat:" + color },
+      h("input", { class: "pick", type: "checkbox", checked: picked, "aria-label": "선택: " + it.title, onchange: (e) => {
+        e.target.checked ? state.pick.add(it.row) : state.pick.delete(it.row);
+        render(false);
+      } }),
+      h("div", { class: "main" },
+        url ? h("a", { class: "title", href: url, target: "_blank", rel: "noopener noreferrer" }, it.title)
+            : h("span", { class: "title" }, it.title),
+        h("div", { class: "flags" },
+          h("span", { class: "flag cat" }, catOf(it)),
+          it.date ? h("span", { class: "flag" }, it.date) : null,
+          it.format ? h("span", { class: "flag file" }, it.format) : null,
+          it.checked ? h("span", { class: "flag checked" }, "확인") : null),
+        it.license ? h("p", { class: "line" }, h("span", { class: "k" }, "라이선스 "), it.license) : null,
+        it.note ? h("p", { class: "line" }, h("span", { class: "k" }, "비고 "), it.note) : null),
+      h("div", { class: "acts" },
+        url ? h("a", { class: "btn", href: url, target: "_blank", rel: "noopener noreferrer" }, "열기") : null,
+        h("button", { class: "btn" + (it.checked ? "" : " primary"), type: "button", onclick: () => setChecked([it.row], !it.checked) },
+          it.checked ? "되돌리기" : "확인함")));
+  }
+
+  function render(rebuild = true) {
+    const all = state.items;
+    const todo = all.filter((i) => !i.checked).length;
+    const done = all.length - todo;
+    $("#n-todo").textContent = todo;
+    $("#n-arch").textContent = done;
+    $("#n-all").textContent = all.length;
+    for (const b of document.querySelectorAll(".seg")) b.setAttribute("aria-pressed", String(b.dataset.tab === state.tab));
+
+    // 카테고리 칩: 지금 탭 안의 항목 기준
+    const pool = all.filter((i) => (state.tab === "todo" ? !i.checked : state.tab === "archive" ? i.checked : true));
+    const cats = [...new Set(pool.map(catOf))].sort((a, b) => a.localeCompare(b, "ko"));
+    if (state.cat !== "all" && !cats.includes(state.cat)) state.cat = "all";
+    const chip = (k, name, n) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.cat === k), onclick: () => { state.cat = k; render(); } },
+      name, h("span", { class: "n" }, n));
+    $("#chips").replaceChildren(chip("all", "전체", pool.length), ...cats.map((c) => chip(c, c, pool.filter((i) => catOf(i) === c).length)));
+
+    const list = filtered();
+    const main = $("#list");
+    main.replaceChildren();
+    if (!list.length) {
+      main.append(h("div", { class: "empty" },
+        h("b", {}, state.tab === "todo" ? "미확인 항목이 없어요" : state.tab === "archive" ? "아직 아카이브가 비어 있어요" : "항목이 없어요"),
+        h("span", {}, state.tab === "todo" ? "모두 확인했어요. 새 리소스가 올라오면 여기에 쌓여요." : "조건을 바꿔 보거나 시트를 새로고침해 보세요.")));
+    } else {
+      // 발견일로 묶어서 보여줘요 (정렬이 시트 순서면 묶지 않음)
+      if (state.sort === "sheet") {
+        main.append(h("ul", { class: "list" }, list.map(card)));
+      } else {
+        const groups = new Map();
+        for (const it of list) {
+          const k = it.date || "날짜 없음";
+          if (!groups.has(k)) groups.set(k, []);
+          groups.get(k).push(it);
+        }
+        for (const [day, items] of groups) {
+          main.append(h("section", { class: "daygroup" },
+            h("h2", {}, day, h("span", { class: "count" }, items.length + "건")),
+            h("ul", { class: "list" }, items.map(card))));
+        }
+      }
+    }
+
+    const when = state.updated ? new Date(state.updated).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" }) : "-";
+    const meta = $("#meta");
+    meta.replaceChildren(
+      state.demo ? "예시 데이터" : "마지막 불러옴 " + when,
+      " · 미확인 " + todo + "건 · 아카이브 " + done + "건 · 모두 " + all.length + "건",
+      state.demo ? "" : h("span", {}, " · "), state.demo ? "" : h("a", { href: "https://docs.google.com/spreadsheets/d/1iEG9fWRiv1Uc3Vv2Gaxqb0ZbTVnFoU6b20ze62sWdGk/edit", target: "_blank", rel: "noopener noreferrer", style: "color:var(--teal);font-weight:600" }, "시트 열기"));
+
+    // 일괄 버튼은 선택이 있으면 선택, 없으면 지금 걸러진 목록을 대상으로 해요
+    const t = target();
+    const pickMode = state.pick.size > 0;
+    const label = (pickMode ? "선택 " : "지금 목록 ") + t.length + "개";
+    $("#openSel").textContent = label + " 열기";
+    $("#markSel").textContent = label + " 확인함";
+    $("#unmarkSel").textContent = label + " 미확인";
+    $("#openSel").disabled = !t.length;
+    $("#markSel").disabled = !t.length || !t.some((i) => !i.checked);
+    $("#unmarkSel").disabled = !t.length || !t.some((i) => i.checked);
+    $("#unmarkSel").hidden = state.tab === "todo";
+    $("#bulkhint").textContent = pickMode ? "체크한 항목에 적용돼요" : "체크하지 않으면 지금 보이는 목록 전체에 적용돼요";
+    $("#selcount").textContent = pickMode ? state.pick.size + "개 선택됨" : "선택 없음";
+    $("#pickAll").checked = list.length > 0 && list.every((i) => state.pick.has(i.row));
+  }
+
+  document.querySelectorAll(".seg").forEach((b) => b.addEventListener("click", () => {
+    state.tab = b.dataset.tab; state.pick.clear(); render();
+  }));
+  $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  $("#reload").addEventListener("click", () => { toast("시트를 다시 읽는 중이에요"); load(); });
+  $("#openSel").addEventListener("click", () => openMany(target()));
+  $("#markSel").addEventListener("click", () => {
+    const rows = target().filter((i) => !i.checked).map((i) => i.row);
+    setChecked(rows, true);
+  });
+  $("#unmarkSel").addEventListener("click", () => {
+    const rows = target().filter((i) => i.checked).map((i) => i.row);
+    setChecked(rows, false);
+  });
+  $("#pickAll").addEventListener("change", (e) => {
+    state.pick.clear();
+    if (e.target.checked) for (const i of filtered()) state.pick.add(i.row);
+    render();
+  });
+  $("#copyLinks").addEventListener("click", (e) => { e.preventDefault(); copyLinks(); });
+
+  const dlg = $("#dlg");
+  $("#settings").addEventListener("click", () => { $("#url").value = key(); dlg.showModal(); });
+  $("#dlgForm").addEventListener("submit", (e) => { e.preventDefault(); saveUrl(); });
+  $("#saveBtn").addEventListener("click", () => saveUrl());
+  function saveUrl() {
+    const v = $("#url").value.trim();
+    if (v && !/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec/.test(v)) {
+      toast("script.google.com/macros/s/.../exec 형식의 주소를 넣어 주세요. 배포 주소 끝이 /exec 인지도 확인해 주세요.", true);
+      return;
+    }
+    dlg.close();
+    state.url = v;
+    store.set(K_URL, v);
+    state.pick.clear();
+    if (!v) { store.del(K_CACHE); toast("주소를 지웠어요. 예시 데이터로 돌아가요."); load(); return; }
+    toast("저장했어요. 시트를 읽는 중이에요");
+    load();
+  }
+  $("#clearBtn").addEventListener("click", () => { $("#url").value = ""; });
+  $("#testBtn").addEventListener("click", async () => {
+    const v = $("#url").value.trim();
+    if (!v) { toast("주소를 먼저 넣어 주세요", true); return; }
+    try {
+      const d = await fetchItems(v);
+      toast("연결됐어요. " + d.items.length + "건을 읽었어요");
+    } catch (e) {
+      toast("연결하지 못했어요. 액세스가 모든 사용자인지, 배포 후 나온 주소인지 확인해 주세요.", true);
+    }
+  });
+
+  // ?script=... 로 들어오면 그 주소를 저장해서 써요
+  try {
+    const p = new URLSearchParams(location.search).get("script");
+    if (p && /^https:\/\//.test(p)) { state.url = p.trim(); store.set(K_URL, state.url); }
+  } catch {}
+
+  load();
+})();
+</script>
+</body>
+</html>
