@@ -265,7 +265,7 @@
       title: String(raw.title || raw["리소스명"] || "").trim() || "(이름 없음)",
       license: String(raw.license || raw["라이선스 · 조건"] || raw["라이선스"] || "").trim(),
       format: String(raw.format || raw["파일/형태"] || raw["파일형태"] || "").trim(),
-      link: String(raw.link || raw["링크"] || "").trim(),
+      link: String(raw.link || raw.url || raw["링크"] || "").trim(),
       note: String(raw.note || raw["비고"] || "").trim(),
       checked: raw.checked === true || raw.checked === "확인" || raw.checked === "TRUE",
     };
@@ -296,13 +296,21 @@
   async function fetchItems(target) {
     const u = new URL(target);
     u.searchParams.set("t", String(Date.now()));
-    const r = await fetch(u.toString(), { cache: "no-store", redirect: "follow" });
-    if (!r.ok) throw new Error("HTTP" + r.status);
-    const d = await r.json();
-    const arr = Array.isArray(d) ? d : d && Array.isArray(d.items) ? d.items : null;
-    if (!arr) throw new Error((d && d.error) || "응답에 items 목록이 없어요");
-    if (d && d.ok === false) throw new Error(d.error || "스크립트가 오류를 돌려줬어요");
-    return { items: arr.map(normalize), updated: (d && d.updated) || new Date().toISOString() };
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 15000);
+    try {
+      const r = await fetch(u.toString(), { cache: "no-store", redirect: "follow", signal: ctl.signal });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const d = await r.json();
+      const arr = Array.isArray(d) ? d : d && Array.isArray(d.items) ? d.items : null;
+      if (!arr) throw new Error((d && d.error) || "응답에 items 목록이 없어요");
+      if (d && d.ok === false) throw new Error(d.error || "스크립트가 오류를 돌려줬어요");
+      return { items: arr.map(normalize), updated: (d && d.updated) || new Date().toISOString() };
+    } catch (e) {
+      throw new Error(e && e.name === "AbortError" ? "시간이 너무 오래 걸려요" : (e && e.message) || "연결하지 못했어요");
+    } finally {
+      clearTimeout(timer);
+    }
   }
 
   async function load() {
@@ -341,12 +349,15 @@
 
   // Apps Script 는 Content-Type 이 text/plain 이면 CORS 사전 요청 없이 POST 를 받아요.
   function postBody(payload, mode) {
+    const ctl = new AbortController();
+    setTimeout(() => ctl.abort(), 20000);
     return fetch(key(), {
       method: "POST",
       mode: mode || "cors",
       body: JSON.stringify(payload),
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       redirect: "follow",
+      signal: ctl.signal,
     });
   }
 
