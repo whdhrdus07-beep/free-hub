@@ -142,8 +142,10 @@
     .gallery { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
     .due { grid-template-columns: 1fr; }
     .seg { padding: 6px 10px; font-size: 13px; }
+    .daily > li { flex: 1 1 calc(50% - 3px); min-width: 0; }
     .dcard { max-width: 100%; }
-    .dcard .t { max-width: 46vw; }
+    .dcard .t { flex: 1; }
+    .duecard .dday { width: 72px; }
   }
 </style>
 </head>
