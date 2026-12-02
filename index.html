@@ -66,7 +66,7 @@
   .duecard .dmeta .src { font-weight: 600; color: var(--ink); }
 
   /* 도장 */
-  .stamp { flex: none; min-width: 60px; padding: 6px 4px; text-align: center; font: 400 19px/1.1 var(--display); border: 2px solid var(--line); border-radius: 6px; color: var(--muted); }
+  .stamp { flex: none; display: inline-block; min-width: 60px; padding: 6px 4px; text-align: center; font: 400 19px/1.1 var(--display); border: 2px solid var(--line); border-radius: 6px; color: var(--muted); }
   .stamp.soon { background: var(--yellow); border-color: var(--ink); color: var(--on-yellow); transform: rotate(-3deg); }
   .stamp.today { background: var(--red); border-color: var(--red); color: var(--on-red); transform: rotate(-3deg); }
   .stamp.open { font: 600 13px/1.1 var(--body); padding: 9px 4px; }
@@ -98,21 +98,27 @@
   /* 목록: 사이트(출처)별 섹션 + 이미지 위주 갤러리 */
   main { margin-top: 4px; }
   .group { margin-top: 22px; }
-  .group h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font: 400 21px var(--display); }
+  .group h2 { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 0 0 10px; font: 400 21px var(--display); }
+  .gacts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-left: auto; }
+  .gbtn { padding: 3px 9px; font: 600 12px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+  .gbtn:hover:not(:disabled) { border-color: var(--ink); }
+  .gbtn.primary { color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .gbtn:disabled { opacity: .42; cursor: not-allowed; }
   .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
   .card { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; }
   .card.picked { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
-  .card > a { display: flex; flex-direction: column; flex: 1; text-decoration: none; color: inherit; }
+  .cbody-link { display: flex; flex-direction: column; flex: 1; text-decoration: none; color: inherit; }
+  .cbody-link:hover .ctitle { text-decoration: underline; text-underline-offset: 2px; }
   .card.done .ph img, .card.done .ph .noimg { opacity: .45; }
   .card.done .ctitle, .card.done .csub { opacity: .6; }
-  .ph { position: relative; aspect-ratio: 4 / 3; background: var(--line); overflow: hidden; }
+  .ph { display: block; position: relative; width: 100%; padding: 0; border: 0; aspect-ratio: 4 / 3; background: var(--line); overflow: hidden; color: inherit; font: inherit; text-align: left; cursor: pointer; }
   .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   .ph .noimg { display: flex; align-items: center; justify-content: center; height: 100%; padding: 8px; text-align: center; font: 400 15px/1.3 var(--display); color: var(--muted); }
   .ph .stamp { position: absolute; top: auto; bottom: 6px; left: 6px; min-width: 0; padding: 3px 7px; font-size: 13px; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
-  .ph .flag { position: absolute; top: 6px; right: 6px; padding: 2px 6px; border-radius: 4px; font: 600 11px var(--body); }
+  .ph .flag { position: absolute; top: 6px; left: 6px; padding: 2px 6px; border-radius: 4px; font: 600 11px var(--body); }
   .ph .flag.new { color: var(--surface); background: var(--teal); }
   .ph .flag.done { color: var(--on-red); background: var(--red); }
-  .pickwrap { position: absolute; top: 6px; left: 6px; z-index: 2; display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; background: rgba(255,255,255,.92); border-radius: 7px; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
+  .pickwrap { position: absolute; top: 6px; right: 6px; z-index: 2; display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; background: rgba(255,255,255,.92); border-radius: 7px; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
   .pickwrap input { width: 17px; height: 17px; margin: 0; accent-color: var(--teal); cursor: pointer; }
   .body { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
   .ctitle { font-weight: 600; font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -140,6 +146,8 @@
     h1 { font-size: 28px; }
     .wrap { padding: 0 12px; }
     .gallery { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
+    .group h2 { font-size: 19px; }
+    .gacts { margin-left: 0; }
     .due { grid-template-columns: 1fr; }
     .seg { padding: 6px 10px; font-size: 13px; }
     .daily > li { flex: 1 1 calc(50% - 3px); min-width: 0; }
@@ -265,10 +273,10 @@
     return Math.round((a - b) / 864e5);
   }
   function stamp(n, badge) {
-    if (n === null) return h("div", { class: "stamp open" }, badge || "상시");
-    if (n < 0) return h("div", { class: "stamp" }, "마감");
-    if (n === 0) return h("div", { class: "stamp today" }, "오늘");
-    return h("div", { class: "stamp" + (n <= 3 ? " soon" : "") }, "D-" + n);
+    if (n === null) return h("span", { class: "stamp open" }, badge || "상시");
+    if (n < 0) return h("span", { class: "stamp" }, "마감");
+    if (n === 0) return h("span", { class: "stamp today" }, "오늘");
+    return h("span", { class: "stamp" + (n <= 3 ? " soon" : "") }, "D-" + n);
   }
   const WEEK = "일월화수목금토";
   function whenText(iso) {
@@ -307,11 +315,12 @@
   }
 
   // 썸네일 자리: 이미지가 있으면 이미지, 없으면 제목 글자로 채움 (이미지 위주 레이아웃 기준)
-  function photo(it, ...extra) {
+  // 이미지 영역은 링크가 아니라 선택 토글 버튼이라서 눌러도 새 탭이 열리지 않아요.
+  function photo(it, attrs = {}, ...extra) {
     const img = safeUrl(it.image);
-    return h("div", { class: "ph" },
+    return h("button", { type: "button", class: "ph", ...attrs },
       img ? h("img", { src: img, alt: "", loading: "lazy", referrerpolicy: "no-referrer" })
-          : h("div", { class: "noimg" }, it.title.slice(0, 24)),
+          : h("span", { class: "noimg" }, it.title.slice(0, 24)),
       ...extra);
   }
 
@@ -329,6 +338,8 @@
       li.classList.toggle("picked", on);
       const cb = li.querySelector(".pickwrap input");
       if (cb) cb.checked = on;
+      const pbtn = li.querySelector(".ph");
+      if (pbtn) pbtn.setAttribute("aria-pressed", String(on));
     }
     updateBulk();
   }
@@ -339,6 +350,8 @@
       li.classList.toggle("picked", on2);
       const cb = li.querySelector(".pickwrap input");
       if (cb) cb.checked = on2;
+      const pbtn = li.querySelector(".ph");
+      if (pbtn) pbtn.setAttribute("aria-pressed", String(on2));
     }
     updateBulk();
   }
@@ -352,8 +365,10 @@
       h("label", { class: "pickwrap", title: "선택" },
         h("input", { class: "pick", type: "checkbox", checked: picked, "aria-label": "선택: " + it.title,
           onchange: (e) => setPick(it.id, e.target.checked) })),
-      h("a", { href: url || false, target: "_blank", rel: "noopener noreferrer", "aria-label": it.title },
-        photo(it, stamp(n, it.badge), done ? h("span", { class: "flag done" }, "확인") : isNew ? h("span", { class: "flag new" }, "신규") : null),
+      photo(it, { "aria-pressed": String(picked), "aria-label": "선택 토글: " + it.title,
+        onclick: () => setPick(it.id, !state.pick.has(it.id)) },
+        stamp(n, it.badge), done ? h("span", { class: "flag done" }, "확인") : isNew ? h("span", { class: "flag new" }, "신규") : null),
+      h("a", { class: "cbody-link", href: url || false, target: "_blank", rel: "noopener noreferrer", title: it.title },
         h("div", { class: "body" },
           h("span", { class: "ctitle" }, it.title),
           h("span", { class: "csub" }, (it.tags || []).filter(Boolean).slice(0, 2).map((t) => h("span", { class: "tag" }, t))))),
@@ -453,7 +468,11 @@
       const g = list.filter((i) => i.source === src);
       if (!g.length) continue;
       main.append(h("section", { class: "group" },
-        h("h2", {}, src, h("span", { class: "count" }, g.length + "건")),
+        h("h2", {}, src, h("span", { class: "count" }, g.length + "건"),
+          state.tab === "todo" ? h("span", { class: "gacts" },
+            h("button", { class: "gbtn", type: "button", "aria-label": src + " 일괄 열기", onclick: () => openMany(g) }, "일괄 열기"),
+            h("button", { class: "gbtn primary", type: "button", "aria-label": src + " 일괄 확인", onclick: () => applyDone(g.map((i) => i.id), true) }, "일괄 확인")
+          ) : null),
         h("ul", { class: "gallery" }, g.map(card))));
     }
 
