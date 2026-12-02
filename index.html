@@ -417,16 +417,16 @@
   function updateBulk() {
     const t = target();
     const pickMode = state.pick.size > 0;
-    const label = (pickMode ? "선택 " : "지금 목록 ") + t.length + "개";
-    $("#openSel").textContent = label + " 열기";
-    $("#markSel").textContent = label + " 확인함";
-    $("#unmarkSel").textContent = label + " 미확인";
+    const n = pickMode ? state.pick.size : t.length;
+    $("#openSel").textContent = pickMode ? "선택 " + n + "개 열기" : "일괄 열기";
+    $("#markSel").textContent = pickMode ? "선택 " + n + "개 확인함" : "일괄 확인";
+    $("#unmarkSel").textContent = pickMode ? "선택 " + n + "개 미확인" : "일괄 미확인";
     $("#openSel").disabled = !t.length;
     $("#markSel").disabled = !t.some((i) => !state.done.has(i.id));
     $("#unmarkSel").disabled = !t.some((i) => state.done.has(i.id));
     const list = visible().sort(cmp);
     $("#pickAll").checked = list.length > 0 && list.every((i) => state.pick.has(i.id));
-    $("#selcount").textContent = pickMode ? state.pick.size + "개 선택됨" : "선택 없음 · 체크하지 않으면 지금 보이는 전체";
+    $("#selcount").textContent = pickMode ? state.pick.size + "개 선택됨" : "선택 없음 · 지금 보이는 " + t.length + "개";
   }
 
   function render() {
