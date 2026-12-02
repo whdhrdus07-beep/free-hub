@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-02T18:08:18.374649+09:00",
+ "updated": "2026-12-02T23:51:48.903481+09:00",
  "items": [
-  {
-   "id": "13308415314b",
-   "category": "game",
-   "title": "Dead Age 2 (GOG) Giveaway",
-   "url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-11-30T23:40:09+09:00",
-   "summary": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-   "image": "https://www.gamerpower.com/offers/1/6b0969de22e37.jpg",
-   "tags": [
-    "PC",
-    "GOG",
-    "정가 $17.99"
-   ],
-   "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-11-30T14:57:45.620815+09:00",
-   "notified": false
-  },
-  {
-   "id": "c6cd38c626b3",
-   "category": "game",
-   "title": "Boots Quest DX (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-01T08:59:59+09:00",
-   "summary": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
-   "image": "https://www.gamerpower.com/offers/1/64cd77c7ac5fe.jpg",
-   "tags": [
-    "PC",
-    "Itch.io",
-    "정가 $9.99"
-   ],
-   "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-11-30T14:57:45.620815+09:00",
-   "notified": false
-  },
   {
    "id": "db8b8b9a0a43",
    "category": "game",
@@ -52,7 +16,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-11-18T00:27:08.524278+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -70,7 +34,7 @@
     "정가 $3.99"
    ],
    "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -87,7 +51,7 @@
     "정가 $3.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -155,7 +119,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-11-27T01:18:32.741230+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -172,7 +136,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-11-27T01:18:32.741230+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -190,7 +154,7 @@
     "정가 $3.99"
    ],
    "first_seen": "2026-11-27T10:27:31.646633+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -208,7 +172,7 @@
     "정가 $14.99"
    ],
    "first_seen": "2026-11-27T10:27:31.646633+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -294,7 +258,25 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
+   "notified": false
+  },
+  {
+   "id": "83c5e140b09c",
+   "category": "game",
+   "title": "Overclocked: A History of Violence (GOG) Giveaway",
+   "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-06T08:59:00+09:00",
+   "summary": "Claim Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+   "image": "https://www.gamerpower.com/offers/1/6b1025ea2cb90.jpg",
+   "tags": [
+    "PC",
+    "GOG",
+    "정가 $14.99"
+   ],
+   "first_seen": "2026-12-02T23:51:48.903481+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -312,7 +294,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -362,7 +344,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -380,7 +362,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -398,7 +380,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -434,7 +416,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -452,7 +434,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -470,7 +452,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -487,7 +469,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -504,7 +486,7 @@
     "정가 $1.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -522,7 +504,7 @@
     "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -540,7 +522,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -558,7 +540,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -704,7 +686,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -720,7 +702,7 @@
     "무료"
    ],
    "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -736,7 +718,7 @@
     "무료"
    ],
    "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -752,7 +734,7 @@
     "무료"
    ],
    "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
@@ -768,7 +750,7 @@
     "무료"
    ],
    "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-01T23:02:57.252522+09:00",
+   "last_seen": "2026-12-02T23:51:48.903481+09:00",
    "notified": false
   },
   {
