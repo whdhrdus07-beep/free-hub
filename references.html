@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>레퍼런스 · 무료 정보 허브</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #E8EDF1; --surface: #FFFFFF; --ink: #16202E; --muted: #5B6A79;
+    --line: #CBD4DC; --red: #D0313A; --on-red: #FFFFFF; --yellow: #FFD84A;
+    --on-yellow: #16202E; --teal: #137A78; --focus: #1B5FD1; --tip: #A05A00;
+    --display: "Black Han Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121A24; --surface: #1A2431; --ink: #E8EEF4; --muted: #95A5B5;
+      --line: #2C3A4A; --red: #FF6B70; --on-red: #16202E; --teal: #4CC3BF; --focus: #7FB0FF; --tip: #F0B45E;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.55 var(--body); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+  a { color: inherit; }
+
+  /* 상단 */
+  .top { padding: 24px 0 6px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .tab { padding: 5px 12px; font: 600 13px var(--body); text-decoration: none; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; }
+  .tab[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  h1 { margin: 0; font: 400 34px/1.1 var(--display); letter-spacing: -0.01em; }
+  .meta { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .notice { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--yellow); background: var(--surface); font-size: 13px; }
+  .notice code { padding: 1px 5px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; }
+
+  /* 도구줄 */
+  .bar { position: sticky; top: 0; z-index: 3; margin-top: 14px; padding: 9px 0 8px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; }
+  .chip { flex: none; padding: 5px 12px; font: 600 13px var(--body); color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .chip .n { margin-left: 4px; font-weight: 400; opacity: .7; }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font-size: 13px; }
+  .tools input[type=search] { flex: 1 1 200px; min-width: 0; padding: 7px 10px; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+  .tools label { display: flex; align-items: center; gap: 5px; color: var(--muted); cursor: pointer; }
+  .bulk { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+  .btn { padding: 5px 11px; font: 600 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+  .btn:hover:not(:disabled) { border-color: var(--ink); }
+  .btn.primary { color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .btn:disabled { opacity: .42; cursor: not-allowed; }
+  .bulk label { display: flex; align-items: center; gap: 5px; padding-left: 4px; color: var(--muted); font-size: 12px; cursor: pointer; }
+  .selcount { margin-left: auto; color: var(--muted); font-size: 12px; }
+
+  /* 레퍼런스 카드 */
+  main { margin-top: 4px; }
+  .refs { display: grid; grid-template-columns: repeat(auto-fill, minmax(272px, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .refcard { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 12px 13px 11px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--acc, var(--line)); border-radius: 10px; }
+  .refcard.picked { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
+  .rhead { display: flex; align-items: center; gap: 8px; }
+  .pickwrap { flex: none; display: flex; align-items: center; }
+  .pickwrap input { width: 16px; height: 16px; margin: 0; accent-color: var(--teal); cursor: pointer; }
+  .logo { position: relative; flex: none; display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; overflow: hidden; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+  .logo .mono { font: 400 15px/1 var(--display); color: var(--acc, var(--muted)); }
+  .logo img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 7px; object-fit: contain; background: var(--bg); }
+  .rtitle { flex: 1; min-width: 0; }
+  .rname { margin: 0; font: 400 16px/1.25 var(--display); letter-spacing: 0; overflow-wrap: anywhere; }
+  .rname a { text-decoration: none; }
+  .rname a:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .rsrc { margin: 2px 0 0; color: var(--muted); font-size: 11px; line-height: 1.35; }
+  .rsrc .vid { color: var(--teal); font-weight: 600; text-decoration: none; }
+  .rsrc .vid:hover { text-decoration: underline; }
+  .star { flex: none; width: 30px; height: 30px; padding: 0; font-size: 15px; line-height: 1; color: var(--muted); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  .star[aria-pressed="true"] { color: var(--on-yellow); background: var(--yellow); border-color: var(--yellow); }
+  .rdesc { margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+  .tip { margin: -2px 0 0; font-size: 11px; font-weight: 600; color: var(--teal); }
+  .rtags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .rtag { padding: 1px 7px; font-size: 10.5px; line-height: 1.6; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; }
+  .rtag.cat { color: var(--acc, var(--muted)); border-color: var(--acc, var(--line)); font-weight: 600; }
+  .rfoot { display: flex; align-items: center; gap: 8px; margin-top: auto; }
+  .go { flex: none; margin-left: auto; padding: 5px 12px; font: 600 12px var(--body); color: var(--on-yellow); background: var(--yellow); border: 1px solid var(--ink); border-radius: 999px; text-decoration: none; white-space: nowrap; }
+  .go:hover { filter: brightness(.96); }
+  .empty { margin: 40px 0; color: var(--muted); text-align: center; }
+  .empty b { display: block; margin-bottom: 4px; color: var(--ink); font: 400 19px var(--display); }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 12px; }
+  footer code { padding: 1px 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font-size: 11px; }
+
+  /* 안내 토스트 */
+  .toast { position: fixed; left: 50%; bottom: 18px; z-index: 9; display: flex; align-items: center; gap: 12px; max-width: min(560px, calc(100% - 24px)); padding: 10px 14px; font-size: 13px; color: var(--on-red); background: var(--ink); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.28); transform: translateX(-50%); }
+  .toast[hidden] { display: none; }
+  .toast.bad { color: #fff; background: var(--red); }
+  .toast button { flex: none; padding: 2px 0; font: 600 13px var(--body); color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; opacity: .95; }
+
+  @media (max-width: 700px) {
+    .bar { position: static; }
+    .tools input[type=search] { flex: 1 1 120px; }
+  }
+  @media (max-width: 600px) {
+    h1 { font-size: 28px; }
+    .wrap { padding: 0 12px; }
+    .refs { grid-template-columns: 1fr; gap: 9px; }
+    .selcount { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <nav class="nav" aria-label="페이지">
+      <a class="tab" href="./">무료 정보 허브</a>
+      <a class="tab" href="archive.html">한정무료 아카이브</a>
+      <a class="tab" href="references.html" aria-current="page">레퍼런스</a>
+    </nav>
+    <h1>레퍼런스</h1>
+    <p id="meta" class="meta">디자이너가 자주 찾는 레퍼런스 사이트 모음</p>
+    <p class="notice">유튜브·스레드·인스타에서 좋은 링크를 보면 <code>data/references.json</code>에 한 항목만 추가하고 커밋하면 이 화면에 바로 떠요.</p>
+  </header>
+
+  <div class="bar">
+    <div id="chips" class="chips" role="group" aria-label="카테고리"></div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="이름, 용도, 출처, 태그 검색" aria-label="검색">
+      <label><input type="checkbox" id="onlyStar"> 저장한 것만</label>
+    </div>
+    <div class="bulk">
+      <button id="openSel" class="btn primary" type="button">선택 열기</button>
+      <button id="copyLinks" class="btn" type="button">링크 복사</button>
+      <label><input type="checkbox" id="pickAll"> 지금 보이는 전체</label>
+      <span id="selcount" class="selcount">선택 없음</span>
+    </div>
+  </div>
+
+  <main id="list"></main>
+  <footer>저장(★)과 선택은 이 브라우저에만 남아요. 새 레퍼런스는 <code>data/references.json</code>에 넣고 커밋하면 다음 접속 때 바로 보여요.</footer>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+(() => {
+  // 카테고리 표시 순서와 색. 데이터에 새 카테고리가 생기면 뒤에 자동으로 붙어요.
+  const CAT_ORDER = ["디자인 팁", "이미지·무드보드", "UI·웹", "국내 아카이브", "영상·모션", "기타"];
+  const CAT_COLOR = {
+    "디자인 팁": "var(--tip)",
+    "이미지·무드보드": "var(--teal)",
+    "UI·웹": "var(--focus)",
+    "국내 아카이브": "var(--red)",
+    "영상·모션": "#B45309",
+    "기타": "var(--muted)",
+  };
+  const accOf = (cat) => CAT_COLOR[cat] || "var(--muted)";
+  const K_STAR = "fih.refstar";
+
+  const store = {
+    get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  };
+  const state = {
+    items: [], updated: null,
+    cat: "all", q: "", onlyStar: false,
+    star: new Set(store.get(K_STAR, [])),
+    pick: new Set(),
+  };
+  const $ = (s) => document.querySelector(s);
+
+  // JSON은 직접 관리하지만, 화면에는 textContent 로만 그린다
+  function h(tag, attrs = {}, ...kids) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v === false || v == null) continue;
+      if (k === "class") el.className = v;
+      else if (k === "style") el.setAttribute("style", v);
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    for (const kid of kids.flat()) {
+      if (kid == null || kid === false) continue;
+      el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+    }
+    return el;
+  }
+  const safeUrl = (u) => (/^https?:\/\/\S+$/i.test(String(u || "").trim()) ? String(u).trim() : null);
+  const hostOf = (u) => { try { return new URL(u).hostname; } catch { return ""; } };
+
+  let toastTimer = null;
+  function hideToast() { const el = $("#toast"); if (el) { el.hidden = true; el.replaceChildren(); } }
+  function toast(msg, opts = {}) {
+    const el = $("#toast");
+    el.hidden = false;
+    el.className = "toast" + (opts.bad ? " bad" : "");
+    const acts = [];
+    if (opts.copy) acts.push(h("button", { type: "button", onclick: () => copyLinks() }, "링크 복사"));
+    el.replaceChildren(document.createTextNode(msg), ...acts);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(hideToast, opts.copy ? 8000 : 4500);
+  }
+
+  function cats() {
+    const used = [...new Set(state.items.map((i) => i.category).filter(Boolean))];
+    return used.sort((a, b) => {
+      const ia = CAT_ORDER.indexOf(a), ib = CAT_ORDER.indexOf(b);
+      if (ia === -1 && ib === -1) return a.localeCompare(b, "ko");
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    });
+  }
+  function matches(it) {
+    if (state.onlyStar && !state.star.has(it.id)) return false;
+    const q = state.q.trim().toLowerCase();
+    if (q) {
+      const hay = [it.name, it.desc, it.point, it.source, it.category, ...(it.tags || [])].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    if (state.cat !== "all" && it.category !== state.cat) return false;
+    return true;
+  }
+  const visible = () => state.items.filter(matches);
+
+  function toggleStar(id) {
+    state.star.has(id) ? state.star.delete(id) : state.star.add(id);
+    store.set(K_STAR, [...state.star]);
+    render();
+  }
+
+  // 체크는 그 카드만 바꿔서 스크롤이 튀지 않게 해요
+  function setPick(id, on) {
+    on ? state.pick.add(id) : state.pick.delete(id);
+    const li = document.querySelector('.refcard[data-id="' + CSS.escape(id) + '"]');
+    if (li) {
+      li.classList.toggle("picked", on);
+      const cb = li.querySelector(".pickwrap input");
+      if (cb) cb.checked = on;
+    }
+    updateBulk();
+  }
+  function setPickMany(ids, on) {
+    for (const id of ids) on ? state.pick.add(id) : state.pick.delete(id);
+    for (const li of document.querySelectorAll(".refcard[data-id]")) {
+      const on2 = state.pick.has(li.dataset.id);
+      li.classList.toggle("picked", on2);
+      const cb = li.querySelector(".pickwrap input");
+      if (cb) cb.checked = on2;
+    }
+    updateBulk();
+  }
+
+  function refCard(it) {
+    const url = safeUrl(it.url);
+    const host = hostOf(url);
+    const acc = accOf(it.category);
+    const isTip = it.kind === "tip";
+    const starred = state.star.has(it.id), picked = state.pick.has(it.id);
+    const video = safeUrl(it.video);
+    return h("li", { class: "refcard" + (picked ? " picked" : ""), "data-id": it.id, style: "--acc:" + acc },
+      h("div", { class: "rhead" },
+        h("label", { class: "pickwrap", title: "선택" },
+          h("input", { type: "checkbox", checked: picked, "aria-label": "선택: " + it.name,
+            onchange: (e) => setPick(it.id, e.target.checked) })),
+        h("span", { class: "logo" },
+          h("span", { class: "mono" }, (it.name || "?").trim().slice(0, 1)),
+          host ? h("img", { src: "https://www.google.com/s2/favicons?sz=64&domain=" + encodeURIComponent(host),
+            alt: "", loading: "lazy", referrerpolicy: "no-referrer", onerror: (e) => e.target.remove() }) : null),
+        h("div", { class: "rtitle" },
+          h("h2", { class: "rname" },
+            url ? h("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, it.name) : it.name),
+          h("p", { class: "rsrc" }, it.source || "직접 추가",
+            video && video !== url ? h("span", {}, " · ", h("a", { class: "vid", href: video, target: "_blank", rel: "noopener noreferrer" }, "쇼츠 보기")) : null)),
+        h("button", { class: "star", type: "button", "aria-pressed": String(starred),
+          "aria-label": starred ? it.name + " 저장 해제" : it.name + " 저장", title: starred ? "저장 해제" : "저장",
+          onclick: () => toggleStar(it.id) }, starred ? "★" : "☆")),
+      h("p", { class: "rdesc" }, it.desc || ""),
+      it.point ? h("p", { class: "tip" }, "추천 포인트 · " + it.point) : null,
+      h("div", { class: "rtags" },
+        it.category ? h("span", { class: "rtag cat" }, it.category) : null,
+        (it.tags || []).filter(Boolean).slice(0, 4).map((t) => h("span", { class: "rtag" }, t))),
+      h("div", { class: "rfoot" },
+        url ? h("a", { class: "go", href: url, target: "_blank", rel: "noopener noreferrer", "aria-label": it.name + (isTip ? " 쇼츠 열기" : " 열기") }, isTip ? "쇼츠 보기 ↗" : "바로가기 ↗") : null));
+  }
+
+  function renderChips() {
+    const pool = state.items.filter((i) => {
+      if (state.onlyStar && !state.star.has(i.id)) return false;
+      const q = state.q.trim().toLowerCase();
+      if (!q) return true;
+      return [i.name, i.desc, i.point, i.source, i.category, ...(i.tags || [])].join(" ").toLowerCase().includes(q);
+    });
+    const list = cats();
+    if (state.cat !== "all" && !list.includes(state.cat)) state.cat = "all";
+    const mk = (key, name, n) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.cat === key),
+      onclick: () => { state.cat = key; render(); } }, name, h("span", { class: "n" }, n));
+    $("#chips").replaceChildren(
+      mk("all", "전체", pool.length),
+      ...list.map((c) => mk(c, c, pool.filter((i) => i.category === c).length)));
+  }
+
+  function updateBulk() {
+    const n = state.pick.size;
+    const list = visible();
+    $("#openSel").textContent = n ? "선택 " + n + "곳 열기" : "선택 열기";
+    $("#openSel").disabled = n === 0;
+    $("#pickAll").checked = list.length > 0 && list.every((i) => state.pick.has(i.id));
+    $("#selcount").textContent = n ? n + "곳 선택됨" : "선택 없음 · 지금 보이는 " + list.length + "곳";
+  }
+
+  function render() {
+    const list = visible();
+    const main = $("#list");
+    main.replaceChildren();
+    if (!list.length) {
+      main.append(h("p", { class: "empty" },
+        h("b", {}, state.onlyStar || state.q.trim() ? "조건에 맞는 레퍼런스가 없어요" : "아직 레퍼런스가 없어요"),
+        state.onlyStar || state.q.trim() ? "검색어나 카테고리, 저장 필터를 바꿔 보세요." : "data/references.json에 링크를 추가하면 여기에 모여요."));
+    } else {
+      main.append(h("ul", { class: "refs" }, list.map(refCard)));
+    }
+
+    const when = state.updated
+      ? new Date(state.updated).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" })
+      : "-";
+    $("#meta").replaceChildren(
+      h("b", {}, "레퍼런스 " + state.items.length + "곳"),
+      " · 저장 " + state.star.size + "곳 · 마지막 갱신 " + when);
+
+    renderChips();
+    updateBulk();
+  }
+
+  function openMany(items) {
+    const urls = [...new Set(items.map((i) => safeUrl(i.url)).filter(Boolean))];
+    if (!urls.length) { toast("열 링크가 없어요", { bad: true }); return; }
+    let opened = 0;
+    for (const u of urls) {
+      let w = null;
+      try { w = window.open(u, "_blank"); } catch {}
+      if (w) { try { w.opener = null; } catch {} opened++; }
+    }
+    if (opened === 0) {
+      toast("브라우저가 새 탭을 막았어요. 주소창의 팝업 차단을 허용한 뒤 다시 눌러 주세요. 링크 복사로도 열 수 있어요.", { bad: true, copy: true });
+    } else if (opened < urls.length) {
+      toast("팝업 차단 때문에 " + urls.length + "곳 중 " + opened + "곳만 열렸어요. 이 사이트의 팝업을 허용하고 다시 눌러 주세요.", { bad: true, copy: true });
+    } else {
+      toast(urls.length + "곳을 새 탭으로 열었어요");
+    }
+  }
+
+  function copyLinks() {
+    const picked = state.items.filter((i) => state.pick.has(i.id));
+    const urls = [...new Set((picked.length ? picked : visible()).map((i) => safeUrl(i.url)).filter(Boolean))];
+    if (!urls.length) { toast("복사할 링크가 없어요", { bad: true }); return; }
+    const text = urls.join("\n");
+    const done = () => toast(urls.length + "곳 링크를 복사했어요");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    const ta = h("textarea", { style: "position:fixed;opacity:0" }, text);
+    document.body.append(ta); ta.select();
+    try { document.execCommand("copy"); done(); }
+    catch { toast("복사가 안 됐어요. 하나씩 열어 주세요.", { bad: true }); }
+    ta.remove();
+  }
+
+  async function load() {
+    try {
+      const r = await fetch("data/references.json", { cache: "no-store" });
+      if (!r.ok) throw new Error(r.status);
+      const d = await r.json();
+      state.items = Array.isArray(d.items) ? d.items : [];
+      state.updated = d.updated || null;
+    } catch (e) {
+      state.items = [];
+      state.updated = null;
+      const n = $(".notice");
+      if (n) {
+        n.hidden = false;
+        n.textContent = "data/references.json을 불러오지 못했어요. 잠시 뒤 새로고침하거나 저장소에 파일이 올라갔는지 확인해 주세요.";
+      }
+    }
+    render();
+  }
+
+  $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+  $("#onlyStar").addEventListener("change", (e) => { state.onlyStar = e.target.checked; render(); });
+  $("#openSel").addEventListener("click", () => openMany(state.items.filter((i) => state.pick.has(i.id))));
+  $("#copyLinks").addEventListener("click", () => copyLinks());
+  $("#pickAll").addEventListener("change", (e) => {
+    setPickMany(visible().map((i) => i.id), e.target.checked);
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>

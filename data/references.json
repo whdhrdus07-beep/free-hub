@@ -1,0 +1,197 @@
+{
+  "updated": "2026-12-03T04:53:44+09:00",
+  "items": [
+    {
+      "id": "yandex-images",
+      "name": "Yandex Images",
+      "desc": "형태·실루엣·구도가 비슷한 이미지를 찾고 원본 출처까지 추적하는 이미지 검색",
+      "point": "형태·구도·원본 찾기",
+      "url": "https://yandex.com/images",
+      "category": "이미지·무드보드",
+      "source": "YouTube · JohnKOBA Design",
+      "video": "https://youtube.com/shorts/YBK7IKsp_tE",
+      "tags": [
+        "유사 이미지",
+        "원본 추적",
+        "실루엣"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "same-energy",
+      "name": "Same Energy",
+      "desc": "비슷한 감성·색감·분위기(무드)를 AI로 확장해 주는 시각 검색 엔진",
+      "point": "분위기·무드 확장",
+      "url": "https://same.energy/",
+      "category": "이미지·무드보드",
+      "source": "YouTube · JohnKOBA Design",
+      "video": "https://youtube.com/shorts/YBK7IKsp_tE",
+      "tags": [
+        "무드",
+        "색감",
+        "시각 검색"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "pinterest-lens",
+      "name": "Pinterest (돋보기 부분 검색)",
+      "desc": "이미지 안 원하는 영역만 크롭해 비슷한 형태·디테일을 바로 찾는 돋보기 검색",
+      "point": "부분 크롭 검색",
+      "url": "https://www.pinterest.com/",
+      "category": "이미지·무드보드",
+      "source": "YouTube · JohnKOBA Design",
+      "video": "https://youtube.com/shorts/YBK7IKsp_tE",
+      "tags": [
+        "돋보기",
+        "부분 크롭",
+        "핀터레스트"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "tip-grayscale-contrast",
+      "name": "흑백으로 명도 대비 먼저 잡고 색 입히기",
+      "desc": "작업 중인 색이 어색할 땐 화면을 흑백(그레이스케일)으로 바꿔 명도 대비를 먼저 점검하세요. 처음부터 흰색·회색·검정만으로 대비를 또렷하게 잡아 두고 그 위에 색을 입히면 색감이 실패하지 않습니다.",
+      "url": "https://youtube.com/shorts/dxNLUMJ28ac",
+      "category": "디자인 팁",
+      "source": "YouTube · JohnKOBA Design (97%가 모르는 색감각 올리는 법)",
+      "kind": "tip",
+      "tags": [
+        "색감",
+        "명도대비",
+        "흑백체크",
+        "디자인팁"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "desc": "광고 없이 디자이너·창작자 취향의 고퀄리티 무드보드와 이미지를 탐색·수집",
+      "url": "https://www.cosmos.so/",
+      "category": "이미지·무드보드",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "무드보드",
+        "큐레이션",
+        "광고 없음"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "savee",
+      "name": "Savee",
+      "desc": "디자이너들이 직접 모은 감도 높은 비주얼 피드와 컬렉션 보드",
+      "url": "https://savee.it/",
+      "category": "이미지·무드보드",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "비주얼 피드",
+        "컬렉션",
+        "무드보드"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "are-na",
+      "name": "Are.na",
+      "desc": "이미지·글·링크를 채널 단위로 엮어 구조적인 디자인 리서치를 정리하는 도구",
+      "url": "https://www.are.na/",
+      "category": "이미지·무드보드",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "리서치",
+        "채널",
+        "아카이브"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "designspiration",
+      "name": "Designspiration",
+      "desc": "원하는 색상 코드·조합을 기준으로 그래픽·타이포 레퍼런스를 필터링",
+      "url": "https://www.designspiration.com/",
+      "category": "이미지·무드보드",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "색상 필터",
+        "타이포",
+        "그래픽"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "soot-spiral",
+      "name": "Soot Spiral",
+      "desc": "나선형 이미지 피드에서 연관된 시각 자료를 끊김 없이 연속 탐색",
+      "url": "https://spiral.soot.com/",
+      "category": "이미지·무드보드",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "연속 탐색",
+        "이미지 피드"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "recent-design",
+      "name": "Recent.design (구 Godly)",
+      "desc": "감각적인 웹·브랜딩·포스터·모션·OG 이미지를 모은 큐레이션",
+      "url": "https://recent.design/",
+      "category": "UI·웹",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "웹",
+        "브랜딩",
+        "모션",
+        "OG 이미지"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "design-spells",
+      "name": "Design Spells",
+      "desc": "실제 프로덕트 속 섬세한 마이크로 인터랙션과 UX 디테일 모음",
+      "url": "https://designspells.com/",
+      "category": "UI·웹",
+      "source": "디자인 큐레이션",
+      "tags": [
+        "마이크로 인터랙션",
+        "UX 디테일",
+        "프로덕트"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "notefolio",
+      "name": "노트폴리오",
+      "desc": "국내 디자이너들의 그래픽·일러스트·브랜딩 포트폴리오 아카이브",
+      "url": "https://notefolio.net/",
+      "category": "국내 아카이브",
+      "source": "국내 플랫폼",
+      "tags": [
+        "국내",
+        "포트폴리오",
+        "일러스트",
+        "브랜딩"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "uibowl",
+      "name": "유아이볼 (UIBowl)",
+      "desc": "국내 앱·웹의 로그인·결제·온보딩 등 UI/UX 패턴과 플로우 아카이브",
+      "url": "https://www.uibowl.io/",
+      "category": "국내 아카이브",
+      "source": "국내 플랫폼",
+      "tags": [
+        "국내",
+        "UI 패턴",
+        "온보딩",
+        "결제"
+      ],
+      "added": "2026-12-03"
+    }
+  ]
+}

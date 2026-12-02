@@ -35,6 +35,34 @@ Creative Fabrica·디자인번들·Creative Market은 GitHub 서버의 요청을
 
 자주 쓰는 기능: 카테고리 칩과 검색, 미확인/아카이브/전체 탭, 항목 체크 후 일괄 열기(팝업 차단 안내 포함)와 일괄 확인, 링크 복사.
 
+## 레퍼런스 (references.html)
+
+디자이너용 레퍼런스 사이트·팁을 모아 두는 탭이에요. 데이터는 `data/references.json` 한 파일에서 관리해요.
+
+```
+[브라우저] references.html ──fetch GET──> data/references.json ──> 카드로 표시
+```
+
+유튜브·스레드·인스타에서 좋은 링크를 보면 `data/references.json` 의 `items` 배열에 항목 하나를 추가하고 커밋하면 바로 화면에 떠요.
+
+```json
+{
+  "id": "my-link",
+  "name": "사이트 이름",
+  "desc": "한 줄 핵심 용도/특징",
+  "url": "https://example.com/",
+  "category": "이미지·무드보드",
+  "source": "YouTube · 채널명",
+  "tags": ["태그1", "태그2"],
+  "added": "2026-12-03"
+}
+```
+
+- 카테고리는 `디자인 팁`, `이미지·무드보드`, `UI·웹`, `국내 아카이브` 를 쓰고 있어요. 새 카테고리를 넣으면 필터 칩이 자동으로 생겨요.
+- 팁 항목은 `"kind": "tip"` 을 넣으면 버튼이 `쇼츠 보기` 로 바뀌어요.
+- 영상에서 알게 된 사이트는 `"video"` 에 쇼츠 주소를 넣으면 출처 옆에 `쇼츠 보기` 링크가 붙어요.
+- 즐겨찾기(★)와 선택은 브라우저 localStorage 에만 저장돼요.
+
 ## 알아둘 점
 
 - 탬퍼몽키가 보낸 항목은 일정 기간 안 보내면 대시보드에서 사라져요 (Creative Fabrica 2일, 디자인번들·Creative Market 10일).
