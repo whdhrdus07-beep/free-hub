@@ -394,9 +394,11 @@ def designbundles_weekly():
     return out
 
 
+# 크리에이티브 마켓은 한정무료 허브에서 빼기로 했어요. 다시 넣지 않게 BUILTIN 에서 뺐어요.
+# (creativemarket_free 함수는 남겨 뒀어요. 다시 수집하려면 여기에 한 줄만 추가하면 돼요.)
 BUILTIN = {"epic": epic, "gamerpower": gamerpower, "gov24": gov24,
            "creativefabrica": creativefabrica_daily, "designbundles": designbundles_weekly,
-           "creativemarket": creativemarket_free, "codester": codester_free,
+           "codester": codester_free,
            "tumblbug": tumblbug_pre_experience}
 CUSTOM = {"rss": crawl_rss, "html": crawl_html}
 
@@ -411,8 +413,19 @@ def load_old():
     return {}
 
 
+# 한정무료 목록에서 빼는 출처. 예전 목록이나 다른 경로로 들어온 항목도 여기서 걸러져요.
+BANNED_SOURCES = {"creative market"}
+
+
+def is_banned(it):
+    src = str(it.get("source", "")).strip().lower()
+    return src in BANNED_SOURCES or "creativemarket.com" in str(it.get("url", "")).lower()
+
+
 def merge(old, fresh, t):
     for id_, it in fresh.items():
+        if is_banned(it):
+            continue
         prev = old.get(id_, {})
         it["first_seen"] = prev.get("first_seen", t)
         it["last_seen"] = t
@@ -420,6 +433,8 @@ def merge(old, fresh, t):
         old[id_] = {**prev, **it}
     keep = []
     for it in old.values():
+        if is_banned(it):
+            continue  # 크리에이티브 마켓은 예전 목록에 남아 있어도 걷어내요
         if it.get("pinned"):
             keep.append(it)  # 손으로 넣은 상시 항목은 크롤러가 지우지 않아요
             continue

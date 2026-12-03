@@ -58,7 +58,7 @@
   /* 레퍼런스 카드 */
   main { margin-top: 4px; }
   .refs { display: grid; grid-template-columns: repeat(auto-fill, minmax(272px, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
-  .refcard { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 12px 13px 11px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--acc, var(--line)); border-radius: 10px; }
+  .refcard { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 12px 13px 11px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--acc, var(--line)); border-radius: 10px; cursor: pointer; }
   .refcard.picked { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
   .rhead { display: flex; align-items: center; gap: 8px; }
   .pickwrap { flex: none; display: flex; align-items: center; }
@@ -80,6 +80,7 @@
   .rtags { display: flex; flex-wrap: wrap; gap: 4px; }
   .rtag { padding: 1px 7px; font-size: 10.5px; line-height: 1.6; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; }
   .rtag.cat { color: var(--acc, var(--muted)); border-color: var(--acc, var(--line)); font-weight: 600; }
+  .rtag.site { font-weight: 600; color: var(--ink); background: var(--bg); border-color: var(--line); }
   .rfoot { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: auto; }
   .copybtn { flex: none; padding: 5px 10px; font: 600 12px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; white-space: nowrap; }
   .copybtn:hover { border-color: var(--ink); }
@@ -99,6 +100,16 @@
   .toast[hidden] { display: none; }
   .toast.bad { color: #fff; background: var(--red); }
   .toast button { flex: none; padding: 2px 0; font: 600 13px var(--body); color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; opacity: .95; }
+  body.picking .toast { bottom: 84px; }
+
+  /* 선택하면 아래에서 올라오는 일괄 열기 바 */
+  .pickbar { position: fixed; left: 50%; bottom: 14px; z-index: 8; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: calc(100% - 24px); padding: 8px 10px; color: var(--bg); background: var(--ink); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.32); transform: translateX(-50%); }
+  .pickbar[hidden] { display: none; }
+  .pickbar .pc { margin: 0 4px 0 2px; font: 600 12px var(--body); white-space: nowrap; }
+  .pickbar .btn { padding: 6px 12px; color: var(--ink); background: var(--surface); border-color: transparent; }
+  .pickbar .btn.open { font-weight: 700; color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .pickbar .btn.ghost { color: var(--bg); background: transparent; border-color: var(--line); }
+  .pickbar .btn.ghost:hover { border-color: var(--bg); }
 
   @media (max-width: 700px) {
     .bar { position: static; }
@@ -109,6 +120,7 @@
     .wrap { padding: 0 12px; }
     .refs { grid-template-columns: 1fr; gap: 9px; }
     .selcount { display: none; }
+    body.picking .toast { bottom: 108px; }
   }
 </style>
 </head>
@@ -141,6 +153,12 @@
 
   <main id="list"></main>
   <footer>저장(★)과 선택은 이 브라우저에만 남아요. 새 레퍼런스는 <code>data/references.json</code>에 넣고 커밋하면 다음 접속 때 바로 보여요.</footer>
+</div>
+
+<div id="pickbar" class="pickbar" hidden>
+  <span id="pbcount" class="pc"></span>
+  <button id="pbOpen" class="btn open" type="button">일괄 열기</button>
+  <button id="pbClear" class="btn ghost" type="button">선택 해제</button>
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
@@ -191,7 +209,22 @@
     return el;
   }
   const safeUrl = (u) => (/^https?:\/\/\S+$/i.test(String(u || "").trim()) ? String(u).trim() : null);
-  const hostOf = (u) => { try { return new URL(u).hostname; } catch { return ""; } };
+  const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+  // 카드 배지에 어느 사이트인지 보여줘요.
+  const SITE_HOST = {
+    "youtube.com": "유튜브", "youtu.be": "유튜브", "pinterest.com": "핀터레스트", "yandex.com": "얀덱스",
+    "same.energy": "Same Energy", "everyai.co.kr": "에브리AI", "utoimage.com": "유토이미지",
+    "instagram.com": "인스타그램", "threads.net": "스레드", "postype.com": "포스타입", "tumblbug.com": "텀블벅",
+    "behance.net": "비핸스", "dribbble.com": "드리블", "notion.so": "노션", "medium.com": "미디엄",
+    "naver.com": "네이버", "zepeto.me": "제페토", "creativemarket.com": "크리에이티브 마켓",
+    "creativefabrica.com": "크리에이티브 패브리카", "designbundles.net": "디자인번들", "codester.com": "Codester",
+  };
+  const siteName = (it) => {
+    const host = hostOf(it.url);
+    for (const [k, v] of Object.entries(SITE_HOST)) if (host === k || host.endsWith("." + k)) return v;
+    if (host) return host;
+    return String(it.source || "").split("·")[0].trim() || "";
+  };
 
   let toastTimer = null;
   function hideToast() { const el = $("#toast"); if (el) { el.hidden = true; el.replaceChildren(); } }
@@ -266,7 +299,13 @@
     const goLabel = isTip ? "쇼츠 보기 ↗" : isVideo ? "영상 보기 ↗" : "바로가기 ↗";
     const starred = state.star.has(it.id), picked = state.pick.has(it.id);
     const video = safeUrl(it.video);
-    return h("li", { class: "refcard" + (picked ? " picked" : ""), "data-id": it.id, style: "--acc:" + acc },
+    const site = siteName(it);
+    // 카드의 빈 여백을 눌러도 선택이 토글돼요. 링크·버튼·체크박스·접기 영역은 원래 역할대로 동작해요.
+    return h("li", { class: "refcard" + (picked ? " picked" : ""), "data-id": it.id, style: "--acc:" + acc,
+      onclick: (e) => {
+        if (e.target.closest("a,button,input,label,summary,details")) return;
+        setPick(it.id, !state.pick.has(it.id));
+      } },
       h("div", { class: "rhead" },
         h("label", { class: "pickwrap", title: "선택" },
           h("input", { type: "checkbox", checked: picked, "aria-label": "선택: " + it.name,
@@ -286,6 +325,7 @@
       h("p", { class: "rdesc" }, it.desc || ""),
       it.point ? h("p", { class: "tip" }, "추천 포인트 · " + it.point) : null,
       h("div", { class: "rtags" },
+        site ? h("span", { class: "rtag site", title: "사이트: " + (hostOf(it.url) || site) }, site) : null,
         it.category ? h("span", { class: "rtag cat" }, it.category) : null,
         (it.tags || []).filter(Boolean).slice(0, 4).map((t) => h("span", { class: "rtag" }, t))),
       it.prompt ? h("details", { class: "promptbox" },
@@ -327,10 +367,17 @@
   function updateBulk() {
     const n = state.pick.size;
     const list = visible();
-    $("#openSel").textContent = n ? "선택 " + n + "곳 열기" : "선택 열기";
+    $("#openSel").textContent = "일괄 열기 (" + n + ")";
     $("#openSel").disabled = n === 0;
     $("#pickAll").checked = list.length > 0 && list.every((i) => state.pick.has(i.id));
     $("#selcount").textContent = n ? n + "곳 선택됨" : "선택 없음 · 지금 보이는 " + list.length + "곳";
+    // 1곳이라도 체크하면 어느 카테고리 탭에서든 아래에서 일괄 열기 바가 올라와요
+    $("#pickbar").hidden = n === 0;
+    document.body.classList.toggle("picking", n > 0);
+    if (n) {
+      $("#pbcount").textContent = n + "곳 선택";
+      $("#pbOpen").textContent = "일괄 열기 (" + n + ")";
+    }
   }
 
   function render() {
@@ -421,6 +468,10 @@
   $("#pickAll").addEventListener("change", (e) => {
     setPickMany(visible().map((i) => i.id), e.target.checked);
   });
+
+  // 아래에서 올라오는 선택 바
+  $("#pbOpen").addEventListener("click", () => openMany(state.items.filter((i) => state.pick.has(i.id))));
+  $("#pbClear").addEventListener("click", () => { state.pick.clear(); setPickMany([], false); });
 
   load();
 })();

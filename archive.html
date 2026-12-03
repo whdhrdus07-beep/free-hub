@@ -66,11 +66,16 @@
   /* 목록 */
   main { margin-top: 8px; }
   .daygroup { margin-top: 22px; }
-  .daygroup > h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; font: 400 20px var(--display); }
+  .daygroup > h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 0 0 8px; font: 400 20px var(--display); }
+  .gacts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-left: auto; }
+  .gbtn { padding: 3px 9px; font: 600 12px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+  .gbtn:hover { border-color: var(--ink); }
   .count { color: var(--muted); font: 600 12px var(--body); }
   .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
   .item { display: grid; grid-template-columns: 22px 1fr auto; gap: 4px 10px; align-items: start; padding: 11px 12px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--cat, var(--line)); border-radius: 8px; }
+  .item { cursor: pointer; }
   .item.on { opacity: .55; }
+  .item.picked { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
   .item .pick { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--teal); cursor: pointer; }
   .item .main { min-width: 0; }
   .item .title { display: inline-block; font-weight: 600; font-size: 15px; line-height: 1.4; color: var(--ink); text-decoration: none; word-break: break-word; }
@@ -80,6 +85,7 @@
   .flag.cat { font-weight: 600; color: var(--cat, var(--ink)); border-color: var(--cat, var(--line)); }
   .flag.file { color: var(--teal); border-color: var(--teal); }
   .flag.checked { color: var(--on-red); background: var(--red); border-color: var(--red); font-weight: 600; }
+  .flag.site { color: var(--teal); border-color: var(--teal); font-weight: 600; }
   .line { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
   .line .k { color: var(--ink); font-weight: 600; }
   .item .acts { display: flex; flex-direction: column; gap: 6px; align-items: stretch; min-width: 84px; }
@@ -103,12 +109,23 @@
   .dlg .grow { flex: 1; }
   .toast { position: fixed; left: 50%; bottom: 18px; z-index: 9; max-width: min(560px, calc(100% - 24px)); transform: translateX(-50%); padding: 10px 14px; font-size: 13px; color: var(--on-red); background: var(--ink); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.28); }
   .toast.bad { background: var(--red); }
+  body.picking .toast { bottom: 84px; }
+
+  /* 선택하면 아래에서 올라오는 일괄 작업 바 */
+  .pickbar { position: fixed; left: 50%; bottom: 14px; z-index: 8; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: calc(100% - 24px); padding: 8px 10px; color: var(--bg); background: var(--ink); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.32); transform: translateX(-50%); }
+  .pickbar[hidden] { display: none; }
+  .pickbar .pc { margin: 0 4px 0 2px; font: 600 12px var(--body); white-space: nowrap; }
+  .pickbar .btn { padding: 6px 12px; color: var(--ink); background: var(--surface); border-color: transparent; }
+  .pickbar .btn.open { font-weight: 700; color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .pickbar .btn.ghost { color: var(--bg); background: transparent; border-color: var(--line); }
+  .pickbar .btn.ghost:hover { border-color: var(--bg); }
   @media (max-width: 600px) {
     h1 { font-size: 27px; }
     .item { grid-template-columns: 20px 1fr; padding: 10px; }
     .item .acts { grid-column: 2; flex-direction: row; min-width: 0; }
     .item .acts .btn { flex: 1; }
     .seg { padding: 6px 10px; font-size: 13px; }
+    body.picking .toast { bottom: 108px; }
   }
 </style>
 </head>
@@ -147,8 +164,8 @@
       <button id="reload" class="btn" type="button">새로고침</button>
     </div>
     <div class="bulk">
-      <button id="openSel" class="btn" type="button">열기</button>
-      <button id="markSel" class="btn primary" type="button">확인함</button>
+      <button id="openSel" class="btn primary" type="button">일괄 열기</button>
+      <button id="markSel" class="btn" type="button">확인함</button>
       <button id="unmarkSel" class="btn" type="button">미확인으로</button>
       <span class="hint" id="bulkhint"></span>
     </div>
@@ -163,6 +180,13 @@
   <footer>
     확인 상태는 시트 <code>시트1</code>의 H열(확인여부)에 저장돼요. 확인함을 누르면 이 화면에서 사라지고 아카이브 탭으로 옮겨져요.
   </footer>
+</div>
+
+<div id="pickbar" class="pickbar" hidden>
+  <span id="pbcount" class="pc"></span>
+  <button id="pbOpen" class="btn open" type="button">일괄 열기</button>
+  <button id="pbDone" class="btn" type="button">확인함</button>
+  <button id="pbClear" class="btn ghost" type="button">선택 해제</button>
 </div>
 
 <dialog id="dlg">
@@ -255,6 +279,23 @@
     return PALETTE[s % PALETTE.length];
   }
   const catOf = (it) => (it.category || "기타").trim() || "기타";
+
+  // 카드 배지에 어느 사이트에서 온 자료인지 보여줘요. 링크 도메인으로 알아보고, 모르면 도메인 그대로 써요.
+  const SITE_HOST = {
+    "postype.com": "포스타입", "tumblbug.com": "텀블벅", "utoimage.com": "유토이미지",
+    "epicgames.com": "에픽게임즈", "steampowered.com": "스팀", "gog.com": "GOG", "indiegala.com": "인디갈라",
+    "creativefabrica.com": "크리에이티브 패브리카", "designbundles.net": "디자인번들", "designbundles.com": "디자인번들",
+    "creativemarket.com": "크리에이티브 마켓", "codester.com": "Codester", "gamerpower.com": "게임파워",
+    "booth.pm": "BOOTH", "clip-studio.com": "클립스튜디오", "youtube.com": "유튜브", "youtu.be": "유튜브",
+    "pinterest.com": "핀터레스트", "naver.com": "네이버", "gov.kr": "보조금24",
+  };
+  const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+  function siteName(it) {
+    const host = hostOf(it.link) || hostOf(it.url);
+    if (!host) return "";
+    for (const [k, v] of Object.entries(SITE_HOST)) if (host === k || host.endsWith("." + k)) return v;
+    return host;
+  }
 
   // 시트의 한 줄을 화면용 객체로. row 는 시트 행 번호(헤더가 1행이라 데이터는 2행부터).
   function normalize(raw, i) {
@@ -375,7 +416,7 @@
 
   async function setChecked(rows, checked, quiet) {
     const want = rows.filter((r) => Number.isFinite(r));
-    if (!want.length) return;
+    if (!want.length) return true;
     const map = byRow();
     const before = want.map((r) => [r, map.get(r) ? map.get(r).checked : null]);
     for (const r of want) { const it = map.get(r); if (it) it.checked = checked; }
@@ -386,15 +427,17 @@
       const d = await post({ action: "markChecked", rows: want, checked, sheet: SHEET_TAB });
       if (!quiet) toast(checked ? want.length + "개를 확인함으로 옮겼어요" : want.length + "개를 미확인으로 되돌렸어요");
       if (d && d.updated != null && d.updated !== want.length) toast("시트에는 " + d.updated + "개만 반영됐어요. 새로고침해서 확인해 주세요.", true);
+      return true;
     } catch (e) {
       // 응답을 못 읽어도 값은 이미 들어갔을 수 있어요. 한 번 더 보내 두고(true/false 를 쓰는 거라 같은 값이면 안전),
       // 시트를 다시 읽어 실제로 들어갔는지 확인해요.
       try { await postBody({ action: "markChecked", rows: want, checked: checked, sheet: SHEET_TAB }, "no-cors"); } catch {}
       const ok = await verify(rows, checked);
-      if (ok) { if (!quiet) toast(want.length + "개가 시트에 반영된 걸 확인했어요"); return; }
+      if (ok) { if (!quiet) toast(want.length + "개가 시트에 반영된 걸 확인했어요"); return true; }
       for (const [r, was] of before) { const it = map.get(r); if (it && was != null) it.checked = was; }
       render();
       toast("시트에 쓰지 못했어요. 연결 설정과 웹 앱 액세스(모든 사용자)를 확인하고 다시 눌러 주세요.", true);
+      return false;
     }
   }
 
@@ -436,22 +479,50 @@
     return filtered();
   }
 
-  function openMany(list) {
-    const urls = [...new Set(list.map((i) => safeUrl(i.link)).filter(Boolean))];
+  // 체크는 그 카드만 바꿔서 스크롤이 튀지 않게 해요
+  function setPick(row, on) {
+    on ? state.pick.add(row) : state.pick.delete(row);
+    const li = document.querySelector('.item[data-row="' + row + '"]');
+    if (li) {
+      li.classList.toggle("picked", on);
+      const cb = li.querySelector("input.pick");
+      if (cb) cb.checked = on;
+    }
+    updateBulk();
+  }
+  function setPickMany(rows, on) {
+    for (const r of rows) on ? state.pick.add(r) : state.pick.delete(r);
+    for (const li of document.querySelectorAll(".item[data-row]")) {
+      const on2 = state.pick.has(Number(li.dataset.row));
+      li.classList.toggle("picked", on2);
+      const cb = li.querySelector("input.pick");
+      if (cb) cb.checked = on2;
+    }
+    updateBulk();
+  }
+
+  // 열기와 동시에 확인 처리: 실제로 열린 항목만 시트의 확인여부(H열)에 표시해요
+  async function openMany(list) {
+    const targets = list.filter((i) => safeUrl(i.link));
+    const urls = [...new Set(targets.map((i) => safeUrl(i.link)))];
     if (!urls.length) { toast("열 링크가 없어요", true); return; }
-    let opened = 0;
+    const openedUrls = new Set();
     for (const u of urls) {
       let w = null;
       try { w = window.open(u, "_blank"); } catch {}
-      if (w) { try { w.opener = null; } catch {} opened++; }
+      if (w) { try { w.opener = null; } catch {} openedUrls.add(u); }
     }
+    const opened = openedUrls.size;
     if (opened === 0) {
       toast("브라우저가 새 탭을 막았어요. 주소창 오른쪽의 팝업 차단을 허용한 뒤 다시 눌러 주세요. 링크 복사로도 열 수 있어요.", true);
-    } else if (opened < urls.length) {
-      toast("팝업 차단 때문에 " + urls.length + "개 중 " + opened + "개만 열렸어요. 이 사이트의 팝업을 허용하고 다시 눌러 주세요.", true);
-    } else {
-      toast(urls.length + "개를 새 탭으로 열었어요");
+      return;
     }
+    const partial = opened < urls.length;
+    const rows = [...new Set(targets.filter((i) => openedUrls.has(safeUrl(i.link)) && !i.checked).map((i) => i.row))];
+    const where = partial ? opened + "개만 열렸어요 (" + urls.length + "개 중)" : opened + "개를 새 탭으로 열었어요";
+    if (!rows.length) { toast(where, partial); return; }
+    const ok = await setChecked(rows, true, true);
+    if (ok) toast(where + (partial ? " · 연 " : " · ") + rows.length + "개를 확인 처리했어요", partial);
   }
 
   async function copyLinks() {
@@ -474,15 +545,20 @@
     const url = safeUrl(it.link);
     const picked = state.pick.has(it.row);
     const color = colorOf(catOf(it));
-    return h("li", { class: "item" + (it.checked ? " on" : ""), style: "--cat:" + color },
-      h("input", { class: "pick", type: "checkbox", checked: picked, "aria-label": "선택: " + it.title, onchange: (e) => {
-        e.target.checked ? state.pick.add(it.row) : state.pick.delete(it.row);
-        render(false);
-      } }),
+    const site = siteName(it);
+    // 카드의 빈 여백을 눌러도 선택이 토글돼요. 링크·버튼·체크박스는 원래 역할대로 동작해요.
+    return h("li", { class: "item" + (it.checked ? " on" : "") + (picked ? " picked" : ""), style: "--cat:" + color, "data-row": it.row,
+      onclick: (e) => {
+        if (e.target.closest("a,button,input,label,summary,details")) return;
+        setPick(it.row, !state.pick.has(it.row));
+      } },
+      h("input", { class: "pick", type: "checkbox", checked: picked, "aria-label": "선택: " + it.title,
+        onchange: (e) => setPick(it.row, e.target.checked) }),
       h("div", { class: "main" },
         url ? h("a", { class: "title", href: url, target: "_blank", rel: "noopener noreferrer" }, it.title)
             : h("span", { class: "title" }, it.title),
         h("div", { class: "flags" },
+          site ? h("span", { class: "flag site", title: "사이트: " + (hostOf(it.link) || site) }, site) : null,
           h("span", { class: "flag cat" }, catOf(it)),
           it.date ? h("span", { class: "flag" }, it.date) : null,
           it.format ? h("span", { class: "flag file" }, it.format) : null,
@@ -532,7 +608,9 @@
         }
         for (const [day, items] of groups) {
           main.append(h("section", { class: "daygroup" },
-            h("h2", {}, day, h("span", { class: "count" }, items.length + "건")),
+            h("h2", {}, day, h("span", { class: "count" }, items.length + "건"),
+              h("span", { class: "gacts" },
+                h("button", { class: "gbtn", type: "button", "aria-label": day + " 일괄 열기", onclick: () => openMany(items) }, "일괄 열기 (" + items.length + ")"))),
             h("ul", { class: "list" }, items.map(card))));
         }
       }
@@ -545,13 +623,17 @@
       " · 미확인 " + todo + "건 · 아카이브 " + done + "건 · 모두 " + all.length + "건",
       state.demo ? "" : h("span", {}, " · "), state.demo ? "" : h("a", { href: "https://docs.google.com/spreadsheets/d/1iEG9fWRiv1Uc3Vv2Gaxqb0ZbTVnFoU6b20ze62sWdGk/edit", target: "_blank", rel: "noopener noreferrer", style: "color:var(--teal);font-weight:600" }, "시트 열기"));
 
-    // 일괄 버튼은 선택이 있으면 선택, 없으면 지금 걸러진 목록을 대상으로 해요
+    updateBulk();
+  }
+
+  // 일괄 버튼은 선택이 있으면 선택, 없으면 지금 걸러진 목록을 대상으로 해요
+  function updateBulk() {
     const t = target();
+    const list = filtered();
     const pickMode = state.pick.size > 0;
-    const label = (pickMode ? "선택 " : "지금 목록 ") + t.length + "개";
-    $("#openSel").textContent = label + " 열기";
-    $("#markSel").textContent = label + " 확인함";
-    $("#unmarkSel").textContent = label + " 미확인";
+    $("#openSel").textContent = "일괄 열기 (" + t.length + ")";
+    $("#markSel").textContent = (pickMode ? "확인함" : "일괄 확인") + " (" + t.length + ")";
+    $("#unmarkSel").textContent = (pickMode ? "미확인" : "일괄 미확인") + " (" + t.length + ")";
     $("#openSel").disabled = !t.length;
     $("#markSel").disabled = !t.length || !t.some((i) => !i.checked);
     $("#unmarkSel").disabled = !t.length || !t.some((i) => i.checked);
@@ -559,6 +641,15 @@
     $("#bulkhint").textContent = pickMode ? "체크한 항목에 적용돼요" : "체크하지 않으면 지금 보이는 목록 전체에 적용돼요";
     $("#selcount").textContent = pickMode ? state.pick.size + "개 선택됨" : "선택 없음";
     $("#pickAll").checked = list.length > 0 && list.every((i) => state.pick.has(i.row));
+    // 1개라도 체크하면 어느 탭에서든 아래에서 일괄 열기 바가 올라와요
+    $("#pickbar").hidden = !pickMode;
+    document.body.classList.toggle("picking", pickMode);
+    if (pickMode) {
+      $("#pbcount").textContent = state.pick.size + "개 선택";
+      $("#pbOpen").textContent = "일괄 열기 (" + state.pick.size + ")";
+      $("#pbDone").textContent = "확인함 (" + state.pick.size + ")";
+      $("#pbDone").hidden = ![...state.pick].some((row) => { const it = state.items.find((i) => i.row === row); return it && !it.checked; });
+    }
   }
 
   document.querySelectorAll(".seg").forEach((b) => b.addEventListener("click", () => {
@@ -578,10 +669,16 @@
   });
   $("#pickAll").addEventListener("change", (e) => {
     state.pick.clear();
-    if (e.target.checked) for (const i of filtered()) state.pick.add(i.row);
-    render();
+    setPickMany(e.target.checked ? filtered().map((i) => i.row) : [], e.target.checked);
   });
   $("#copyLinks").addEventListener("click", (e) => { e.preventDefault(); copyLinks(); });
+
+  // 아래에서 올라오는 선택 바
+  $("#pbOpen").addEventListener("click", () => openMany(target()));
+  $("#pbDone").addEventListener("click", () => {
+    setChecked(target().filter((i) => !i.checked).map((i) => i.row), true);
+  });
+  $("#pbClear").addEventListener("click", () => { state.pick.clear(); setPickMany([], false); });
 
   const dlg = $("#dlg");
   $("#settings").addEventListener("click", () => { $("#url").value = key(); dlg.showModal(); });

@@ -105,10 +105,8 @@
   .gbtn.primary { color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
   .gbtn:disabled { opacity: .42; cursor: not-allowed; }
   .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
-  .card { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; }
+  .card { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; cursor: pointer; }
   .card.picked { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
-  .cbody-link { display: flex; flex-direction: column; flex: 1; text-decoration: none; color: inherit; }
-  .cbody-link:hover .ctitle { text-decoration: underline; text-underline-offset: 2px; }
   .card.done .ph img, .card.done .ph .noimg { opacity: .45; }
   .card.done .ctitle, .card.done .csub { opacity: .6; }
   .ph { display: block; position: relative; width: 100%; padding: 0; border: 0; aspect-ratio: 4 / 3; background: var(--line); overflow: hidden; color: inherit; font: inherit; text-align: left; cursor: pointer; }
@@ -121,9 +119,11 @@
   .pickwrap { position: absolute; top: 6px; right: 6px; z-index: 2; display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; background: rgba(255,255,255,.92); border-radius: 7px; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
   .pickwrap input { width: 17px; height: 17px; margin: 0; accent-color: var(--teal); cursor: pointer; }
   .body { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
-  .ctitle { font-weight: 600; font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ctitle { display: -webkit-box; overflow: hidden; font-weight: 600; font-size: 13px; line-height: 1.35; color: inherit; text-decoration: none; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  a.ctitle:hover { text-decoration: underline; text-underline-offset: 2px; }
   .csub { display: flex; flex-wrap: wrap; gap: 3px 6px; color: var(--muted); font-size: 11px; }
   .tag { padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; }
+  .tag.site { font-weight: 600; color: var(--teal); border-color: var(--teal); }
   .cacts { margin-top: auto; padding: 6px 8px 8px; display: flex; gap: 6px; }
   .cacts button { flex: 1; padding: 5px 4px; font: 600 11px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
   .cacts .star[aria-pressed="true"] { color: var(--on-yellow); background: var(--yellow); border-color: var(--yellow); }
@@ -136,11 +136,22 @@
   .toast[hidden] { display: none; }
   .toast.bad { color: #fff; background: var(--red); }
   .toast button { flex: none; padding: 2px 0; font: 600 13px var(--body); color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; opacity: .95; }
+  body.picking .toast { bottom: 84px; }
+
+  /* 선택하면 아래에서 올라오는 일괄 작업 바 (모든 탭 공통) */
+  .pickbar { position: fixed; left: 50%; bottom: 14px; z-index: 8; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: calc(100% - 24px); padding: 8px 10px; color: var(--bg); background: var(--ink); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.32); transform: translateX(-50%); }
+  .pickbar[hidden] { display: none; }
+  .pickbar .pc { margin: 0 4px 0 2px; font: 600 12px var(--body); white-space: nowrap; }
+  .pickbar .btn { padding: 6px 12px; color: var(--ink); background: var(--surface); border-color: transparent; }
+  .pickbar .btn.open { font-weight: 700; color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .pickbar .btn.ghost { color: var(--bg); background: transparent; border-color: var(--line); }
+  .pickbar .btn.ghost:hover { border-color: var(--bg); }
 
   @media (max-width: 700px) {
     .bar { position: static; }
     .tools input[type=search] { flex: 1 1 120px; }
     .selcount { display: none; }
+    body.picking .toast { bottom: 108px; }
   }
   @media (max-width: 600px) {
     h1 { font-size: 28px; }
@@ -197,8 +208,8 @@
       <label><input type="checkbox" id="onlyStar"> 저장한 것만</label>
     </div>
     <div class="bulk">
-      <button id="openSel" class="btn" type="button">열기</button>
-      <button id="markSel" class="btn primary" type="button">확인함</button>
+      <button id="openSel" class="btn primary" type="button">일괄 열기</button>
+      <button id="markSel" class="btn" type="button">확인함</button>
       <button id="unmarkSel" class="btn" type="button">미확인으로</button>
       <label><input type="checkbox" id="pickAll"> 지금 보이는 전체</label>
       <a href="#" id="copyLinks" class="copy" role="button">링크 복사</a>
@@ -210,6 +221,13 @@
   <footer>저장(★)과 확인 표시는 이 브라우저에만 남아요. 확인한 항목은 아카이브 탭에 모여요.</footer>
 </div>
 
+<div id="pickbar" class="pickbar" hidden>
+  <span id="pbcount" class="pc"></span>
+  <button id="pbOpen" class="btn open" type="button">일괄 열기</button>
+  <button id="pbDone" class="btn" type="button">확인함</button>
+  <button id="pbClear" class="btn ghost" type="button">선택 해제</button>
+</div>
+
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
 <script>
@@ -217,6 +235,27 @@
   const CATS = [["game", "게임"], ["design", "디자인 소스"], ["photo", "사진"], ["gov", "지원금·공지"], ["trial", "체험단"], ["etc", "기타"]];
   const CAT_NAME = Object.fromEntries(CATS);
   const catOf = (i) => (CAT_NAME[i.category] ? i.category : "etc");
+  // 카드 배지에 사이트 이름을 한국어로 보여줘요.
+  const SOURCE_KO = {
+    "Creative Fabrica": "크리에이티브 패브리카", "Creative Market": "크리에이티브 마켓", "디자인번들": "디자인번들",
+    "유토이미지": "유토이미지", "Codester": "Codester", "Epic Games": "에픽게임즈", "GamePower": "게임파워",
+    "텀블벅 체험단": "텀블벅", "보조금24": "보조금24", "Steam": "스팀", "GOG": "GOG", "인디갈라": "인디갈라",
+    "Postype": "포스타입", "BOOTH": "BOOTH",
+  };
+  const SITE_HOST = {
+    "postype.com": "포스타입", "tumblbug.com": "텀블벅", "utoimage.com": "유토이미지",
+    "epicgames.com": "에픽게임즈", "steampowered.com": "스팀", "gog.com": "GOG", "indiegala.com": "인디갈라",
+    "creativefabrica.com": "크리에이티브 패브리카", "designbundles.net": "디자인번들", "designbundles.com": "디자인번들",
+    "codester.com": "Codester", "gamerpower.com": "게임파워", "booth.pm": "BOOTH", "gov.kr": "보조금24",
+  };
+  const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+  const siteName = (it) => {
+    const src = String(it.source || "").trim();
+    if (SOURCE_KO[src]) return SOURCE_KO[src];
+    const host = hostOf(it.url);
+    for (const [k, v] of Object.entries(SITE_HOST)) if (host === k || host.endsWith("." + k)) return v;
+    return src || host || "링크";
+  };
   const PINNED_SOURCES = ["Creative Fabrica", "디자인번들"]; // 상단에 항상 고정으로 보여줄 출처
   // 탬퍼몽키 스크립트가 보낸 항목(Creative Fabrica·디자인번들·Creative Market)을 읽어올 Apps Script 웹 앱 주소 (…/exec). 비워두면 안 읽어요.
   const HUB_URL = "https://script.google.com/macros/s/AKfycbwjvfWSvjrNo6O3ULle4ijdKCkF4JdM1TuOLRVExvo3B5IkZgXopjs9wd2zMKbf0ryK/exec";
@@ -287,23 +326,10 @@
     return `${d.getMonth() + 1}/${d.getDate()}(${WEEK[d.getDay()]}) ${hh}:${mm}`;
   }
 
-  // Creative Market 무료 상품은 화요일 0시 ~ 다음 월요일 23:59(미국 중부)이라 매주 바뀌어요.
-  // 허브에서 들어와 마감일이 비어 있는 항목은 그 주의 월요일 마감으로 계산해요.
-  const CT_FMT = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit",
-    hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false, weekday: "short" });
-  function ctParts(d) {
-    const o = {};
-    for (const p of CT_FMT.formatToParts(d)) if (p.type !== "literal") o[p.type] = p.value;
-    return o;
-  }
-  function cmDeadline(firstSeen) {
-    const base = firstSeen ? new Date(firstSeen) : new Date();
-    if (isNaN(base)) return null;
-    const p = ctParts(base);
-    const wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday];
-    const off = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - base.getTime();
-    const end = Date.UTC(+p.year, +p.month - 1, +p.day + (1 - wd + 7) % 7, 23, 59, 59) - off;
-    return new Date(end).toISOString();
+  // 크리에이티브 마켓은 한정무료 목록에서 빼기로 했어요. 어느 경로로 들어와도 화면에 뜨지 않게 거름.
+  function isBanned(it) {
+    const src = String(it.source || "").trim().toLowerCase();
+    return src === "creative market" || /creativemarket\.com/i.test(String(it.url || ""));
   }
 
   // 지금 탭(미확인/아카이브/전체)에 들어가는 항목
@@ -381,17 +407,24 @@
     const url = safeUrl(it.url);
     const isNew = it.first_seen && Date.now() - new Date(it.first_seen) < 864e5;
     const starred = state.star.has(it.id), done = state.done.has(it.id), picked = state.pick.has(it.id);
-    return h("li", { class: "card" + (done ? " done" : "") + (picked ? " picked" : ""), "data-id": it.id },
+    // 카드의 빈 여백을 눌러도 선택이 토글돼요. 링크·버튼·체크박스는 원래 역할대로 동작해요.
+    return h("li", { class: "card" + (done ? " done" : "") + (picked ? " picked" : ""), "data-id": it.id,
+      onclick: (e) => {
+        if (e.target.closest("a,button,input,label,summary,details")) return;
+        setPick(it.id, !state.pick.has(it.id));
+      } },
       h("label", { class: "pickwrap", title: "선택" },
         h("input", { class: "pick", type: "checkbox", checked: picked, "aria-label": "선택: " + it.title,
           onchange: (e) => setPick(it.id, e.target.checked) })),
       photo(it, { "aria-pressed": String(picked), "aria-label": "선택 토글: " + it.title,
         onclick: () => setPick(it.id, !state.pick.has(it.id)) },
         stamp(n, it.badge), done ? h("span", { class: "flag done" }, "확인") : isNew ? h("span", { class: "flag new" }, "신규") : null),
-      h("a", { class: "cbody-link", href: url || false, target: "_blank", rel: "noopener noreferrer", title: it.title },
-        h("div", { class: "body" },
-          h("span", { class: "ctitle" }, it.title),
-          h("span", { class: "csub" }, (it.tags || []).filter(Boolean).slice(0, 2).map((t) => h("span", { class: "tag" }, t))))),
+      h("div", { class: "body" },
+        url ? h("a", { class: "ctitle", href: url, target: "_blank", rel: "noopener noreferrer", title: it.title }, it.title)
+            : h("span", { class: "ctitle" }, it.title),
+        h("span", { class: "csub" },
+          h("span", { class: "tag site", title: "사이트: " + (it.source || siteName(it)) }, siteName(it)),
+          (it.tags || []).filter(Boolean).slice(0, 2).map((t) => h("span", { class: "tag" }, t)))),
       h("div", { class: "cacts" },
         h("button", { class: "star", "aria-pressed": String(starred), "aria-label": starred ? "저장 해제" : "저장", onclick: () => toggleStar(it.id) }, starred ? "★ 저장됨" : "☆ 저장"),
         h("button", { onclick: () => applyDone([it.id], !done) }, done ? "되돌리기" : "확인함")));
@@ -449,22 +482,31 @@
   }
 
   // 섹션 제목을 출처(사이트 이름)로 묶어서 보여줄 때 쓰는 고정 순서. 목록에 없는 출처는 뒤에 가나다순으로 붙음.
-  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "Creative Market", "유토이미지", "Codester", "텀블벅 체험단",
+  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "Codester", "텀블벅 체험단",
     "Epic Games", "GamePower", "보조금24"];
 
   function updateBulk() {
     const t = target();
     const pickMode = state.pick.size > 0;
     const n = pickMode ? state.pick.size : t.length;
-    $("#openSel").textContent = pickMode ? "선택 " + n + "개 열기" : "일괄 열기";
-    $("#markSel").textContent = pickMode ? "선택 " + n + "개 확인함" : "일괄 확인";
-    $("#unmarkSel").textContent = pickMode ? "선택 " + n + "개 미확인" : "일괄 미확인";
+    $("#openSel").textContent = "일괄 열기 (" + n + ")";
+    $("#markSel").textContent = (pickMode ? "확인함" : "일괄 확인") + " (" + n + ")";
+    $("#unmarkSel").textContent = (pickMode ? "미확인" : "일괄 미확인") + " (" + n + ")";
     $("#openSel").disabled = !t.length;
     $("#markSel").disabled = !t.some((i) => !state.done.has(i.id));
     $("#unmarkSel").disabled = !t.some((i) => state.done.has(i.id));
     const list = visible().sort(cmp);
     $("#pickAll").checked = list.length > 0 && list.every((i) => state.pick.has(i.id));
     $("#selcount").textContent = pickMode ? state.pick.size + "개 선택됨" : "선택 없음 · 지금 보이는 " + t.length + "개";
+    // 1개라도 체크하면 어느 탭에서든 아래에서 일괄 열기 바가 올라와요
+    $("#pickbar").hidden = !pickMode;
+    document.body.classList.toggle("picking", pickMode);
+    if (pickMode) {
+      $("#pbcount").textContent = state.pick.size + "개 선택";
+      $("#pbOpen").textContent = "일괄 열기 (" + state.pick.size + ")";
+      $("#pbDone").textContent = "확인함 (" + state.pick.size + ")";
+      $("#pbDone").hidden = ![...state.pick].some((id) => !state.done.has(id));
+    }
   }
 
   function render() {
@@ -489,10 +531,11 @@
       if (!g.length) continue;
       main.append(h("section", { class: "group" },
         h("h2", {}, src, h("span", { class: "count" }, g.length + "건"),
-          state.tab === "todo" ? h("span", { class: "gacts" },
-            h("button", { class: "gbtn", type: "button", "aria-label": src + " 일괄 열기", onclick: () => openMany(g) }, "일괄 열기"),
-            h("button", { class: "gbtn primary", type: "button", "aria-label": src + " 일괄 확인", onclick: () => applyDone(g.map((i) => i.id), true) }, "일괄 확인")
-          ) : null),
+          h("span", { class: "gacts" },
+            h("button", { class: "gbtn primary", type: "button", "aria-label": src + " 일괄 열기", onclick: () => openMany(g) }, "일괄 열기 (" + g.length + ")"),
+            state.tab === "archive" ? null
+              : h("button", { class: "gbtn", type: "button", "aria-label": src + " 일괄 확인", onclick: () => applyDone(g.map((i) => i.id), true) }, "일괄 확인 (" + g.length + ")")
+          )),
         h("ul", { class: "gallery" }, g.map(card))));
     }
 
@@ -511,12 +554,18 @@
     updateBulk();
   }
 
+  // 확인/미확인 값을 바꾸기만 하고 화면은 건드리지 않아요 (열기+확인을 한 토스트로 묶을 때 씀)
+  function markDone(ids, on) {
+    const changed = ids.filter((id) => state.done.has(id) !== on);
+    for (const id of changed) on ? state.done.add(id) : state.done.delete(id);
+    if (changed.length) store.set(K_DONE, [...state.done]);
+    return changed;
+  }
+
   // 확인/미확인 일괄 처리 (이 브라우저 저장소에만 남아요)
   function applyDone(ids, on) {
-    const changed = ids.filter((id) => state.done.has(id) !== on);
+    const changed = markDone(ids, on);
     if (!changed.length) { toast(on ? "이미 모두 확인한 항목이에요" : "이미 모두 미확인 항목이에요"); return; }
-    for (const id of changed) on ? state.done.add(id) : state.done.delete(id);
-    store.set(K_DONE, [...state.done]);
     state.pick.clear();
     render();
     toast(on ? changed.length + "개를 확인으로 옮겼어요" : changed.length + "개를 미확인으로 되돌렸어요", {
@@ -529,22 +578,32 @@
     });
   }
 
+  // 열기와 동시에 확인 처리: 실제로 열린 항목만 확인으로 옮겨요 (팝업이 막힌 항목은 그대로 둠)
   function openMany(list) {
-    const urls = [...new Set(list.map((i) => safeUrl(i.url)).filter(Boolean))];
+    const targets = list.filter((i) => safeUrl(i.url));
+    const urls = [...new Set(targets.map((i) => safeUrl(i.url)))];
     if (!urls.length) { toast("열 링크가 없어요", { bad: true }); return; }
-    let opened = 0;
+    const openedUrls = new Set();
     for (const u of urls) {
       let w = null;
       try { w = window.open(u, "_blank"); } catch {}
-      if (w) { try { w.opener = null; } catch {} opened++; }
+      if (w) { try { w.opener = null; } catch {} openedUrls.add(u); }
     }
+    const opened = openedUrls.size;
+    const doneIds = targets.filter((i) => openedUrls.has(safeUrl(i.url)) && !state.done.has(i.id)).map((i) => i.id);
+    const changed = markDone(doneIds, true);
+    if (opened) { state.pick.clear(); render(); }
     if (opened === 0) {
       toast("브라우저가 새 탭을 막았어요. 주소창의 팝업 차단을 허용한 뒤 다시 눌러 주세요. 링크 복사로도 열 수 있어요.", { bad: true, copy: true });
-    } else if (opened < urls.length) {
-      toast("팝업 차단 때문에 " + urls.length + "개 중 " + opened + "개만 열렸어요. 이 사이트의 팝업을 허용하고 다시 눌러 주세요.", { bad: true, copy: true });
-    } else {
-      toast(urls.length + "개를 새 탭으로 열었어요");
+      return;
     }
+    if (opened < urls.length) {
+      toast(opened + "개만 열렸어요 (" + urls.length + "개 중). 팝업 차단을 허용한 뒤 다시 눌러 주세요.", { bad: true, copy: true });
+      return;
+    }
+    toast(opened + "개를 새 탭으로 " + (changed.length ? "열고 " + changed.length + "개를 확인 처리했어요" : "열었어요"), {
+      undo: changed.length ? () => { markDone(changed, false); render(); toast("확인 표시를 되돌렸어요"); } : null,
+    });
   }
 
   async function copyLinks() {
@@ -575,8 +634,6 @@
       S("p3", "design", "오늘의 무료 크래프트 파일", "Creative Fabrica", null, ["데일리 기프트"], "", 1),
       S("p4", "design", "이번 주 무료 폰트 1", "디자인번들", d(4), ["이번 주 무료"], "", 1, PH("DB1", "7C3AED")),
       S("p5", "design", "이번 주 무료 디자인 1", "디자인번들", d(4), ["이번 주 무료"], "", 1, PH("DB2", "7C3AED")),
-      S("p6", "design", "이번 주 무료 상품 1", "Creative Market", d(3), ["이번 주 무료"], "", 1, PH("CM1", "0D9488")),
-      S("p7", "design", "이번 주 무료 상품 2", "Creative Market", d(3), ["이번 주 무료"], "", 1, PH("CM2", "0D9488")),
       S("p8", "design", "무료 코드 템플릿 1", "Codester", null, ["무료"], "", 10, PH("CS1", "DC2626")),
       S("p9", "design", "무료 코드 템플릿 2", "Codester", null, ["무료"], "", 10, PH("CS2", "DC2626")),
       S("p10", "trial", "체험단 모집 프로젝트 1", "텀블벅 체험단", d(5), ["체험단"], "", 6, PH("TB1", "2563EB")),
@@ -611,10 +668,8 @@
       } catch (e) { console.warn("허브 데이터를 못 읽었어요", e); }
     }
 
-    // Creative Market은 주간 무료라 마감일이 꼭 있어야 해요. 허브에서 온 항목처럼 비어 있으면 그 주 마감을 계산해요.
-    for (const it of items) {
-      if (it.source === "Creative Market" && !it.deadline) it.deadline = cmDeadline(it.first_seen);
-    }
+    // 크리에이티브 마켓은 어느 쪽 데이터에서 왔든 한정무료 허브에서는 빼요.
+    items = items.filter((it) => !isBanned(it));
 
     // 크롤러처럼 마감이 하루 지난 항목은 목록에서 빼요(이미 확인한 항목은 아카이브에 남겨요).
     const dayAgo = Date.now() - 864e5;
@@ -658,6 +713,13 @@
     setPickMany(ids, e.target.checked);
   });
   $("#copyLinks").addEventListener("click", (e) => { e.preventDefault(); copyLinks(); });
+
+  // 아래에서 올라오는 선택 바
+  $("#pbOpen").addEventListener("click", () => openMany(target()));
+  $("#pbDone").addEventListener("click", () => {
+    applyDone(target().filter((i) => !state.done.has(i.id)).map((i) => i.id), true);
+  });
+  $("#pbClear").addEventListener("click", () => { state.pick.clear(); setPickMany([], false); });
 
   load();
 })();
