@@ -287,6 +287,25 @@
     return `${d.getMonth() + 1}/${d.getDate()}(${WEEK[d.getDay()]}) ${hh}:${mm}`;
   }
 
+  // Creative Market 무료 상품은 화요일 0시 ~ 다음 월요일 23:59(미국 중부)이라 매주 바뀌어요.
+  // 허브에서 들어와 마감일이 비어 있는 항목은 그 주의 월요일 마감으로 계산해요.
+  const CT_FMT = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false, weekday: "short" });
+  function ctParts(d) {
+    const o = {};
+    for (const p of CT_FMT.formatToParts(d)) if (p.type !== "literal") o[p.type] = p.value;
+    return o;
+  }
+  function cmDeadline(firstSeen) {
+    const base = firstSeen ? new Date(firstSeen) : new Date();
+    if (isNaN(base)) return null;
+    const p = ctParts(base);
+    const wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday];
+    const off = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - base.getTime();
+    const end = Date.UTC(+p.year, +p.month - 1, +p.day + (1 - wd + 7) % 7, 23, 59, 59) - off;
+    return new Date(end).toISOString();
+  }
+
   // 지금 탭(미확인/아카이브/전체)에 들어가는 항목
   function tabOf(it) {
     if (state.tab === "todo") return !state.done.has(it.id);
@@ -590,6 +609,11 @@
         if (d.updated && (!updated || d.updated > updated)) updated = d.updated;
         ok = true;
       } catch (e) { console.warn("허브 데이터를 못 읽었어요", e); }
+    }
+
+    // Creative Market은 주간 무료라 마감일이 꼭 있어야 해요. 허브에서 온 항목처럼 비어 있으면 그 주 마감을 계산해요.
+    for (const it of items) {
+      if (it.source === "Creative Market" && !it.deadline) it.deadline = cmDeadline(it.first_seen);
     }
 
     if (ok) {
