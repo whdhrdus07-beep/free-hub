@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:32:43+09:00",
+  "updated": "2026-12-03T15:05:00+09:00",
   "items": [
     {
       "id": "utoimage-free",
@@ -113,6 +113,22 @@
       "added": "2026-12-03"
     },
     {
+      "id": "ref-claude-skills-top8-official15",
+      "name": "깃허브 스타 TOP 8 클로드 스킬 & 공식 스킬 15개 가이드",
+      "desc": "깃허브 인기 클로드 스킬 8개(mattpocock/skills, obra/superpowers, affaan-m/ECC, andrej-karpathy-skills, anthropics/skills, ui-ux-pro-max-skill, graphify, caveman)와 앤트로픽 공식 스킬 15개(docx/xlsx/pptx/pdf, theme-factory, canvas-design, frontend-design, internal-comms, discernment-nudge, skill-creator 등) 세팅 가이드.",
+      "url": "https://everyai.co.kr/posts/claude-official-skills-15?from=yt-post&post=c29",
+      "category": "AI·프롬프트",
+      "source": "에브리 AI · everyai.co.kr",
+      "tags": [
+        "클로드 스킬",
+        "앤트로픽 공식",
+        "3P 보고",
+        "스킬 세팅"
+      ],
+      "prompt": "# 클로드 스킬 세팅 (앤트로픽 공식 15개 + 깃허브 스타 TOP 8)\n\n[켜는 순서] 설정 › 기능에서 Create and edit files 켜기 → Customize › Skills에서 스킬 토글 → 아래 문장 그대로 시키기\n\n## 01 주간 보고 3P (internal-comms)\n[팀 이름] 이번 주 메모야. 3P 업데이트로 써 줘.\n(메모를 아래에 그대로 붙여 넣기)\n→ Progress·Plans·Problems 칸마다 1~3문장, 30~60초에 읽히는 길이로 나옵니다.\n\n## 02 기획안 빈틈 체크 (discernment-nudge)\n다음 달 팀 워크숍 기획안 짜 줘.\n→ 기획안 밑에 한 번 더 볼 만한 것과 확인 질문 2~3개가 붙습니다. 질문 하나를 그대로 보내면 그 부분만 다시 따집니다. 한 대화에 한 번만 붙습니다.\n\n## 03 발표자료 테마 (theme-factory)\n이 발표자료에 Ocean Depths 테마 입혀 줘.\n(바꿀 때) Sunset Boulevard로 바꿔 줘.\n→ 색 4개와 제목·본문 글꼴을 묶은 테마 10개 중에서 바탕색·강조색·글꼴만 바뀝니다. 마음에 드는 게 없으면 원하는 분위기를 말해 새 테마를 만들게 합니다.\n\n## 공식 스킬 15개 한눈에\ndocx 워드 문서 / xlsx 엑셀 표 / pptx 발표자료 / pdf PDF 읽기·합치기 / doc-coauthoring 기획서 3단계 공동 작성 / internal-comms 주간 보고·뉴스레터 / discernment-nudge 확인 질문 붙이기 / theme-factory 테마 10종 / brand-guidelines 브랜드 색·글꼴 / canvas-design 포스터·그림 / frontend-design 웹 화면 디자인 / algorithmic-art 코드 그림 / slack-gif-creator 슬랙 GIF / skill-creator 내 일을 스킬로 / academy-guide 클로드 강의 추천\n\n## 깃허브 스타 TOP 8 한 줄 요약\n1. mattpocock/skills — 실무 개발자용 코드 작성 스킬 모음 (TypeScript 강사 Matt Pocock의 .agents 폴더).\n2. obra/superpowers — 기획·TDD·디버깅을 한 흐름으로 묶은 에이전트 개발 방법론.\n3. affaan-m/ECC — 스킬·인스팅트·메모리·보안을 묶은 에이전트 성능 최적화 시스템.\n4. multica-ai/andrej-karpathy-skills — 카파시가 짚은 LLM 코딩 함정을 막는 CLAUDE.md 한 장.\n5. anthropics/skills — 앤트로픽 공식 스킬 저장소(위 15개 포함).\n6. nextlevelbuilder/ui-ux-pro-max-skill — 스타일·색·폰트·UX 규칙을 찾아 쓰는 UI/UX 디자인 스킬.\n7. Graphify-Labs/graphify — 코드·문서·SQL을 질의 가능한 지식 그래프로 바꿔 주는 /graphify.\n8. JuliusBrussee/caveman — 원시인 말투로 답하게 해 토큰을 약 65% 아끼는 스킬.",
+      "added": "2026-12-03"
+    },
+    {
       "id": "tip-grayscale-contrast",
       "name": "흑백으로 명도 대비 먼저 잡고 색 입히기",
       "desc": "작업 중인 색이 어색할 땐 화면을 흑백(그레이스케일)으로 바꿔 명도 대비를 먼저 점검하세요. 처음부터 흰색·회색·검정만으로 대비를 또렷하게 잡아 두고 그 위에 색을 입히면 색감이 실패하지 않습니다.",
@@ -125,6 +141,22 @@
         "명도대비",
         "흑백체크",
         "디자인팁"
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "id": "tip-logo-wordmark-symbol",
+      "name": "단어 본질·상징 결합 브랜드 로고 타이포그래피",
+      "desc": "평범한 단어의 의미와 시각적 상징을 글자 형태(워드마크·네거티브 스페이스) 안에 하나로 엮어 내는 브랜드 로고 발상 전환 쇼츠 레퍼런스.",
+      "url": "https://youtube.com/shorts/KMq2Ag8FQLI?si=9W2QjebMgpU6e1zb",
+      "category": "디자인 팁",
+      "source": "YouTube · 야르시대 (@yaru_world)",
+      "kind": "tip",
+      "tags": [
+        "로고",
+        "워드마크",
+        "네거티브 스페이스",
+        "타이포그래피"
       ],
       "added": "2026-12-03"
     },
