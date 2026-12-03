@@ -11,14 +11,14 @@
   :root {
     --bg: #E8EDF1; --surface: #FFFFFF; --ink: #16202E; --muted: #5B6A79;
     --line: #CBD4DC; --red: #D0313A; --on-red: #FFFFFF; --yellow: #FFD84A;
-    --on-yellow: #16202E; --teal: #137A78; --focus: #1B5FD1; --tip: #A05A00; --ai: #6D28D9;
+    --on-yellow: #16202E; --teal: #137A78; --focus: #1B5FD1; --tip: #A05A00; --ai: #6D28D9; --edit: #B0155F;
     --display: "Black Han Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #121A24; --surface: #1A2431; --ink: #E8EEF4; --muted: #95A5B5;
-      --line: #2C3A4A; --red: #FF6B70; --on-red: #16202E; --teal: #4CC3BF; --focus: #7FB0FF; --tip: #F0B45E; --ai: #B79BFF;
+      --line: #2C3A4A; --red: #FF6B70; --on-red: #16202E; --teal: #4CC3BF; --focus: #7FB0FF; --tip: #F0B45E; --ai: #B79BFF; --edit: #FF8FC0;
     }
   }
   * { box-sizing: border-box; }
@@ -148,10 +148,11 @@
 <script>
 (() => {
   // 카테고리 표시 순서와 색. 데이터에 새 카테고리가 생기면 뒤에 자동으로 붙어요.
-  const CAT_ORDER = ["AI·프롬프트", "디자인 팁", "이미지·무드보드", "UI·웹", "국내 아카이브", "영상·모션", "기타"];
+  const CAT_ORDER = ["AI·프롬프트", "디자인 팁", "편집 따라하기", "이미지·무드보드", "UI·웹", "국내 아카이브", "영상·모션", "기타"];
   const CAT_COLOR = {
     "AI·프롬프트": "var(--ai)",
     "디자인 팁": "var(--tip)",
+    "편집 따라하기": "var(--edit)",
     "이미지·무드보드": "var(--teal)",
     "UI·웹": "var(--focus)",
     "국내 아카이브": "var(--red)",
@@ -260,6 +261,7 @@
     const host = hostOf(url);
     const acc = accOf(it.category);
     const isTip = it.kind === "tip";
+    const copyLabel = it.category === "편집 따라하기" ? "원리·공식 복사" : "프롬프트 복사";
     const isVideo = host === "youtu.be" || host === "youtube.com" || host.endsWith(".youtube.com") || host.endsWith(".youtu.be");
     const goLabel = isTip ? "쇼츠 보기 ↗" : isVideo ? "영상 보기 ↗" : "바로가기 ↗";
     const starred = state.star.has(it.id), picked = state.pick.has(it.id);
@@ -287,21 +289,22 @@
         it.category ? h("span", { class: "rtag cat" }, it.category) : null,
         (it.tags || []).filter(Boolean).slice(0, 4).map((t) => h("span", { class: "rtag" }, t))),
       it.prompt ? h("details", { class: "promptbox" },
-        h("summary", {}, "내용 미리보기"),
+        h("summary", {}, it.category === "편집 따라하기" ? "원리·공식 미리보기" : "내용 미리보기"),
         h("pre", {}, it.prompt)) : null,
       h("div", { class: "rfoot" },
-        it.prompt ? copyButton(it) : null,
+        it.prompt ? copyButton(it, copyLabel) : null,
         url ? h("a", { class: "go", href: url, target: "_blank", rel: "noopener noreferrer", "aria-label": it.name + (isTip ? " 쇼츠 열기" : " 열기") }, goLabel) : null));
   }
 
-  function copyButton(it) {
-    const btn = h("button", { class: "copybtn", type: "button", "aria-label": it.name + " 프롬프트 복사",
+  function copyButton(it, label) {
+    const name = label || "프롬프트 복사";
+    const btn = h("button", { class: "copybtn", type: "button", "aria-label": it.name + " " + name,
       onclick: () => copyText(it.prompt, () => {
         btn.textContent = "복사됨 ✓";
         btn.classList.add("ok");
-        setTimeout(() => { btn.textContent = "프롬프트 복사"; btn.classList.remove("ok"); }, 1800);
-        toast("프롬프트를 복사했어요. 원하는 곳에 붙여 넣으세요");
-      }) }, "프롬프트 복사");
+        setTimeout(() => { btn.textContent = name; btn.classList.remove("ok"); }, 1800);
+        toast(name === "원리·공식 복사" ? "원리와 공식을 복사했어요. 원하는 곳에 붙여 넣으세요" : "프롬프트를 복사했어요. 원하는 곳에 붙여 넣으세요");
+      }) }, name);
     return btn;
   }
 
