@@ -244,21 +244,27 @@ def creativefabrica_daily():
     return out
 
 
-def crawl_by_link_pattern(url, pattern, name, category, limit=12, tags=None):
+def crawl_by_link_pattern(url, pattern, name, category, limit=12, tags=None, deadline=None, page_text=None):
     """목록 페이지에서 특정 모양의 상품 링크만 찾아 제목·이미지를 함께 뽑는 범용 함수.
 
     exact 클래스 이름 대신 URL 모양(정규식)으로 상품 카드를 찾기 때문에
     사이트가 디자인을 바꿔도 비교적 잘 버텨요. (디자인번들 어댑터와 같은 방식)
+    page_text 를 주면 이미 받아 둔 HTML을 다시 요청하지 않고 그대로 써요.
     """
     from bs4 import BeautifulSoup
 
-    r = S.get(url, timeout=20)
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "html.parser")
+    r = S.get(url, timeout=20) if page_text is None else None
+    html_text = r.text if r is not None else page_text
+    if r is not None:
+        r.raise_for_status()
+        base = r.url
+    else:
+        base = url
+    soup = BeautifulSoup(html_text, "html.parser")
     rx = re.compile(pattern)
     seen, out = set(), []
     for a in soup.select("a[href]"):
-        href = urljoin(r.url, a["href"].split("?")[0])
+        href = urljoin(base, a["href"].split("?")[0])
         if not rx.search(href) or href in seen:
             continue
         seen.add(href)
@@ -268,10 +274,29 @@ def crawl_by_link_pattern(url, pattern, name, category, limit=12, tags=None):
         if not title or len(title) < 2:
             continue
         src = (img.get("src") or img.get("data-src") or "") if img else ""
-        out.append(make_item(category, title, href, name, None, "", src, tags))
+        out.append(make_item(category, title, href, name, deadline, "", src, tags))
         if len(out) >= limit:
             break
     return out
+
+
+def creativemarket_deadline():
+    """Creative Market 주간 무료(Drops) 마감 = 다음 월요일 23:59 미국 중부 시간.
+
+    크리에이티브 마켓 공식 안내: 무료 상품은 화요일 0시(중부)부터
+    다음 주 월요일 23:59(중부)까지 내려받을 수 있어요.
+    """
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("America/Chicago")
+    except Exception:  # tzdata 없는 환경이면 12월 기준 고정 -6
+        tz = timezone(timedelta(hours=-6))
+    n = datetime.now(tz)
+    days = (7 - n.weekday()) % 7  # 월요일까지 남은 날 (월요일이면 0)
+    due = (n + timedelta(days=days)).replace(hour=23, minute=59, second=59, microsecond=0)
+    if due <= n:
+        due += timedelta(days=7)
+    return due
 
 
 def creativemarket_free():
@@ -281,12 +306,14 @@ def creativemarket_free():
     유료($9.95) 상품들이 같은 모양의 링크(숍이름/숫자-상품명)로 잔뜩 섞여 있어요.
     그래서 URL 모양만으로 고르면 안 되고, 무료 상품을 담는 영역
     (featured-asset = 대표 1개, free-asset-card = 나머지 3개) 안에서만 찾아요.
+    무료 기간은 주간이라 마감일을 함께 넣어요.
     """
     from bs4 import BeautifulSoup
 
     r = S.get("https://creativemarket.com/free-goods", timeout=20)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
+    due = creativemarket_deadline()
     rx = re.compile(r"creativemarket\.com/[^/]+/\d+-")
     seen, out = set(), []
     for box in soup.select(".featured-asset, .free-asset-card"):
@@ -303,15 +330,32 @@ def creativemarket_free():
         src = (img.get("src") or img.get("data-src") or "") if img else ""
         if not title:
             continue
-        out.append(make_item("design", title, href, "Creative Market", None, "", src, ["이번 주 무료"]))
+        out.append(make_item("design", title, href, "Creative Market", due, "", src, ["이번 주 무료"]))
     return out[:4]
 
 
 def codester_free():
-    """코드이스터 무료 코드/템플릿 (Free 카테고리 목록)"""
+    """코드이스터 무료 코드/템플릿 (Free 카테고리 목록).
+
+    페이지 위쪽 카운트다운의 data-due(주간 무료 종료 시각)를 마감일로 넣어요.
+    예: data-due="2026-12-07T00:00:00" → 12/7 00:00(KST) 마감.
+    """
+    url = "https://www.codester.com/free/"
+    r = S.get(url, timeout=20)
+    r.raise_for_status()
+    due = None
+    m = re.search(r'data-due="([^"]+)"', r.text)
+    if m:
+        try:
+            due = datetime.fromisoformat(m.group(1))
+            if due.tzinfo is None:
+                due = due.replace(tzinfo=KST)
+        except ValueError:
+            due = None
     return crawl_by_link_pattern(
-        "https://www.codester.com/free/", r"codester\.com/items/\d+",
+        url, r"codester\.com/items/\d+",
         "Codester", "design", limit=12, tags=["무료"],
+        deadline=due, page_text=r.text,
     )
 
 
@@ -376,6 +420,9 @@ def merge(old, fresh, t):
         old[id_] = {**prev, **it}
     keep = []
     for it in old.values():
+        if it.get("pinned"):
+            keep.append(it)  # 손으로 넣은 상시 항목은 크롤러가 지우지 않아요
+            continue
         dl = datetime.fromisoformat(it["deadline"]) if it.get("deadline") else None
         if dl and dl < now() - timedelta(days=1):
             continue  # 마감 지난 항목 정리

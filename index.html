@@ -413,7 +413,7 @@
 
   function renderSoon() {
     const soon = state.items
-      .filter((i) => !state.done.has(i.id) && i.deadline && dday(i.deadline) !== null && dday(i.deadline) >= 0 && dday(i.deadline) <= 3)
+      .filter((i) => i.source !== "GamePower" && !state.done.has(i.id) && i.deadline && dday(i.deadline) !== null && dday(i.deadline) >= 0 && dday(i.deadline) <= 3)
       .sort((a, b) => +new Date(a.deadline) - +new Date(b.deadline)).slice(0, 12);
     $("#soon").hidden = !soon.length;
     $("#soon-n").textContent = soon.length ? soon.length + "개" : "";
@@ -430,7 +430,7 @@
   }
 
   // 섹션 제목을 출처(사이트 이름)로 묶어서 보여줄 때 쓰는 고정 순서. 목록에 없는 출처는 뒤에 가나다순으로 붙음.
-  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "Creative Market", "Codester", "텀블벅 체험단",
+  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "Creative Market", "유토이미지", "Codester", "텀블벅 체험단",
     "Epic Games", "GamePower", "보조금24"];
 
   function updateBulk() {
