@@ -616,6 +616,14 @@
       if (it.source === "Creative Market" && !it.deadline) it.deadline = cmDeadline(it.first_seen);
     }
 
+    // 크롤러처럼 마감이 하루 지난 항목은 목록에서 빼요(이미 확인한 항목은 아카이브에 남겨요).
+    const dayAgo = Date.now() - 864e5;
+    items = items.filter((it) => {
+      if (!it.deadline || state.done.has(it.id)) return true;
+      const t = new Date(it.deadline).getTime();
+      return isNaN(t) || t >= dayAgo;
+    });
+
     if (ok) {
       state.items = items;
       state.updated = updated;
