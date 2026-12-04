@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:17:52.301576+09:00",
+ "updated": "2026-12-04T18:10:27+09:00",
  "items": [
   {
    "id": "db8b8b9a0a43",
@@ -52,57 +52,6 @@
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
    "last_seen": "2026-12-02T23:51:48.903481+09:00",
-   "notified": false
-  },
-  {
-   "id": "f310143438ad",
-   "category": "design",
-   "title": "Clarice Wishes",
-   "url": "https://www.creativefabrica.com/product/clarice-wishes/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-03T15:00:00+09:00",
-   "summary": "",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/07/Clarice-Wishes-Fonts-50844510-1-1-312x208.png",
-   "tags": [
-    "데일리 기프트",
-    "폰트"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
-   "notified": false
-  },
-  {
-   "id": "0d3aa9342704",
-   "category": "design",
-   "title": "Bravest Pond Cowboy",
-   "url": "https://www.creativefabrica.com/product/bravest-pond-cowboy/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-03T15:00:00+09:00",
-   "summary": "",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2026/02/02/Bravest-Pond-Cowboy-Graphics-141533036-1-312x208.png",
-   "tags": [
-    "데일리 기프트",
-    "그래픽"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
-   "notified": false
-  },
-  {
-   "id": "596a3d7eb43f",
-   "category": "design",
-   "title": "Christmas Photo Collage Tumbler Wrap, 20 Oz Skinny Straight",
-   "url": "https://www.creativefabrica.com/product/christmas-photo-collage-tumbler-wrap-20-oz-skinny-straight/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-03T15:00:00+09:00",
-   "summary": "",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/09/1670570632/Christmas-Photo-Collage-Tumbler-Wrap-20-Oz-Skinny-Straight-312x208.jpg",
-   "tags": [
-    "데일리 기프트",
-    "크래프트"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
    "notified": false
   },
   {
@@ -439,13 +388,13 @@
    "url": "https://tumblbug.com/sumina",
    "source": "텀블벅 체험단",
    "deadline": "2026-12-24T23:59:00+09:00",
-   "summary": "인연의 실로 땅을 잇는 땅따먹기 퍼즐 게임. 90% 달성, 22일 남음.",
+   "summary": "인연의 실로 땅을 잇는 땅따먹기 퍼즐 게임. 164% 달성, 20일 남음.",
    "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzhmZTY1ODI1LTJkMTgtNDM4Yi1iZmY5LTYzODAzOWU0MjYzNi9hYTI2YjU2YS00YzI2LTQ1NDktYTE2YS02YjI3YmEyMWNlYzEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false
   },
   {
@@ -455,13 +404,13 @@
    "url": "https://tumblbug.com/alio",
    "source": "텀블벅 체험단",
    "deadline": "2026-12-31T23:59:00+09:00",
-   "summary": "제로웨이스트 지향 라이프스타일 브랜드 알리오의 동물 오브제. 105% 달성, 29일 남음.",
+   "summary": "제로웨이스트 지향 라이프스타일 브랜드 알리오의 동물 오브제. 110% 달성, 27일 남음.",
    "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzU3ZTdkMGIyLTUwNWMtNGY5My1iNjBjLTU4ZGViZTQxODRmOS9jZmMxNGRjNy0xYzQ2LTRmMDgtYjhhNi1lMjIzZTRhNzAxMjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false
   },
   {
@@ -702,14 +651,14 @@
    "title": "[팬콜/누적1억] 다시만나는 가을 숲향기 (누아블랑)",
    "url": "https://tumblbug.com/8202",
    "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "싱크로율 100% 가을 숲 향기. 알림신청 69명.",
+   "deadline": "2026-12-17T23:59:00+09:00",
+   "summary": "가을 향기와 만나는 싱크로율 100%의 향기. 200% 달성, 13일 남음.",
    "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzc3OGI1MTZjLTdhMDEtNGY3Ny04YWFjLTkzZDY4YWY4MTU2MC9iNjU0NzcwZC1iZmJjLTQ4YzctODBmMy01ZjJjYzM4MDIxNDguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NDY1LCJoZWlnaHQiOjQ2NSwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOm51bGx9LCJyb3VuZENyb3AiOmZhbHNlLCJyb3RhdGUiOm51bGx9fQ==",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false
   },
   {
@@ -719,13 +668,13 @@
    "url": "https://tumblbug.com/amiel_dearrose",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "그린 노트와 블랙베리가 어우러진 생장미 향. 알림신청 47명.",
+   "summary": "그린 노트와 블랙베리가 어우러진 생장미 향. 알림신청 90명.",
    "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzUzNzE5NWViLWQwNjMtNDRjZC04MjhiLWExYjE1OWEyMDY0Yi8zNzlkNTA1Ni03MTRlLTRhNDItYWU3Mi1hNzE2M2U0YzQ5NzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false
   },
   {
@@ -735,13 +684,13 @@
    "url": "https://tumblbug.com/deily-habit-planner",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "베스트셀러 만년형 플래너의 해외 진출 프로젝트. 알림신청 17명.",
+   "summary": "베스트셀러 만년형 플래너의 해외 진출 프로젝트. 알림신청 32명.",
    "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2VhZWZhMTNkLWM2OTktNDAzYS04YTA2LTEyMTYxOGExYTZhNy9kZDUwYTQxYS03NWFjLTQ1MTktOTM2OC1iZjcxNDUyZDRiNjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-02T18:07:35.711055+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false
   },
   {
@@ -759,7 +708,7 @@
     "표준라이선스"
    ],
    "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-03T13:32:39+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false,
    "pinned": true
   },
@@ -778,7 +727,7 @@
     "상시"
    ],
    "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-03T13:32:39+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false,
    "pinned": true
   },
@@ -797,7 +746,7 @@
     "주간 무료"
    ],
    "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-03T13:32:39+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false,
    "pinned": true
   },
@@ -817,6 +766,106 @@
    ],
    "first_seen": "2026-12-04T04:17:52.301576+09:00",
    "last_seen": "2026-12-04T04:17:52.301576+09:00",
+   "notified": false
+  },
+  {
+   "id": "3c905596e819",
+   "category": "design",
+   "title": "Winter Candies",
+   "url": "https://www.creativefabrica.com/product/winter-candies/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-05T15:00:00+09:00",
+   "summary": "사탕수수 줄무늬 디스플레이 영문 폰트(PUA 인코딩, 장식 글리프 포함). Windows·Mac·Cricut 지원.",
+   "image": "https://cdn.creativefabrica.com/2022/12/07/Winter-Candies-Fonts-50858580-1-1.png",
+   "tags": [
+    "데일리 기프트",
+    "폰트"
+   ],
+   "first_seen": "2026-12-04T18:10:27+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
+   "notified": false
+  },
+  {
+   "id": "a4caa0fe10ae",
+   "category": "design",
+   "title": "Christmas Unbothered Peace",
+   "url": "https://www.creativefabrica.com/product/christmas-unbothered-peace/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-05T15:00:00+09:00",
+   "summary": "촛불·리본 리스와 문구가 들어간 크리스마스 그래픽(PNG 1 + SVG 1).",
+   "image": "https://cdn.creativefabrica.com/2025/11/20/Christmas-Unbothered-Peace-Graphics-135916323-1.png",
+   "tags": [
+    "데일리 기프트",
+    "그래픽"
+   ],
+   "first_seen": "2026-12-04T18:10:27+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
+   "notified": false
+  },
+  {
+   "id": "5266deca487e",
+   "category": "design",
+   "title": "Christmas Cat Color by Number",
+   "url": "https://www.creativefabrica.com/product/christmas-cat-color-by-number/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-05T15:00:00+09:00",
+   "summary": "크리스마스 고양이 컬러링(번호 색칠) 디자인. SVG·PNG·EPS·DXF 제공.",
+   "image": "https://cdn.creativefabrica.com/2022/05/26/1653593355/Christmas-cat-color-by-number.jpg",
+   "tags": [
+    "데일리 기프트",
+    "크래프트"
+   ],
+   "first_seen": "2026-12-04T18:10:27+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
+   "notified": false
+  },
+  {
+   "id": "7fbbdd1c0472",
+   "category": "trial",
+   "title": "올해의 나, 한 권으로 박제 완료 (말결)",
+   "url": "https://tumblbug.com/malg",
+   "source": "텀블벅 체험단",
+   "deadline": null,
+   "summary": "귀여운 친구가 묻고 나는 말만 하는 인터뷰형 에세이 제작. 표지·인쇄 파일까지 한 번에. 알림신청 40명.",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzU4OWNhOTUxLTcyYzQtNDdjNC05MzM2LTkwMTc1YmMyOWRlZS81ZDg2MTFhZi1kMTZjLTRhMTQtYjNhZC0zYmZhOTA1NGNjNTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+   "tags": [
+    "체험단"
+   ],
+   "first_seen": "2026-12-04T18:10:27+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
+   "notified": false
+  },
+  {
+   "id": "70f6799b97a0",
+   "category": "trial",
+   "title": "요가복은 왜 다 비슷할까? 그 틀을 깼다 (EEHNUS 이엔어스)",
+   "url": "https://tumblbug.com/eehnus",
+   "source": "텀블벅 체험단",
+   "deadline": null,
+   "summary": "노출은 줄이고 취향은 살린 슬림 상의·볼륨 팬츠 첫 컬렉션. 알림신청 57명.",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFlM2QxOWNmLTgwMTctNGQzNC04NzVhLWVkN2FlZDM4NTRhOS82ZjI2MTc5NS1hN2NlLTRlNzEtYmZlMC05MjIzM2I2ZGY5OWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+   "tags": [
+    "체험단"
+   ],
+   "first_seen": "2026-12-04T18:10:27+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
+   "notified": false
+  },
+  {
+   "id": "ca82e10f962d",
+   "category": "trial",
+   "title": "지하철 전광판 글자 그대로, 전광판체 폰트 (Leafory)",
+   "url": "https://tumblbug.com/jeongwangpan_font",
+   "source": "텀블벅 체험단",
+   "deadline": null,
+   "summary": "지하철 LED 안내판의 둥근 점 글자를 담은 도트 폰트, 한글 11,172자 전체. 알림신청 25명.",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzgyOTgwY2ZiLTVhMDYtNGU3NC1iNjUzLWU4Yjg0ZjhkNGI4ZC9mMjllMGM0Yy1hYjk0LTQyMTQtOTlmYi1kMjUzYzExNzE4NWYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+   "tags": [
+    "체험단",
+    "폰트"
+   ],
+   "first_seen": "2026-12-04T18:10:27+09:00",
+   "last_seen": "2026-12-04T18:10:27+09:00",
    "notified": false
   }
  ]
