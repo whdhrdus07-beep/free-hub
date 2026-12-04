@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-04T18:12:31+09:00",
+ "updated": "2026-12-05T05:02:00+09:00",
  "items": [
+  {
+   "id": "tip-zepeto-sodapop-edit",
+   "name": "제페토 Soda Pop 15초 비트 싱크 에디트 · AE 치트시트 & 오버레이 프롬프트",
+   "desc": "사진 1장으로 만드는 Saja Boys - Soda Pop(126 BPM) 15초 피드 루프 기획, 애펙 3D 패럴랙스·Motion Tile·wiggle 세팅, 그리고 이미지 AI에서 탄산 기포·스파클 오버레이를 뽑아 쓰는 영문 프롬프트 3종.",
+   "point": "126 BPM 비트 싱크 + AE 3D 패럴랙스 + 오버레이 프롬프트 3종",
+   "url": "https://whdhrdus07-beep.github.io/free-hub/references.html",
+   "category": "편집 따라하기",
+   "source": "화니 기획 · AE 치트시트",
+   "kind": "tip",
+   "tags": [
+    "제페토",
+    "SodaPop",
+    "애프터이펙트",
+    "비트싱크",
+    "오버레이프롬프트"
+   ],
+   "prompt": "# 제페토 Soda Pop 15초 비트 싱크 에디트 (126 BPM · 1마디 1.9초)\n\n## 1. 타임라인 큐시트 (후렴구 15.2초 루프)\n- 1마디 (0.0~1.9초) You're all I can think of: 소품(사탕 등)만 꽉 차게 1.5배 줌인 → 2박자에 살짝 바운스 주며 눈으로 카메라 이동\n- 2마디 (1.9~3.8초) Every drop I drink up: drink up 박자에 스피드 램프 줌아웃! 상반신 풀샷 열리며 화이트 플래시(0.1초)\n- 3마디 (3.8~5.7초) You're my soda pop: soda / pop 두 음절에 소프트 쉐이크 2번 + RGB 색수차 살짝\n- 4마디 (5.7~7.6초) My little soda pop: pop 끝박자에 탄산 기포·스파클 오버레이 켜고 배경만 살짝 비네팅\n- 5~6마디 (7.6~11.4초) 리듬 구간: 누끼 캐릭터 레이어는 미세 바운스, 배경은 5도 천천히 틸트하며 3D 패럴랙스 입체감\n- 7~8마디 (11.4~15.2초) 마지막 My little soda pop: 천천히 줌인하다 마지막 pop 박자에 줌 블러로 첫 클로즈업과 무한 루프 연결\n\n## 2. 애펙(AE) 세팅 치트시트 (1080×1920 · 60fps)\n- 레이어 분리: 캐릭터 누끼 + 배경 2개 레이어 모두 3D 켜고, 배경만 Z축 +200 뒤로 밀어 스케일 키우기\n- Motion Tile: 두 레이어 모두 Output Width/Height 200, Mirror Edges 체크 (쉐이크 시 모서리 잘림 방지)\n- 쫀득한 줌: Null Object에 Camera 연결 후 Scale/Z 키프레임 → Graph Editor에서 뒤쪽 핸들 확 당기기\n- 비트 쉐이크: Position Alt+클릭 → wiggle(10, 25) 입력 후 슬라이더 키프레임으로 드롭 구간만 강도 조절\n- 플래시·색수차: Adjustment Layer에 Exposure(0.1초 +2.5→0) + Shift Channels 살짝\n\n## 3. 바로 복사해 쓰는 오버레이·배경 생성 프롬프트 (9:16 세로)\n※ 아래 프롬프트를 이미지 AI에 넣고, 애펙에서 블렌드 모드 Screen(또는 Add)으로 얹어 쓰세요.\n\n[프롬프트 A · 핑크/민트 탄산 기포 오버레이]\n9:16 vertical, pure pitch black background (#000000), glowing pastel pink and mint green soda fizz bubbles floating upward, translucent sparkling carbonated droplets with soft bokeh highlights, clean overlay asset for Screen blend mode, high contrast, no text, no character\n\n[프롬프트 B · 캔디팝 네온 스파클 & 별빛 파티클]\n9:16 vertical, pure black background (#000000), cute Y2K K-pop aesthetic four-point star sparkles and tiny glowing pastel pink, yellow, and cyan light flares scattered softly around edges, dreamy bloom effect, clean VFX overlay for Add blend mode, no text\n\n[프롬프트 C · 몽환적인 네이비·보라 스테이지 보케 배경 (대체/레이어용)]\n9:16 vertical, deep navy and royal blue concert stage background with soft dreamy purple and pink bokeh light orbs along the bottom floor, subtle glowing mist, K-pop Idol concept lighting, clean empty background without any person or text",
+   "added": "2026-12-05"
+  },
   {
    "id": "gdweb",
    "name": "지디웹 (GDWEB)",
