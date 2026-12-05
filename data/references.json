@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-05T18:30:00+09:00",
+ "updated": "2026-12-06T04:30:00+09:00",
  "items": [
+  {
+   "id": "ref-pixelcore-skill",
+   "name": "Pixelcore — 빛을 계산하는 AI 픽셀아트 무료 스킬",
+   "desc": "그림에 그림자를 직접 칠하지 않고, 내장 WebGL2 엔진이 램프·그림자·안개·반사·빛 번짐까지 실시간 계산해 주는 MIT 오픈소스 AI 에이전트 스킬. 글 한 줄이나 사진·스케치만으로 정지 장면, 심리스 루프 영상(GIF/MP4), 작은 2D 게임 웹 파일까지 만들어 줘요.",
+   "point": "무료 오픈소스 · npx skills add xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "video": "https://youtube.com/shorts/kJOJlS2ET1E",
+   "category": "AI·프롬프트",
+   "source": "YouTube · 찐AI (@jjin-ai-hj)",
+   "kind": "tip",
+   "tags": [
+    "픽셀아트",
+    "AI스킬",
+    "오픈소스",
+    "WebGL2",
+    "게임개발"
+   ],
+   "prompt": "# Pixelcore — 빛을 계산하는 픽셀아트 무료 오픈소스 스킬\n\n## 1. 핵심 특징\n- 일반 픽셀아트는 그림자를 픽셀로 직접 칠해 광원이 바뀌면 어색하지만, Pixelcore는 깊이·재질만 잡으면 WebGL2 엔진이 조명·그림자·안개·빗줄기·반사·블룸을 실시간 계산해 팔레트에 맞춰 뽑아 줌.\n- 텍스트 한 줄, 사진, 스케치, 내 게임 화면 등을 입력으로 넣어 정지 장면(약 45분)이나 6초 루프 영상·작은 2D 게임 HTML 파일(약 90분) 생성.\n\n## 2. 설치 명령어 (MIT 오픈소스)\nnpx skills add xikhar/pixelcore\n(전역 설치: npx skills add xikhar/pixelcore -g / 클로드 코드용: npx skills add xikhar/pixelcore -a claude-code)\n\n## 3. 실행 환경\n- Node.js 22 이상 + Chrome(또는 Chromium) 필요\n- MP4/GIF 변환 시 ffmpeg 선택 설치\n\n## 4. 원본 쇼츠\nhttps://youtube.com/shorts/kJOJlS2ET1E",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "ref-channel-jjin-ai",
+   "name": "찐AI (@jjin-ai-hj) — 실무 AI 툴·무료 디자인 스킬 쇼츠 채널",
+   "desc": "최신 AI 툴과 오픈소스 스킬을 1분 쇼츠로 핵심만 짚어 주는 유튜브 채널. AI 에이전트뿐 아니라 디자인·영상편집·픽셀아트·게임 제작에 바로 써먹을 무료 오픈소스 앱과 디자인 레퍼런스 사이트를 자주 소개해요.",
+   "point": "디자인·영상·제작에 바로 쓰는 최신 무료 AI 스킬 & 오픈소스 큐레이션",
+   "url": "https://www.youtube.com/@jjin-ai-hj/shorts",
+   "category": "AI·프롬프트",
+   "source": "YouTube 채널 · 구독자 5.26천",
+   "kind": "tip",
+   "tags": [
+    "유튜브채널",
+    "AI툴",
+    "오픈소스",
+    "디자인리소스",
+    "영상편집"
+   ],
+   "prompt": "# 찐AI (@jjin-ai-hj) 채널 핵심 쇼츠 모음\n- 채널 주소: https://www.youtube.com/@jjin-ai-hj/shorts\n- 특징: 뜬구름 잡는 뉴스 대신 깃허브 오픈소스 스킬·무료 웹앱·디자인 사이트 위주로 짧게 소개함.\n\n## 디자인·영상·창작 관련 추천 쇼츠\n1. Pixelcore — WebGL2로 빛·그림자 계산하는 AI 픽셀아트 무료 스킬\n2. Ming-Image 0.2 Design-Layer — 캐릭터·포스터를 부품별 투명 PNG 레이어로 쪼개는 AI\n3. openvector — 깨진 로고·이미지를 선명한 SVG 벡터로 바꾸는 무료 앱\n4. HyperFrames — 바이럴 영상 효과 195개를 내 영상에 넣는 하이퍼 이펙트\n5. Splitsies — 영상 속 음악·목소리·효과음을 따로 추출하는 무료 앱\n6. AI 슬롭 제거 디자인 사이트 6곳 — MotionSites·Fontshare 등 60fps 웹디자인 소스\n7. RD Flow 64 — 점 하나하나 직접 찍는 도트 그림 AI (무료 체험)",
+   "added": "2026-12-06"
+  },
   {
    "id": "tip-zepeto-sodapop-edit",
    "name": "제페토 Soda Pop 15초 비트 싱크 에디트 · AE 치트시트 & 오버레이 프롬프트",
