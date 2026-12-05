@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:02:00+09:00",
+ "updated": "2026-12-05T18:30:00+09:00",
  "items": [
   {
    "id": "tip-zepeto-sodapop-edit",
@@ -442,6 +442,53 @@
     "결제"
    ],
    "added": "2026-12-03"
+  },
+  {
+   "id": "tip-ui-gradient-oklch",
+   "name": "UI 그래디언트, 탁한 중간색 없애는 법",
+   "desc": "파랑에서 노랑처럼 색상환에서 먼 두 색을 섞으면 가운데가 회색으로 탁해지는 이유와, CSS `linear-gradient(90deg in oklch, …)`로 채도를 살린 채 섞는 법을 정리한 가이드. 버튼·카드에는 이웃 색이나 같은 색의 두 명도가 안전하고, 사진 위 글자는 스크림으로 대비를 확보해요. 글자가 닿는 모든 지점의 명도 대비(4.5:1)와 8비트 계단 현상 줄이는 법, 그래디언트 글자 주의점까지 실무 순서로 담았어요.",
+   "point": "OKLCH 보간 + 대비·스크림·밴딩 체크",
+   "url": "https://www.colorset.net/ko/guides/gradients-in-ui/",
+   "category": "디자인 팁",
+   "source": "Colorset 가이드 (2026.11.17)",
+   "tags": [
+    "그라데이션",
+    "OKLCH",
+    "명도대비",
+    "스크림"
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "siteinspire",
+   "name": "Siteinspire (사이트인스파이어)",
+   "desc": "2008년부터 손으로 고른 웹디자인 쇼케이스. Minimal·Grid Layout·Unusual Layout·Art·Photography처럼 스타일과 업종으로 걸러 볼 수 있고, 여백과 타이포 중심의 유럽 편집디자인 계열 사이트가 많아 브랜드·포트폴리오 레퍼런스를 잡을 때 좋아요.",
+   "point": "미니멀·비정형 레이아웃 웹 쇼케이스",
+   "url": "https://www.siteinspire.com/",
+   "category": "UI·웹",
+   "source": "디자인 큐레이션",
+   "tags": [
+    "웹디자인",
+    "쇼케이스",
+    "미니멀",
+    "포트폴리오"
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "minimal-gallery",
+   "name": "Minimal Gallery (미니멀 갤러리)",
+   "desc": "2013년부터 미니멀한 웹사이트만 골라 하루 단위로 올리는 갤러리. 유료 등록 없이 직접 선별하고, 옆에 템플릿과 툴도 같이 모아 둬서 절제된 레이아웃 방향을 잡을 때 빠르게 훑기 좋아요.",
+   "point": "매일 갱신되는 미니멀 웹 갤러리",
+   "url": "https://minimal.gallery/",
+   "category": "UI·웹",
+   "source": "디자인 큐레이션",
+   "tags": [
+    "미니멀",
+    "웹디자인",
+    "갤러리"
+   ],
+   "added": "2026-12-05"
   }
  ]
 }
