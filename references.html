@@ -58,7 +58,8 @@
   /* 레퍼런스 카드 */
   main { margin-top: 4px; }
   .refs { display: grid; grid-template-columns: repeat(auto-fill, minmax(272px, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
-  .refcard { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 12px 13px 11px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--acc, var(--line)); border-radius: 10px; cursor: pointer; }
+  .refcard { position: relative; display: flex; flex-direction: column; gap: 7px; padding: 12px 13px 11px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--acc, var(--line)); border-radius: 10px; cursor: pointer; transition: box-shadow .15s ease, border-color .15s ease; }
+  .refcard:hover { border-color: var(--acc, var(--line)); box-shadow: 0 5px 16px rgba(16,24,32,.12); }
   .refcard.picked { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
   .rhead { display: flex; align-items: center; gap: 8px; }
   .pickwrap { flex: none; display: flex; align-items: center; }
@@ -95,6 +96,35 @@
   footer { padding: 32px 0 48px; color: var(--muted); font-size: 12px; }
   footer code { padding: 1px 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font-size: 11px; }
 
+  /* 크게 보기 모달 */
+  html.modal-open, body.modal-open { overflow: hidden; }
+  body.modal-open { position: fixed; left: 0; right: 0; width: 100%; }
+  .modal { position: fixed; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .modal[hidden] { display: none; }
+  .modal-back { position: absolute; inset: 0; background: rgba(10,15,22,.58); opacity: 0; transition: opacity .18s ease; }
+  .modal.on .modal-back { opacity: 1; }
+  .modal-card { position: relative; display: flex; flex-direction: column; width: min(720px, 100%); max-height: min(880px, calc(100vh - 48px)); max-height: min(880px, calc(100dvh - 48px)); overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 26px 70px rgba(0,0,0,.4); opacity: 0; transform: translateY(12px) scale(.995); transition: opacity .18s ease, transform .18s ease; }
+  .modal.on .modal-card { opacity: 1; transform: none; }
+  .m-head { position: relative; flex: none; padding: 16px 56px 12px 20px; border-top: 4px solid var(--acc, var(--line)); background: var(--surface); }
+  .m-badges { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 8px; }
+  .m-title { margin: 0; font: 400 24px/1.25 var(--display); letter-spacing: 0; word-break: keep-all; overflow-wrap: anywhere; }
+  .m-src { margin: 6px 0 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
+  .m-src a { color: var(--teal); font-weight: 600; text-decoration: none; }
+  .m-src a:hover { text-decoration: underline; }
+  .m-close { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; padding: 0; font: 400 22px/1 var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 50%; cursor: pointer; }
+  .m-close:hover { border-color: var(--ink); }
+  .m-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 16px 20px 20px; }
+  .m-media { margin: 0 0 14px; }
+  .m-img { display: block; width: 100%; max-height: 58vh; object-fit: contain; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; }
+  .m-desc { margin: 0; font-size: 14.5px; line-height: 1.62; word-break: keep-all; overflow-wrap: anywhere; }
+  .m-point { margin: 12px 0 0; padding: 9px 12px; font-size: 13px; line-height: 1.5; color: var(--ink); background: var(--bg); border-left: 3px solid var(--teal); border-radius: 0 6px 6px 0; }
+  .m-body .rtags { margin-top: 12px; }
+  .m-block { margin: 18px 0 0; }
+  .m-label { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 7px; font: 600 12px var(--body); color: var(--muted); }
+  .m-pre { margin: 0; padding: 13px 14px; font: 400 13px/1.72 var(--body); white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+  .m-foot { flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; padding: 12px 20px; border-top: 1px solid var(--line); background: var(--surface); }
+  .m-foot .btn, .m-foot .go { padding: 7px 14px; }
+
   /* 안내 토스트 */
   .toast { position: fixed; left: 50%; bottom: 18px; z-index: 9; display: flex; align-items: center; gap: 12px; max-width: min(560px, calc(100% - 24px)); padding: 10px 14px; font-size: 13px; color: var(--on-red); background: var(--ink); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.28); transform: translateX(-50%); }
   .toast[hidden] { display: none; }
@@ -121,6 +151,18 @@
     .refs { grid-template-columns: 1fr; gap: 9px; }
     .selcount { display: none; }
     body.picking .toast { bottom: 108px; }
+    .modal { padding: 0; align-items: flex-end; }
+    .modal-card { width: 100%; max-height: 92vh; max-height: 92dvh; border-radius: 16px 16px 0 0; border-bottom: 0; }
+    .m-head { padding: 14px 52px 10px 16px; }
+    .m-title { font-size: 20px; }
+    .m-body { padding: 14px 16px 18px; }
+    .m-img { max-height: 46vh; }
+    .m-foot { padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
+    .m-foot .btn, .m-foot .go { flex: 1 1 auto; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .modal-back, .modal-card, .refcard { transition: none; }
+    .modal-card { transform: none; }
   }
 </style>
 </head>
@@ -134,7 +176,7 @@
     </nav>
     <h1>레퍼런스</h1>
     <p id="meta" class="meta">디자이너가 자주 찾는 레퍼런스 사이트 모음</p>
-    <p class="notice">유튜브·스레드·인스타에서 좋은 링크를 보면 <code>data/references.json</code>에 한 항목만 추가하고 커밋하면 이 화면에 바로 떠요.</p>
+    <p class="notice">카드를 누르면 제목·설명·프롬프트까지 크게 볼 수 있어요. 유튜브·스레드·인스타에서 좋은 링크를 보면 <code>data/references.json</code>에 한 항목만 추가하고 커밋하면 이 화면에 바로 떠요.</p>
   </header>
 
   <div class="bar">
@@ -162,6 +204,11 @@
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-back" data-close="1"></div>
+  <div id="modalCard" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"></div>
+</div>
 
 <script>
 (() => {
@@ -305,11 +352,18 @@
     const starred = state.star.has(it.id), picked = state.pick.has(it.id);
     const video = safeUrl(it.video);
     const site = siteName(it);
-    // 카드의 빈 여백을 눌러도 선택이 토글돼요. 링크·버튼·체크박스·접기 영역은 원래 역할대로 동작해요.
-    return h("li", { class: "refcard" + (picked ? " picked" : ""), "data-id": it.id, style: "--acc:" + acc,
+    // 카드를 누르면 크게 보기가 열려요. 링크·버튼·체크박스·접기 영역은 원래 역할대로 동작해요.
+    return h("li", { class: "refcard" + (picked ? " picked" : ""), "data-id": it.id, style: "--acc:" + acc, tabindex: "0",
+      title: "누르면 크게 보기",
       onclick: (e) => {
         if (e.target.closest("a,button,input,label,summary,details")) return;
-        setPick(it.id, !state.pick.has(it.id));
+        openModal(it, e.currentTarget);
+      },
+      onkeydown: (e) => {
+        if (e.target !== e.currentTarget) return;
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        openModal(it, e.currentTarget);
       } },
       h("div", { class: "rhead" },
         h("label", { class: "pickwrap", title: "선택" },
@@ -351,6 +405,127 @@
         toast(name === "원리·공식 복사" ? "원리와 공식을 복사했어요. 원하는 곳에 붙여 넣으세요" : "프롬프트를 복사했어요. 원하는 곳에 붙여 넣으세요");
       }) }, name);
     return btn;
+  }
+
+  /* ── 크게 보기 모달 ──────────────────────────────────────── */
+  function ytId(u) {
+    try {
+      const url = new URL(u);
+      const host = url.hostname.replace(/^www\./, "");
+      if (host === "youtu.be") return url.pathname.slice(1).split("/")[0] || null;
+      if (host === "youtube.com" || host.endsWith(".youtube.com")) {
+        if (url.pathname.startsWith("/shorts/")) return url.pathname.split("/")[2] || null;
+        if (url.pathname === "/watch") return url.searchParams.get("v");
+      }
+    } catch {}
+    return null;
+  }
+  // 항목에 image(또는 images)가 있으면 그걸, 없으면 유튜브 영상 썸네일을 큰 이미지로 써요.
+  function imageOf(it) {
+    const own = safeUrl(it.image) || safeUrl(Array.isArray(it.images) ? it.images[0] : null);
+    if (own) return own;
+    const id = ytId(safeUrl(it.video) || safeUrl(it.url) || "");
+    return id ? "https://i.ytimg.com/vi/" + id + "/maxresdefault.jpg" : null;
+  }
+  function imageFallback(e) {
+    const img = e.target;
+    if (img.dataset.fb !== "1") { img.dataset.fb = "1"; img.src = img.src.replace("maxresdefault", "hqdefault"); return; }
+    const box = img.closest(".m-media");
+    if (box) box.remove();
+  }
+
+  let lastFocus = null, lockedY = 0;
+  const modalEl = () => document.getElementById("modal");
+
+  function lockScroll() {
+    lockedY = window.scrollY || document.documentElement.scrollTop || 0;
+    document.documentElement.classList.add("modal-open");
+    document.body.classList.add("modal-open");
+    document.body.style.top = "-" + lockedY + "px";
+  }
+  function unlockScroll() {
+    document.documentElement.classList.remove("modal-open");
+    document.body.classList.remove("modal-open");
+    document.body.style.top = "";
+    window.scrollTo(0, lockedY);
+  }
+
+  function openModal(it, opener) {
+    const m = modalEl();
+    if (!m) return;
+    const card = document.getElementById("modalCard");
+    const acc = accOf(it.category);
+    const url = safeUrl(it.url);
+    const site = siteName(it);
+    const video = safeUrl(it.video);
+    const img = imageOf(it);
+    const starred = state.star.has(it.id);
+    const copyLabel = it.category === "편집 따라하기" ? "원리·공식 복사" : "프롬프트 복사";
+
+    const head = h("div", { class: "m-head" },
+      h("div", { class: "m-badges" },
+        site ? h("span", { class: "rtag site" }, site) : null,
+        it.category ? h("span", { class: "rtag cat", style: "--acc:" + acc }, it.category) : null,
+        it.kind === "tip" ? h("span", { class: "rtag" }, "레퍼런스 팁") : null),
+      h("h2", { class: "m-title", id: "mTitle" }, it.name),
+      it.source ? h("p", { class: "m-src" }, it.source) : null,
+      h("button", { class: "m-close", type: "button", "aria-label": "닫기", title: "닫기 (Esc)", onclick: () => closeModal() }, "×"));
+
+    const body = h("div", { class: "m-body" },
+      img ? h("div", { class: "m-media" },
+        h("img", { class: "m-img", src: img, alt: it.name + " 미리보기 이미지", loading: "eager", referrerpolicy: "no-referrer", onerror: imageFallback })) : null,
+      it.desc ? h("p", { class: "m-desc" }, it.desc) : null,
+      it.point ? h("p", { class: "m-point" }, "추천 포인트 · " + it.point) : null,
+      (it.tags || []).filter(Boolean).length ? h("div", { class: "rtags" }, (it.tags || []).filter(Boolean).map((t) => h("span", { class: "rtag" }, t))) : null,
+      it.prompt ? h("section", { class: "m-block" },
+        h("div", { class: "m-label" },
+          h("span", {}, it.category === "편집 따라하기" ? "원리 · 공식 · 프롬프트" : "내용 · 프롬프트"),
+          copyButton(it, copyLabel)),
+        h("pre", { class: "m-pre" }, it.prompt)) : null,
+      video && video !== url ? h("p", { class: "m-src", style: "margin-top:14px" }, "영상 출처 · ",
+        h("a", { href: video, target: "_blank", rel: "noopener noreferrer" }, "쇼츠 보기 ↗")) : null);
+
+    const foot = h("div", { class: "m-foot" },
+      h("button", { id: "mStar", class: "btn", type: "button", "aria-pressed": String(starred), onclick: () => toggleStarModal(it) }, starred ? "★ 저장됨" : "☆ 저장"),
+      url ? h("button", { class: "btn", type: "button", onclick: () => copyText(url, () => toast("링크를 복사했어요")) }, "링크 복사") : null,
+      url ? h("a", { class: "go", href: url, target: "_blank", rel: "noopener noreferrer" }, it.kind === "tip" ? "쇼츠 보기 ↗" : "원본 열기 ↗") : null);
+
+    card.style.setProperty("--acc", acc);
+    card.replaceChildren(head, body, foot);
+    body.scrollTop = 0;
+
+    lastFocus = opener || document.activeElement;
+    m.hidden = false;
+    lockScroll();
+    // 전환 효과를 보려면 한 프레임 뒤에 켜야 해요
+    requestAnimationFrame(() => m.classList.add("on"));
+    head.querySelector(".m-close").focus({ preventScroll: true });
+  }
+
+  function closeModal() {
+    const m = modalEl();
+    if (!m || m.hidden) return;
+    m.classList.remove("on");
+    unlockScroll();
+    setTimeout(() => {
+      if (!m.classList.contains("on")) {
+        m.hidden = true;
+        document.getElementById("modalCard").replaceChildren();
+      }
+    }, 200);
+    const back = lastFocus;
+    lastFocus = null;
+    if (back && document.contains(back) && back.focus) { try { back.focus({ preventScroll: true }); } catch {} }
+  }
+
+  // 모달에서 저장을 눌러도 카드(★)와 같은 곳(localStorage)에 남아요.
+  function toggleStarModal(it) {
+    toggleStar(it.id);
+    const b = document.getElementById("mStar");
+    if (!b) return;
+    const on = state.star.has(it.id);
+    b.setAttribute("aria-pressed", String(on));
+    b.textContent = on ? "★ 저장됨" : "☆ 저장";
   }
 
   function renderChips() {
@@ -477,6 +652,24 @@
   // 아래에서 올라오는 선택 바
   $("#pbOpen").addEventListener("click", () => openMany(state.items.filter((i) => state.pick.has(i.id))));
   $("#pbClear").addEventListener("click", () => { state.pick.clear(); setPickMany([], false); });
+
+  // 모달 닫기: 배경 클릭 · Escape · 닫기 버튼
+  modalEl().querySelector(".modal-back").addEventListener("click", closeModal);
+  document.addEventListener("keydown", (e) => {
+    const m = modalEl();
+    if (!m || m.hidden) return;
+    if (e.key === "Escape") { e.preventDefault(); closeModal(); return; }
+    if (e.key !== "Tab") return;
+    // 모달 안에서만 포커스가 돌도록
+    const card = document.getElementById("modalCard");
+    const focusables = [...card.querySelectorAll("a[href], button:not(:disabled), input, select, textarea, [tabindex]:not([tabindex='-1'])")]
+      .filter((el) => el.offsetParent !== null);
+    if (!focusables.length) { e.preventDefault(); card.focus(); return; }
+    const first = focusables[0], last = focusables[focusables.length - 1];
+    if (!card.contains(document.activeElement)) { e.preventDefault(); first.focus(); return; }
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
 
   load();
 })();
