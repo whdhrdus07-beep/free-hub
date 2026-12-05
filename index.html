@@ -656,13 +656,13 @@
       ok = true;
     } catch {}
 
-    if (HUB_URL) {   // 탬퍼몽키가 보낸 항목을 추가로 합침 (같은 id 면 허브 쪽이 우선)
+    if (HUB_URL) {   // 탬퍼몽키가 보낸 항목은 없는 것만 더함 (data/items.json 쪽이 매일 갱신되는 원본)
       try {
         const r = await fetch(HUB_URL, { cache: "no-store" });
         if (!r.ok) throw new Error(r.status);
         const d = await r.json();
         const byId = new Map(items.map((i) => [i.id, i]));
-        for (const it of d.items || []) byId.set(it.id, { ...byId.get(it.id), ...it });
+        for (const it of d.items || []) if (!byId.has(it.id)) byId.set(it.id, it);
         items = [...byId.values()];
         if (d.updated && (!updated || d.updated > updated)) updated = d.updated;
         ok = true;
