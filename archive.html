@@ -98,6 +98,12 @@
   .empty { margin: 44px 0; color: var(--muted); text-align: center; }
   .empty b { display: block; margin-bottom: 6px; color: var(--ink); font: 400 20px var(--display); }
   footer { padding: 34px 0 48px; color: var(--muted); font-size: 12px; }
+  footer .family { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-top: 12px; font-size: 11.5px; }
+  footer .family .ft { font-weight: 600; color: var(--ink); }
+  footer .family .here { font-weight: 600; color: var(--ink); }
+  footer .family a { color: var(--teal); text-decoration: none; }
+  footer .family a:hover { text-decoration: underline; }
+  @media (max-width: 560px) { footer .family { font-size: 11px; gap: 2px 8px; } footer .family .ft { display: none; } }
   footer code { padding: 1px 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font-size: 11px; }
 
   /* 설정 창 */
@@ -185,6 +191,13 @@
   <main id="list"></main>
   <footer>
     확인 상태는 시트 <code>시트1</code>의 H열(확인여부)에 저장돼요. 확인함을 누르면 이 화면에서 사라지고 아카이브 탭으로 옮겨져요.
+    <nav class="family" aria-label="패밀리 사이트">
+      <span class="ft">패밀리 사이트</span>
+      <span class="here" aria-current="page" title="지금은 한정무료 아카이브">무료 정보 허브</span>
+      <a href="https://whdhrdus07-beep.github.io/buildit-hub/">빌드잇 허브</a>
+      <a href="https://whdhrdus07-beep.github.io/kkoma-promptkit/">꼬마 프롬프트 제조기</a>
+      <a href="https://hwani-portfolio.vercel.app">포트폴리오</a>
+    </nav>
   </footer>
 </div>
 
