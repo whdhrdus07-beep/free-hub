@@ -12,7 +12,7 @@
 
 Creative Fabrica·디자인번들은 GitHub 서버의 요청을 403으로 막아서, 내 브라우저에서 도는 탬퍼몽키 스크립트가 찾은 항목을 Apps Script로 직접 보내요.
 
-크리에이티브 마켓(Creative Market) 주간 무료 4개도 함께 모아요 (`crawler/crawl.py` 의 `creativemarket_free`, `crawler/sources.json` 의 `creativemarket`). 다만 Cloudflare 가 서버 요청을 403 으로 막아서 GitHub Actions 에서는 수집이 실패할 수 있어요. 다시 빼고 싶으면 `crawl.py` 의 `BANNED_SOURCES`·`BANNED_HOSTS` 와 `index.html` 의 같은 이름 목록에 각각 `creative market`, `creativemarket.com` 을 넣으면 돼요.
+크리에이티브 마켓(Creative Market) 주간 무료 4개도 함께 모아요 (`crawler/crawl.py` 의 `creativemarket_free`, `crawler/sources.json` 의 `creativemarket`). Cloudflare 가 서버 요청을 403 으로 막아서, 막히면 공개 읽기 서비스 r.jina.ai 가 대신 받아 온 페이지에서 같은 4개를 찾아요. 다시 빼고 싶으면 `crawl.py` 의 `BANNED_SOURCES`·`BANNED_HOSTS` 와 `index.html` 의 같은 이름 목록에 각각 `creative market`, `creativemarket.com` 을 넣으면 돼요.
 
 ## 설정 순서
 

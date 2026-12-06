@@ -299,6 +299,9 @@ def creativemarket_deadline():
     return due
 
 
+CREATIVEMARKET_URL = "https://creativemarket.com/free-goods"
+
+
 def creativemarket_free():
     """Creative Market 이번 주 무료 상품 4개 (free-goods 페이지).
 
@@ -307,23 +310,36 @@ def creativemarket_free():
     그래서 URL 모양만으로 고르면 안 되고, 무료 상품을 담는 영역
     (featured-asset = 대표 1개, free-asset-card = 나머지 3개) 안에서만 찾아요.
     무료 기간은 주간이라 마감일을 함께 넣어요.
+
+    2026-12-06 부터 크리에이티브 마켓은 Cloudflare 가 서버 요청을 403 으로 막아서
+    (GitHub Actions 에서도 막혀요) 직접 받기가 안 돼요. 그때는 공개 읽기 서비스
+    r.jina.ai 가 대신 받아 온 마크다운에서 같은 4개를 찾아요.
     """
+    try:
+        r = S.get(CREATIVEMARKET_URL, timeout=20)
+        r.raise_for_status()
+        items = creativemarket_parse(r.text, r.url)
+        if items:
+            return items
+        print("  (크리에이티브 마켓 페이지에서 무료 4개를 못 찾음 → 읽기 프록시로 다시 시도)")
+    except Exception as e:
+        print(f"  (크리에이티브 마켓 직접 요청 실패: {e} → 읽기 프록시로 다시 시도)")
+    return creativemarket_from_reader()
+
+
+def creativemarket_parse(html_text, base_url):
+    """free-goods 페이지 HTML 에서 무료 상품 4개를 꺼내요."""
     from bs4 import BeautifulSoup
 
-    r = S.get("https://creativemarket.com/free-goods", timeout=20)
-    if r.status_code == 403:
-        # Cloudflare 가 서버 요청을 막아요. 브라우저로는 열려요.
-        raise RuntimeError("크리에이티브 마켓이 서버 요청을 403 으로 막았어요 (Cloudflare) — 브라우저로 열어서 확인해야 해요")
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "html.parser")
+    soup = BeautifulSoup(html_text, "html.parser")
     due = creativemarket_deadline()
     rx = re.compile(r"creativemarket\.com/[^/]+/\d+-")
     seen, out = set(), []
     for box in soup.select(".featured-asset, .free-asset-card"):
-        a = next((a for a in box.select("a[href]") if rx.search(urljoin(r.url, a["href"]))), None)
+        a = next((a for a in box.select("a[href]") if rx.search(urljoin(base_url, a["href"]))), None)
         if not a:
             continue
-        href = urljoin(r.url, a["href"])
+        href = urljoin(base_url, a["href"])
         if href in seen:
             continue
         seen.add(href)
@@ -342,6 +358,57 @@ def creativemarket_free():
             continue
         out.append(make_item("design", title, href, "Creative Market", due, "", src, ["이번 주 무료"]))
     return out[:4]
+
+
+def creativemarket_from_reader():
+    """Cloudflare 403 우회로: r.jina.ai 가 대신 받아 온 마크다운에서 무료 4개를 꺼내요.
+
+    마크다운은 이렇게 생겼어요.
+      #### This week's free assets —
+      ![Image 52](https://tint.creativemarket.com/...)
+      [Beads & Sequins for Procreate ![Image 53: Hanna Inaiáh](아바타)](https://creativemarket.com/hannainaiah/92435178-...)
+    '이번 달 드롭'(유료)이 시작되는 지점에서 자르고, 그 앞의 상품 링크만 봐요.
+    이미지는 링크 바로 앞에 있는 tint.creativemarket.com 썸네일을 써요.
+    """
+    r = S.get("https://r.jina.ai/" + CREATIVEMARKET_URL, timeout=60)
+    r.raise_for_status()
+    md = r.text
+    start = md.find("This week's free assets")
+    start = 0 if start < 0 else start
+    end = len(md)
+    for mark in ("This month's drop", "Unlock the full Drop"):
+        i = md.find(mark, start)
+        if i > 0:
+            end = min(end, i)
+    body = md[start:end]
+    link_rx = re.compile(
+        r"\[((?:[^\[\]]|!\[[^\]]*\]\([^)]*\))*)\]"
+        r"\((https://creativemarket\.com/[^/]+/\d+-[^)\s]+)\)"
+    )
+    img_rx = re.compile(r"!\[[^\]]*\]\((https://tint\.creativemarket\.com/[^)]+)\)")
+    due = creativemarket_deadline()
+    seen, out = set(), []
+    for m in link_rx.finditer(body):
+        label, href = m.group(1), m.group(2).split("?")[0]
+        if href in seen:
+            continue
+        seen.add(href)
+        alt = re.search(r"!\[[^\]]*?:\s*([^\]]+)\]\([^)]*\)", label)
+        shop = clean(alt.group(1)) if alt else ""
+        title = clean(re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", label))
+        title = re.sub(r"\s*Download( for free)?\s*$", "", title).strip()
+        if shop and title.endswith(shop):  # 링크 안에 붙은 숍 이름은 제목에서 빼요
+            title = title[: -len(shop)].strip()
+        if not title:
+            continue
+        imgs = img_rx.findall(body[: m.start()])
+        out.append(make_item("design", title, href, "Creative Market", due, "",
+                             imgs[-1] if imgs else "", ["이번 주 무료"]))
+        if len(out) >= 4:
+            break
+    if not out:
+        raise RuntimeError("읽기 프록시에서도 크리에이티브 마켓 무료 4개를 찾지 못했어요")
+    return out
 
 
 def codester_free():
