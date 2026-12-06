@@ -86,6 +86,11 @@
   .flag.file { color: var(--teal); border-color: var(--teal); }
   .flag.checked { color: var(--on-red); background: var(--red); border-color: var(--red); font-weight: 600; }
   .flag.site { color: var(--teal); border-color: var(--teal); font-weight: 600; }
+  /* 마감 D-day 배지: 3일 이내는 노랑, 오늘은 빨강, 지난 건 흐리게 */
+  .stamp { display: inline-block; padding: 1px 7px; font: 600 11px var(--body); color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 4px; white-space: nowrap; }
+  .stamp.soon { color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); font-weight: 700; }
+  .stamp.today { color: var(--on-red); background: var(--red); border-color: var(--red); font-weight: 700; }
+  .stamp.over { opacity: .55; }
   .line { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
   .line .k { color: var(--ink); font-weight: 600; }
   .item .acts { display: flex; flex-direction: column; gap: 6px; align-items: stretch; min-width: 84px; }
@@ -157,6 +162,7 @@
     <div class="tools">
       <input id="q" type="search" placeholder="이름, 카테고리, 라이선스, 비고 검색" aria-label="검색">
       <select id="sort" aria-label="정렬">
+        <option value="deadline" selected>마감 임박순</option>
         <option value="new">최신 발견순</option>
         <option value="old">오래된 발견순</option>
         <option value="sheet">시트 순서</option>
@@ -233,7 +239,7 @@
 
   const state = {
     items: [], updated: null, demo: false, offline: false,
-    tab: "todo", cat: "all", q: "", sort: "new",
+    tab: "todo", cat: "all", q: "", sort: "deadline", soon: false,
     url: (store.get(K_URL, "") || "").trim(),
     pick: new Set(),
   };
@@ -298,10 +304,67 @@
     return host;
   }
 
+  const startOfDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const dayDiff = (dl) => Math.round((startOfDay(dl) - startOfDay(new Date())) / 864e5);
+  const WEEK_KO = "일월화수목금토";
+  const fmtDeadline = (dl) => (dl.getMonth() + 1) + "/" + dl.getDate() + "(" + WEEK_KO[dl.getDay()] + ")까지";
+
+  // 카드의 라이선스·비고 문장에서 마감일을 뽑아요. 오늘 기준 날짜만 쓰고, 공개일인지 애매하면 마감 없음으로 둬요.
+  // 지원: 2026-12-25, 2026.12.25, 2026/12/25, 12-25, 12/25, 12월 25일, ~2026-12-02, 2026-12-05 ~ 2026-12-25(뒤 날짜)
+  function parseDeadline(it) {
+    const text = [it.license, it.note].filter(Boolean).join(" · ");
+    if (!text) return null;
+    if (/마감\s*미표기|마감\s*없|기한\s*없|무기한/.test(text)) return null; // 마감을 안 적어 둔 항목
+
+    const cands = [], spans = [];
+    let m;
+    const full = /(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*일?/g;
+    while ((m = full.exec(text))) {
+      spans.push([m.index, m.index + m[0].length]);
+      cands.push({ i: m.index, len: m[0].length, y: +m[1], mo: +m[2], d: +m[3] });
+    }
+    const inFull = (k) => spans.some(([s, e]) => k.index >= s && k.index < e);
+    const short = /(?<![\d.\-/])(\d{1,2})\s*[.\/]\s*(\d{1,2})(?![\d.\-/])/g;
+    while ((m = short.exec(text))) {
+      if (!inFull(m)) cands.push({ i: m.index, len: m[0].length, y: 0, mo: +m[1], d: +m[2] });
+    }
+    const kor = /(\d{1,2})\s*월\s*(\d{1,2})\s*일/g;
+    while ((m = kor.exec(text))) {
+      if (!inFull(m)) cands.push({ i: m.index, len: m[0].length, y: 0, mo: +m[1], d: +m[2] });
+    }
+
+    const today = startOfDay(new Date());
+    const scored = [];
+    for (const c of cands) {
+      let y = c.y;
+      if (!y) { // 연도가 없으면 올해로 보고, 이미 지난 날짜면 내년으로 넘겨요
+        y = today.getFullYear();
+        const t = new Date(y, c.mo - 1, c.d);
+        if (t.getMonth() !== c.mo - 1) continue;
+        if (t < today) y += 1;
+      }
+      const dl = new Date(y, c.mo - 1, c.d, 23, 59);
+      if (dl.getMonth() !== c.mo - 1 || dl.getDate() !== c.d) continue;
+      const after = text.slice(c.i + c.len, c.i + c.len + 16);
+      const before = text.slice(Math.max(0, c.i - 4), c.i);
+      let s = 0;
+      if (/^[\s\d:.A-Z]{0,14}까지/.test(after)) s += 3;           // 2026-12-10 23:59까지
+      else if (/^\s*(마감|종료)/.test(after)) s += 2;
+      else if (/^\s*(기간\s*후|이후)/.test(after)) s += 1;
+      else if (/^\s*[~～]/.test(after)) s += 1;                    // 2026-12-05 ~ 2026-12-25
+      else if (/^\s*(공개|배포|공지|업데이트|수정|시작|기준|출시|오픈)/.test(after)) s -= 2; // 공개일이면 마감이 아니에요
+      if (/[~～]\s*(?:20\d{2}\s*[.\-/년])?$/.test(before)) s += 2; // 범위의 뒤 날짜
+      if (s > 0) scored.push({ s, dl });
+    }
+    if (!scored.length) return null; // 마감일로 볼 만한 날짜가 없으면 배지를 달지 않아요
+    scored.sort((a, b) => b.s - a.s || b.dl - a.dl);
+    return scored[0].dl;
+  }
+
   // 시트의 한 줄을 화면용 객체로. row 는 시트 행 번호(헤더가 1행이라 데이터는 2행부터).
   function normalize(raw, i) {
     const row = Number(raw.row) || i + 2;
-    return {
+    const it = {
       row,
       date: String(raw.date || raw["발견일"] || "").trim(),
       category: String(raw.category || raw["카테고리"] || "").trim(),
@@ -312,6 +375,10 @@
       note: String(raw.note || raw["비고"] || "").trim(),
       checked: raw.checked === true || raw.checked === "확인" || raw.checked === "TRUE",
     };
+    it.dl = parseDeadline(it);
+    it.dday = it.dl ? dayDiff(it.dl) : null;
+    it.dlText = it.dl ? fmtDeadline(it.dl) : "";
+    return it;
   }
 
   function persistLocal() { store.set(K_LOCAL, state.items.filter((i) => i.checked).map((i) => i.row)); }
@@ -461,6 +528,7 @@
       if (!ignoreTab && state.tab === "todo" && it.checked) return false;
       if (!ignoreTab && state.tab === "archive" && !it.checked) return false;
       if (state.cat !== "all" && catOf(it) !== state.cat) return false;
+      if (state.soon && !(it.dday != null && it.dday >= 0 && it.dday <= 7)) return false; // 7일 이내 마감만
       if (q) {
         const hay = [it.title, it.category, it.license, it.format, it.note, it.date].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
@@ -469,6 +537,14 @@
     });
     const cmp = (a, b) => {
       if (state.sort === "sheet") return a.row - b.row;
+      if (state.sort === "deadline") {
+        // 다가오는 마감(가까운 순) → 이미 지난 마감(최근 순) → 마감 없음(최신 발견순)
+        const ga = a.dday == null ? 2 : a.dday < 0 ? 1 : 0;
+        const gb = b.dday == null ? 2 : b.dday < 0 ? 1 : 0;
+        if (ga !== gb) return ga - gb;
+        if (ga === 0 && a.dday !== b.dday) return a.dday - b.dday;
+        if (ga === 1 && a.dday !== b.dday) return b.dday - a.dday;
+      }
       const da = (a.date || "") + String(1e6 - a.row), db = (b.date || "") + String(1e6 - b.row);
       return state.sort === "old" ? da.localeCompare(db) : db.localeCompare(da);
     };
@@ -542,6 +618,15 @@
     }
   }
 
+  // 마감 D-day 배지. 마감이 없으면 아무것도 달지 않아요.
+  function deadlineStamp(it) {
+    if (it.dday == null) return null;
+    const d = it.dday;
+    if (d < 0) return h("span", { class: "stamp over", title: it.dlText }, "마감 지남");
+    if (d === 0) return h("span", { class: "stamp today", title: it.dlText }, "오늘 마감");
+    return h("span", { class: "stamp" + (d <= 3 ? " soon" : ""), title: it.dlText }, "D-" + d);
+  }
+
   function card(it, idx) {
     const url = safeUrl(it.link);
     const picked = state.pick.has(it.row);
@@ -559,6 +644,7 @@
         url ? h("a", { class: "title", href: url, target: "_blank", rel: "noopener noreferrer" }, it.title)
             : h("span", { class: "title" }, it.title),
         h("div", { class: "flags" },
+          deadlineStamp(it),
           site ? h("span", { class: "flag site", title: "사이트: " + (hostOf(it.link) || site) }, site) : null,
           h("span", { class: "flag cat" }, catOf(it)),
           it.date ? h("span", { class: "flag" }, it.date) : null,
@@ -587,7 +673,10 @@
     if (state.cat !== "all" && !cats.includes(state.cat)) state.cat = "all";
     const chip = (k, name, n) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.cat === k), onclick: () => { state.cat = k; render(); } },
       name, h("span", { class: "n" }, n));
-    $("#chips").replaceChildren(chip("all", "전체", pool.length), ...cats.map((c) => chip(c, c, pool.filter((i) => catOf(i) === c).length)));
+    const soonN = pool.filter((i) => i.dday != null && i.dday >= 0 && i.dday <= 7).length;
+    const soonChip = h("button", { class: "chip", type: "button", title: "7일 안에 마감되는 것만 봐요", "aria-pressed": String(state.soon),
+      onclick: () => { state.soon = !state.soon; render(); } }, "마감 임박", h("span", { class: "n" }, soonN));
+    $("#chips").replaceChildren(soonChip, chip("all", "전체", pool.length), ...cats.map((c) => chip(c, c, pool.filter((i) => catOf(i) === c).length)));
 
     const list = filtered();
     const main = $("#list");
@@ -597,8 +686,8 @@
         h("b", {}, state.tab === "todo" ? "미확인 항목이 없어요" : state.tab === "archive" ? "아직 아카이브가 비어 있어요" : "항목이 없어요"),
         h("span", {}, state.tab === "todo" ? "모두 확인했어요. 새 리소스가 올라오면 여기에 쌓여요." : "조건을 바꿔 보거나 시트를 새로고침해 보세요.")));
     } else {
-      // 발견일로 묶어서 보여줘요 (정렬이 시트 순서면 묶지 않음)
-      if (state.sort === "sheet") {
+      // 발견일로 묶어서 보여줘요 (정렬이 시트 순서·마감 임박순이면 묶지 않음)
+      if (state.sort === "sheet" || state.sort === "deadline") {
         main.append(h("ul", { class: "list" }, list.map(card)));
       } else {
         const groups = new Map();
