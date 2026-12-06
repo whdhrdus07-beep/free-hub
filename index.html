@@ -327,10 +327,14 @@
     return `${d.getMonth() + 1}/${d.getDate()}(${WEEK[d.getDay()]}) ${hh}:${mm}`;
   }
 
-  // 크리에이티브 마켓은 한정무료 목록에서 빼기로 했어요. 어느 경로로 들어와도 화면에 뜨지 않게 거름.
+  // 2026-12-06 사용자 요청으로 크리에이티브 마켓을 다시 보여줘요. 다시 빼려면 아래 두 목록에
+  // "creative market" 과 "creativemarket.com" 을 넣으면 돼요.
+  const BANNED_SOURCES = []; // 소문자 출처 이름
+  const BANNED_HOSTS = [];   // URL 에 이 조각이 들어 있으면 거름
   function isBanned(it) {
     const src = String(it.source || "").trim().toLowerCase();
-    return src === "creative market" || /creativemarket\.com/i.test(String(it.url || ""));
+    const url = String(it.url || "").toLowerCase();
+    return BANNED_SOURCES.includes(src) || BANNED_HOSTS.some((b) => url.includes(b));
   }
 
   // 지금 탭(미확인/아카이브/전체)에 들어가는 항목
@@ -669,7 +673,7 @@
       } catch (e) { console.warn("허브 데이터를 못 읽었어요", e); }
     }
 
-    // 크리에이티브 마켓은 어느 쪽 데이터에서 왔든 한정무료 허브에서는 빼요.
+    // 거르는 출처 목록에 있는 항목은 어느 쪽 데이터에서 왔든 화면에서 빼요.
     items = items.filter((it) => !isBanned(it));
 
     // 크롤러처럼 마감이 하루 지난 항목은 목록에서 빼요(이미 확인한 항목은 아카이브에 남겨요).

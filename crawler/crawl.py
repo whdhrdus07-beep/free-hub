@@ -311,6 +311,9 @@ def creativemarket_free():
     from bs4 import BeautifulSoup
 
     r = S.get("https://creativemarket.com/free-goods", timeout=20)
+    if r.status_code == 403:
+        # Cloudflare 가 서버 요청을 막아요. 브라우저로는 열려요.
+        raise RuntimeError("크리에이티브 마켓이 서버 요청을 403 으로 막았어요 (Cloudflare) — 브라우저로 열어서 확인해야 해요")
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     due = creativemarket_deadline()
@@ -324,8 +327,15 @@ def creativemarket_free():
         if href in seen:
             continue
         seen.add(href)
-        h = box.select_one("h3, [class*='product-title'], [class*='featured-asset__title']")
+        h = box.select_one(".featured-asset__product-name, .free-asset-card__product-title")
+        if h is None:
+            h = box.select_one("h3, [class*='product-title'], [class*='featured-asset__title']")
         title = clean(h.get_text(" ")) if h else clean(a.get_text(" "))
+        shop = box.select_one("[class*='shop-name']")
+        if shop:  # 대표 상품 제목 뒤에 붙는 숍 이름은 제목에서 빼요
+            s = clean(shop.get_text(" "))
+            if s and title.endswith(" by " + s):
+                title = title[: -len(" by " + s)].strip()
         img = box.find("img")
         src = (img.get("src") or img.get("data-src") or "") if img else ""
         if not title:
@@ -394,11 +404,12 @@ def designbundles_weekly():
     return out
 
 
-# 크리에이티브 마켓은 한정무료 허브에서 빼기로 했어요. 다시 넣지 않게 BUILTIN 에서 뺐어요.
-# (creativemarket_free 함수는 남겨 뒀어요. 다시 수집하려면 여기에 한 줄만 추가하면 돼요.)
+# 2026-12-06 사용자 요청으로 크리에이티브 마켓(Creative Market) 주간 무료 4개를 다시 수집해요.
+# 다시 빼야 하면 아래 BUILTIN 에서 "creativemarket" 을 지우고, BANNED_SOURCES 에 "creative market",
+# BANNED_HOSTS 에 "creativemarket.com" 을 넣으면 돼요.
 BUILTIN = {"epic": epic, "gamerpower": gamerpower, "gov24": gov24,
            "creativefabrica": creativefabrica_daily, "designbundles": designbundles_weekly,
-           "codester": codester_free,
+           "codester": codester_free, "creativemarket": creativemarket_free,
            "tumblbug": tumblbug_pre_experience}
 CUSTOM = {"rss": crawl_rss, "html": crawl_html}
 
@@ -414,12 +425,15 @@ def load_old():
 
 
 # 한정무료 목록에서 빼는 출처. 예전 목록이나 다른 경로로 들어온 항목도 여기서 걸러져요.
-BANNED_SOURCES = {"creative market"}
+# 2026-12-06 사용자 요청으로 크리에이티브 마켓을 다시 포함했어요 — 지금은 비어 있어요.
+BANNED_SOURCES = set()  # 출처 이름(소문자)으로 거르기
+BANNED_HOSTS = set()    # URL 에 이 조각이 들어 있으면 거르기 (예: "creativemarket.com")
 
 
 def is_banned(it):
     src = str(it.get("source", "")).strip().lower()
-    return src in BANNED_SOURCES or "creativemarket.com" in str(it.get("url", "")).lower()
+    url = str(it.get("url", "")).lower()
+    return src in BANNED_SOURCES or any(h in url for h in BANNED_HOSTS)
 
 
 def merge(old, fresh, t):
@@ -434,7 +448,7 @@ def merge(old, fresh, t):
     keep = []
     for it in old.values():
         if is_banned(it):
-            continue  # 크리에이티브 마켓은 예전 목록에 남아 있어도 걷어내요
+            continue  # 거르는 출처로 정한 항목은 예전 목록에 남아 있어도 걷어내요
         if it.get("pinned"):
             keep.append(it)  # 손으로 넣은 상시 항목은 크롤러가 지우지 않아요
             continue

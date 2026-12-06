@@ -4,7 +4,7 @@
 
 ```
 [GitHub Actions, 6시간마다]  crawler/crawl.py ──> data/items.json ─┐
-  (Epic, GamePower, Codester, 텀블벅, 보조금24)                       ├──> index.html (GitHub Pages)
+  (Epic, GamePower, Codester, Creative Market, 텀블벅, 보조금24)                       ├──> index.html (GitHub Pages)
 [내 브라우저, 페이지 열 때]  userscripts/*.user.js ──> Apps Script ─┘
   (Creative Fabrica, 디자인번들)                      (hub.gs, 저장·내보내기)
                                        └─ 임박·신규 항목 ──> 내 Gmail
@@ -12,7 +12,7 @@
 
 Creative Fabrica·디자인번들은 GitHub 서버의 요청을 403으로 막아서, 내 브라우저에서 도는 탬퍼몽키 스크립트가 찾은 항목을 Apps Script로 직접 보내요.
 
-크리에이티브 마켓은 한정무료 허브에서 빼기로 했어요. `data/items.json`과 `crawler/crawl.py`(BUILTIN)에서 뺐고, 나중에 어느 경로로 들어와도 `index.html`에서 한 번 더 걸러요.
+크리에이티브 마켓(Creative Market) 주간 무료 4개도 함께 모아요 (`crawler/crawl.py` 의 `creativemarket_free`, `crawler/sources.json` 의 `creativemarket`). 다만 Cloudflare 가 서버 요청을 403 으로 막아서 GitHub Actions 에서는 수집이 실패할 수 있어요. 다시 빼고 싶으면 `crawl.py` 의 `BANNED_SOURCES`·`BANNED_HOSTS` 와 `index.html` 의 같은 이름 목록에 각각 `creative market`, `creativemarket.com` 을 넣으면 돼요.
 
 ## 설정 순서
 
