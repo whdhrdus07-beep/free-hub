@@ -555,7 +555,12 @@
       li.querySelector(".grab").addEventListener("pointerdown", (e) => startCatDrag(e, li));
       li.querySelector(".grab").addEventListener("dragstart", (e) => startHtmlDrag(e, li));
       li.addEventListener("dragover", (e) => onHtmlDragOver(e, li));
-      li.addEventListener("drop", (e) => { e.preventDefault(); endHtmlDrag(); });
+      li.addEventListener("drop", (e) => {
+        e.preventDefault();
+        // dragover 없이 드롭만 온 경우에도 놓은 자리로 옮겨요.
+        if (catHtmlDrag && e.clientY > 0) reorderTo(e.clientY, catHtmlDrag.li);
+        endHtmlDrag();
+      });
       li.addEventListener("dragend", endHtmlDrag);
       return li;
     });
@@ -595,7 +600,7 @@
     try { handle.setPointerCapture(e.pointerId); } catch {}
     handle.addEventListener("pointermove", onCatDrag);
     handle.addEventListener("pointerup", endCatDrag);
-    handle.addEventListener("pointercancel", endCatDrag);
+    handle.addEventListener("pointercancel", cancelCatDrag);
   }
   function onCatDrag(e) {
     if (!catDrag || e.pointerId !== catDrag.id) return;
@@ -612,6 +617,18 @@
     catDrag = null;
     saveCatOrder();
     renderCatSheet(); // ▲▼ 막힘 상태를 새 순서로 다시 그림
+  }
+  // 마우스로 잡았을 때 브라우저가 기본 드래그(HTML5 DnD)를 시작하면 pointercancel 이 와요.
+  // 그때 목록을 다시 그리면 드래그 중인 줄이 사라져 드롭까지 못 가니, 표시만 지우고 넘겨요.
+  function cancelCatDrag() {
+    if (!catDrag) return;
+    const { li, handle, id } = catDrag;
+    try { handle.releasePointerCapture(id); } catch {}
+    handle.removeEventListener("pointermove", onCatDrag);
+    handle.removeEventListener("pointerup", endCatDrag);
+    handle.removeEventListener("pointercancel", cancelCatDrag);
+    if (!catHtmlDrag) li.classList.remove("dragging");
+    catDrag = null;
   }
   function startHtmlDrag(e, li) {
     catHtmlDrag = { li };
