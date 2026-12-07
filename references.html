@@ -607,8 +607,11 @@
       li.addEventListener("dragover", (e) => onHtmlDragOver(e, li));
       li.addEventListener("drop", (e) => {
         e.preventDefault();
-        // dragover 없이 드롭만 온 경우에도 놓은 자리로 옮겨요.
-        if (catHtmlDrag && e.clientY > 0) reorderTo(e.clientY, catHtmlDrag.li);
+        // dragover 없이 드롭만 온 경우에도 놓은 줄 위치로 옮겨요.
+        if (catHtmlDrag) {
+          const r = li.getBoundingClientRect();
+          reorderTo(e.clientY > 0 ? e.clientY : r.top + r.height / 2, catHtmlDrag.li);
+        }
         endHtmlDrag();
       });
       li.addEventListener("dragend", endHtmlDrag);
