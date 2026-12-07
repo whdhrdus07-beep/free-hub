@@ -62,6 +62,9 @@
   .refin input[type=text], .refin select { flex: 1 1 210px; min-width: 0; padding: 8px 10px; font: inherit; font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
   .refin select { flex: 0 1 170px; }
   .refin input.pin { flex: 0 1 190px; letter-spacing: .12em; }
+  .refin .pinEdit { flex: 0 0 auto; padding: 7px 10px; font: 600 12px var(--body); color: var(--muted); background: transparent; border: 1px dashed var(--line); border-radius: 8px; cursor: pointer; }
+  .refin .pinEdit:hover { color: var(--ink); border-color: var(--ink); }
+  .refin input.pin[hidden], .refin .pinEdit[hidden] { display: none !important; }
   .refin .send { flex: 0 0 auto; padding: 8px 16px; margin-left: auto; font: 600 13px var(--body); color: var(--on-yellow); background: var(--yellow); border: 1px solid var(--ink); border-radius: 8px; cursor: pointer; }
   .refin .send:disabled { opacity: .45; cursor: not-allowed; }
   .refin .hint { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
@@ -254,9 +257,10 @@
         </div>
         <div class="rrow">
           <input id="refPin" class="pin" type="password" autocomplete="new-password" maxlength="24" placeholder="비밀코드" aria-label="비밀코드">
+          <button id="refPinEdit" class="pinEdit" type="button" hidden>🔑 코드 변경</button>
           <button id="refSend" class="send" type="button">저장</button>
         </div>
-        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요. 비밀코드는 한 번 넣으면 이 브라우저에만 저장돼요.</p>
+        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요. 비밀코드는 한 번 넣으면 이 브라우저에만 저장돼서 다음부터는 안 물어봐요. 바꾸고 싶으면 <b>🔑 코드 변경</b>을 누르면 돼요.</p>
         <ul id="refList" class="refq" hidden></ul>
       </div>
     </details>
@@ -886,7 +890,7 @@
     }
     refState.outbox = keep;
     store.set(K_REF_OUT, keep);
-    if (sent) toast("저장해 둔 제보 " + sent + "개를 시트에 보뀈어요");
+    if (sent) toast("저장해 둔 제보 " + sent + "개를 시트에 보냈어요");
   }
 
   async function loadRefs(quiet) {
@@ -914,6 +918,7 @@
     if (url && !refIsUrl(url)) { toast("링크는 http:// 또는 https:// 로 시작하게 적어 주세요", { bad: true }); urlEl.focus(); return; }
     if (!pin) { toast("비밀코드를 넣어 주세요", { bad: true }); pinEl.focus(); return; }
     store.set(K_REF_PIN, pin);   // 다음부터는 다시 안 칠 수 있게 이 브라우저에만 저장
+    syncRefPin(false);           // 저장됐으니 비밀코드 칸은 접어 두고 '코드 변경'만 남겨요
     btn.disabled = true;
     const label = btn.textContent;
     btn.textContent = "보내는 중…";
@@ -931,11 +936,13 @@
     } catch (e) {
       if (e && (e.code === "pin_mismatch" || e.code === "pin_not_set")) {
         // 비밀코드 문제면 내용은 그대로 두고 비밀코드만 다시 받아요.
+        syncRefPin(true);   // 코드가 틀렸으면 칸을 다시 꺼내 바로 고칠 수 있게
         if (e.code === "pin_mismatch") {
           toast("비밀코드가 맞지 않아요. 다시 확인해 주세요.", { bad: true });
           pinEl.focus(); pinEl.select();
         } else {
           toast("앱스 스크립트에 비밀코드(REF_PIN)를 아직 안 정했어요. archive.gs 의 REF_PIN 을 채우고 새 배포해 주세요.", { bad: true });
+          pinEl.focus();
         }
         return;
       }
@@ -956,7 +963,7 @@
     refState.outbox = refState.outbox.filter((_, i) => i !== idx);
     store.set(K_REF_OUT, refState.outbox);
     renderRefList();
-    toast("저장해 둔 제보를 지룼어요");
+    toast("저장해 둔 제보를 지웠어요");
   }
 
   async function deleteRefItem(it) {
@@ -966,7 +973,7 @@
       refState.list = refState.list.filter((x) => x.row !== it.row);
       store.set(K_REF_CACHE, refState.list);
       renderRefList();
-      toast("제보를 지룼어요");
+      toast("제보를 지웠어요");
       loadRefs(true);  // 줄 번호가 밀리니 시트에서 다시 읽어요
     } catch (e) {
       toast("지우지 못했어요. " + (e && e.message ? e.message : ""), { bad: true });
@@ -1114,10 +1121,26 @@
   refIn.addEventListener("toggle", () => { if (refIn.open) loadRefs(true); });
   document.getElementById("refSend").addEventListener("click", submitRef);
   const refPinEl = document.getElementById("refPin");
+  const refPinEditEl = document.getElementById("refPinEdit");
+  let refPinOpen = false;   // '코드 변경'을 눌러 칸을 다시 꺼내 둔 상태
+  // 비밀코드가 저장돼 있으면 칸은 숨기고 '코드 변경' 버튼만 남겨요.
+  function syncRefPin(open) {
+    if (open === true) refPinOpen = true;
+    else if (open === false) refPinOpen = false;
+    const show = refPinOpen || !refPin();
+    refPinEl.hidden = !show;
+    refPinEditEl.hidden = show;
+  }
   if (refPin()) refPinEl.value = refPin();   // 지난번에 넣은 비밀코드는 다시 안 치게
+  syncRefPin();
+  refPinEditEl.addEventListener("click", () => {
+    syncRefPin(true);
+    refPinEl.focus();
+    refPinEl.select();
+  });
   refPinEl.addEventListener("change", () => {
     const v = refPinEl.value.trim();
-    if (v) store.set(K_REF_PIN, v);
+    if (v) { store.set(K_REF_PIN, v); syncRefPin(false); }
   });
   for (const id of ["refUrl", "refMemo", "refPin"]) {
     document.getElementById(id).addEventListener("keydown", (e) => {
