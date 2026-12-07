@@ -15,6 +15,15 @@
  * 시트 구조 (시트1)
  *   A 발견일 | B 카테고리 | C 리소스명 | D 라이선스 · 조건 | E 파일/형태 | F 링크 | G 비고 | H 확인여부
  *   H 열은 이 스크립트가 "확인" 또는 빈 값으로 씁니다.
+ *
+ * 레퍼런스 제보 (references.html)
+ *   같은 시트의 "레퍼런스_대기" 탭을 씁니다. 탭이 없으면 이 스크립트가 자동으로 만들고
+ *   머리글 [등록일시, URL, 메모, 카테고리 힌트, 상태] 를 넣습니다.
+ *   URL 만, 메모(한마디) 만, 또는 둘 다 있어도 저장돼요.
+ *   GET  ?mode=refs            → 대기 목록
+ *   POST { action: "addRef", url, memo, category }
+ *   POST { action: "deleteRef", row }        → 한 줄 지우기
+ *   POST { action: "markRefDone", row }      → 상태를 "반영완료" 로
  */
 
 var SHEET_ID = '1iEG9fWRiv1Uc3Vv2Gaxqb0ZbTVnFoU6b20ze62sWdGk';
@@ -24,11 +33,20 @@ var CHECK_COL = 8;        // H열
 var CHECK_MARK = '확인';
 var COLUMNS = 8;          // A:H
 
+// ── 레퍼런스 제보용 탭 ──
+var REF_SHEET = '레퍼런스_대기';
+var REF_COLUMNS = 5;                       // A:E
+var REF_HEADER = ['등록일시', 'URL', '메모', '카테고리 힌트', '상태'];
+var REF_WAIT = '대기';
+var REF_DONE = '반영완료';
+
 /** 전체 목록을 돌려줍니다. GET .../exec */
 function doGet(e) {
   try {
     var action = (e && e.parameter && e.parameter.action) || 'list';
     if (action === 'ping') return json({ ok: true, pong: true, at: new Date().toISOString() });
+    // references.html 이 대기 목록을 읽어 갈 때 (?mode=refs 또는 ?action=refs)
+    if (action === 'refs' || (e && e.parameter && e.parameter.mode === 'refs')) return json(refList_());
 
     var sheet = sheet_();
     var last = sheet.getLastRow();
@@ -63,6 +81,8 @@ function doGet(e) {
  * 확인 상태를 씁니다.
  * 본문(JSON 문자열): { action: "markChecked", rows: [2, 3], checked: true, sheet: "시트1" }
  * checked 가 true 면 H열에 "확인", false 면 빈 값.
+ *
+ * 레퍼런스 제보: { action: "addRef", url, memo, category } / { action: "deleteRef", row } / { action: "markRefDone", row }
  */
 function doPost(e) {
   var lock = LockService.getScriptLock();
@@ -70,6 +90,9 @@ function doPost(e) {
     lock.waitLock(20000);
     var body = readBody_(e);
     var action = body.action || 'markChecked';
+    if (action === 'addRef') return json(addRef_(body));
+    if (action === 'deleteRef') return json(deleteRef_(body));
+    if (action === 'markRefDone') return json(markRefDone_(body));
     if (action !== 'markChecked') return json({ ok: false, error: '알 수 없는 action: ' + action });
 
     var rows = (body.rows || []).map(Number).filter(function (n) { return n > HEADER_ROWS && isFinite(n); });
@@ -96,6 +119,90 @@ function doPost(e) {
   }
 }
 
+/** ───────── 레퍼런스_대기 ───────── */
+
+/** "레퍼런스_대기" 탭을 찾고, 없으면 머리글과 함께 새로 만들어요. */
+function refSheet_() {
+  var ss = SpreadsheetApp.openById(SHEET_ID);
+  var sh = ss.getSheetByName(REF_SHEET);
+  if (!sh) {
+    sh = ss.insertSheet(REF_SHEET);
+    sh.getRange(1, 1, 1, REF_COLUMNS).setValues([REF_HEADER]);
+    sh.setFrozenRows(1);
+    return sh;
+  }
+  // 탭은 있는데 비어 있으면 머리글을 넣어 둡니다.
+  if (sh.getLastRow() === 0 || String(sh.getRange(1, 1).getValue()).trim() === '') {
+    sh.getRange(1, 1, 1, REF_COLUMNS).setValues([REF_HEADER]);
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+function refList_() {
+  var sh = refSheet_();
+  var last = sh.getLastRow();
+  var items = [];
+  if (last > HEADER_ROWS) {
+    var values = sh.getRange(HEADER_ROWS + 1, 1, last - HEADER_ROWS, REF_COLUMNS).getValues();
+    for (var i = 0; i < values.length; i++) {
+      var r = values[i];
+      var url = text_(r[1]);
+      var memo = text_(r[2]);
+      if (!url && !memo) continue;   // 빈 줄은 빼요
+      var status = text_(r[4]) || REF_WAIT;
+      items.push({
+        row: HEADER_ROWS + 1 + i,
+        at: stamp_(r[0]),
+        url: url,
+        memo: memo,
+        category: text_(r[3]),
+        status: status
+      });
+    }
+  }
+  items.reverse();  // 최근 것이 위로
+  return { ok: true, sheet: REF_SHEET, items: items, count: items.length, updated: new Date().toISOString() };
+}
+
+function addRef_(body) {
+  var url = text_(body.url);
+  var memo = text_(body.memo);
+  var category = text_(body.category);
+  // 링크만, 한마디만, 둘 다 — 하나라도 있으면 저장해요.
+  if (!url && !memo) return { ok: false, error: '링크와 한마디가 모두 비어 있어요' };
+  if (url && !/^https?:\/\/\S+/i.test(url)) return { ok: false, error: '링크는 http(s):// 로 시작해야 해요' };
+  if (url.length > 2000) url = url.slice(0, 2000);
+  if (memo.length > 1000) memo = memo.slice(0, 1000);
+
+  var sh = refSheet_();
+  sh.appendRow([new Date(), url, memo, category, REF_WAIT]);
+  SpreadsheetApp.flush();
+  return {
+    ok: true,
+    row: sh.getLastRow(),
+    item: { row: sh.getLastRow(), at: stamp_(new Date()), url: url, memo: memo, category: category, status: REF_WAIT }
+  };
+}
+
+function deleteRef_(body) {
+  var row = Number(body.row);
+  var sh = refSheet_();
+  if (!row || row <= HEADER_ROWS || row > sh.getLastRow()) return { ok: false, error: '지울 줄을 찾지 못했어요' };
+  sh.deleteRow(row);
+  SpreadsheetApp.flush();
+  return { ok: true, deleted: row };
+}
+
+function markRefDone_(body) {
+  var row = Number(body.row);
+  var sh = refSheet_();
+  if (!row || row <= HEADER_ROWS || row > sh.getLastRow()) return { ok: false, error: '바꿀 줄을 찾지 못했어요' };
+  sh.getRange(row, REF_COLUMNS).setValue(REF_DONE);
+  SpreadsheetApp.flush();
+  return { ok: true, row: row, status: REF_DONE };
+}
+
 /** CORS 사전 요청이 와도 막히지 않게 열어 둡니다. */
 function doOptions(e) {
   return ContentService.createTextOutput('').setMimeType(ContentService.MimeType.TEXT);
@@ -120,6 +227,15 @@ function readBody_(e) {
   }
   if (e && e.parameter && e.parameter.payload) return JSON.parse(e.parameter.payload);
   return {};
+}
+
+/** 등록일시는 날짜+시각으로 보여 줘요 (예: 2026-12-07 14:05). */
+function stamp_(v) {
+  if (v === null || v === undefined || v === '') return '';
+  if (Object.prototype.toString.call(v) === '[object Date]') {
+    return Utilities.formatDate(v, Session.getScriptTimeZone(), 'yyyy-MM-dd HH:mm');
+  }
+  return String(v).trim();
 }
 
 function text_(v) {

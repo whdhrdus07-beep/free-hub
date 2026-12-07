@@ -48,6 +48,34 @@
   .tools input[type=search] { flex: 1 1 200px; min-width: 0; padding: 7px 10px; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
   .tools label { display: flex; align-items: center; gap: 5px; color: var(--muted); cursor: pointer; }
 
+  /* 레퍼런스 링크 제보 */
+  .refin { margin: 14px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .refin > summary { display: flex; align-items: center; gap: 8px; padding: 11px 13px; font: 600 14px var(--body); color: var(--ink); cursor: pointer; list-style: none; }
+  .refin > summary::-webkit-details-marker { display: none; }
+  .refin > summary::after { content: "▾"; margin-left: 6px; color: var(--muted); }
+  .refin[open] > summary::after { content: "▴"; }
+  .refin[open] > summary { border-bottom: 1px solid var(--line); }
+  .refin > summary .n { padding: 1px 7px; font-size: 11px; font-weight: 600; color: var(--teal); border: 1px solid var(--teal); border-radius: 999px; }
+  .refin-body { display: flex; flex-direction: column; gap: 8px; padding: 12px 13px 13px; }
+  .refin .rrow { display: flex; flex-wrap: wrap; gap: 8px; }
+  .refin input[type=text], .refin select { flex: 1 1 210px; min-width: 0; padding: 8px 10px; font: inherit; font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+  .refin select { flex: 0 1 170px; }
+  .refin .send { flex: 0 0 auto; padding: 8px 16px; font: 600 13px var(--body); color: var(--on-yellow); background: var(--yellow); border: 1px solid var(--ink); border-radius: 8px; cursor: pointer; }
+  .refin .send:disabled { opacity: .45; cursor: not-allowed; }
+  .refin .hint { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
+  .refq { list-style: none; margin: 4px 0 0; padding: 9px 0 0; display: flex; flex-direction: column; gap: 6px; border-top: 1px dashed var(--line); }
+  .refq[hidden] { display: none; }
+  .refq li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 7px 9px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; font-size: 12.5px; }
+  .refq .st { flex: none; padding: 0 6px; font-size: 11px; font-weight: 600; color: var(--teal); border: 1px solid var(--teal); border-radius: 4px; }
+  .refq .st.done { color: var(--muted); border-color: var(--muted); }
+  .refq .st.err { color: var(--red); border-color: var(--red); }
+  .refq .at { color: var(--muted); font-size: 11px; }
+  .refq .u { flex: 1 1 100%; min-width: 0; overflow: hidden; color: var(--ink); text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+  .refq .u:hover { text-decoration: underline; }
+  .refq .m { flex: 1 1 180px; min-width: 0; color: var(--ink); }
+  .refq .del { flex: none; margin-left: auto; padding: 1px 6px; font: 600 11px var(--body); color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 4px; cursor: pointer; }
+  .refq .del:hover { color: var(--red); border-color: var(--red); }
+
   /* 카테고리 순서 정리 시트 */
   .sheet { position: fixed; inset: 0; z-index: 20; display: flex; align-items: flex-end; justify-content: center; background: rgba(16, 32, 46, .42); }
   .sheet[hidden] { display: none; }
@@ -202,6 +230,31 @@
     <h1>레퍼런스</h1>
     <p id="meta" class="meta">디자이너가 자주 찾는 레퍼런스 사이트 모음</p>
     <p class="notice">카드를 누르면 제목·설명·프롬프트까지 크게 볼 수 있어요. 유튜브·스레드·인스타에서 좋은 링크를 보면 <code>data/references.json</code>에 한 항목만 추가하고 커밋하면 이 화면에 바로 떠요.</p>
+
+    <details id="refIn" class="refin">
+      <summary>📥 화니에게 레퍼런스 링크 남기기 <span id="refInN" class="n" hidden></span></summary>
+      <div class="refin-body">
+        <div class="rrow">
+          <input id="refUrl" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="링크 (URL) — https://...">
+        </div>
+        <div class="rrow">
+          <input id="refMemo" type="text" autocomplete="off" placeholder="화니에게 한마디 (예: 이 편집법 따라하기에 넣어줘)">
+          <select id="refCat" aria-label="카테고리 힌트">
+            <option value="">카테고리 자동 판단</option>
+            <option value="AI·프롬프트">AI·프롬프트</option>
+            <option value="디자인 팁">디자인 팁</option>
+            <option value="편집 따라하기">편집 따라하기</option>
+            <option value="이미지·무드보드">이미지·무드보드</option>
+            <option value="UI·웹">UI·웹</option>
+            <option value="국내 아카이브">국내 아카이브</option>
+            <option value="영상·모션">영상·모션</option>
+          </select>
+          <button id="refSend" class="send" type="button">저장</button>
+        </div>
+        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요.</p>
+        <ul id="refList" class="refq" hidden></ul>
+      </div>
+    </details>
   </header>
 
   <div class="bar">
@@ -274,6 +327,11 @@
   const accOf = (cat) => CAT_COLOR[cat] || "var(--muted)";
   const K_STAR = "fih.refstar";
   const K_CATORDER = "fih.refcatorder"; // ≡ 핸들로 바꿔 둔 카테고리 순서
+  // 레퍼런스 제보: archive.html 과 같은 Apps Script(/exec)로 보내요.
+  const REF_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx3tB2-wWyZA_NvI4zVKA78-YOC7sWCUjqhhn14dO0XNFReDItUsH2ss9c4QyMOVRtl/exec";
+  const K_ARC_URL = "fih.arc.url";        // archive.html '시트 연결'에서 저장한 주소가 있으면 그걸 씀
+  const K_REF_CACHE = "fih.ref.queue";    // 마지막으로 받아 둔 대기 목록
+  const K_REF_OUT = "fih.ref.outbox";     // 아직 시트로 못 보낸 제보
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -716,6 +774,169 @@
     $("#catOrderBtn").focus();
   }
 
+  // ─── 레퍼런스 링크 제보: 시트 '레퍼런스_대기' 에 쌓기 ───
+  const refState = {
+    list: store.get(K_REF_CACHE, []),
+    outbox: store.get(K_REF_OUT, []),
+    loaded: false,
+  };
+  const refEndpoint = () => (store.get(K_ARC_URL, "") || "").trim() || REF_SCRIPT_URL;
+  const refIsUrl = (u) => /^https?:\/\/\S+/i.test(u);
+
+  // Apps Script 는 Content-Type 이 text/plain 이면 CORS 사전 요청(OPTIONS) 없이 POST 를 받아요.
+  async function refPost(payload) {
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 20000);
+    try {
+      const r = await fetch(refEndpoint(), {
+        method: "POST",
+        body: JSON.stringify(payload),
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        redirect: "follow",
+        signal: ctl.signal,
+      });
+      const d = await r.json();
+      if (!d || d.ok !== true) throw new Error((d && d.error) || "저장을 거절했어요");
+      return d;
+    } finally { clearTimeout(timer); }
+  }
+
+  async function refGetList() {
+    const u = new URL(refEndpoint());
+    u.searchParams.set("mode", "refs");
+    u.searchParams.set("t", String(Date.now()));
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 15000);
+    try {
+      const r = await fetch(u.toString(), { cache: "no-store", redirect: "follow", signal: ctl.signal });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const d = await r.json();
+      if (d && d.ok === false) throw new Error(d.error || "스크립트가 오류를 돌려줬어요");
+      const arr = Array.isArray(d) ? d : (d && Array.isArray(d.items) ? d.items : []);
+      return arr
+        // 예전 배포(레퍼런스 엔드포인트가 없을 때)는 아카이브 목록을 돌려줘요 — url·메모가 없는 줄은 걸러요.
+        .filter((it) => it && (it.url || it.memo))
+        .map((it) => ({
+          row: Number(it.row) || null, at: it.at || "", url: it.url || "", memo: it.memo || "",
+          category: it.category || "", status: it.status || "대기",
+        }));
+    } finally { clearTimeout(timer); }
+  }
+
+  function refRow(it) {
+    const local = !!it.local;
+    const done = it.status === "반영완료";
+    const url = safeUrl(it.url);
+    return h("li", {},
+      h("span", { class: "st" + (local ? " err" : done ? " done" : "") }, local ? "전송 대기" : it.status || "대기"),
+      it.at ? h("span", { class: "at" }, it.at) : null,
+      it.category ? h("span", { class: "at" }, "· " + it.category) : null,
+      it.row && !local ? h("button", { class: "del", type: "button", "aria-label": "이 제보 지우기", onclick: () => deleteRefItem(it) }, "지우기") : null,
+      local ? h("button", { class: "del", type: "button", "aria-label": "저장해 둔 제보 지우기", onclick: () => dropOutbox(it.idx) }, "지우기") : null,
+      it.url ? (url ? h("a", { class: "u", href: url, target: "_blank", rel: "noopener noreferrer" }, it.url) : h("span", { class: "u" }, it.url)) : null,
+      it.memo ? h("span", { class: "m" }, it.memo) : null);
+  }
+
+  function renderRefList() {
+    const box = $("#refList");
+    const n = $("#refInN");
+    const rows = [...refState.outbox.map((o, i) => ({ ...o, local: true, idx: i, status: "전송 대기" })), ...refState.list];
+    const wait = refState.list.filter((i) => i.status !== "반영완료").length + refState.outbox.length;
+    if (n) { n.hidden = !wait; n.textContent = wait ? wait + "개 대기" : ""; }
+    if (!rows.length) {
+      box.hidden = false;
+      box.replaceChildren(h("li", {},
+        h("span", { class: "m", style: "color:var(--muted)" },
+          refState.loaded ? "아직 남긴 링크가 없어요. 링크만, 한마디만 적어도 돼요." : "시트를 못 읽었어요. 그래도 제보는 이 브라우저에 남았다가 연결되면 보내드려요.")));
+      return;
+    }
+    box.hidden = false;
+    box.replaceChildren(...rows.slice(0, 10).map(refRow));
+  }
+
+  async function flushRefOutbox() {
+    if (!refState.outbox.length) return;
+    const keep = [];
+    let sent = 0;
+    for (const it of refState.outbox) {
+      try { await refPost({ action: "addRef", url: it.url, memo: it.memo, category: it.category }); sent++; }
+      catch (e) { keep.push(it); }
+    }
+    refState.outbox = keep;
+    store.set(K_REF_OUT, keep);
+    if (sent) toast("저장해 둔 제보 " + sent + "개를 시트에 보뀈어요");
+  }
+
+  async function loadRefs(quiet) {
+    try {
+      await flushRefOutbox();
+      const list = await refGetList();
+      refState.list = list;
+      refState.loaded = true;
+      store.set(K_REF_CACHE, list);
+      renderRefList();
+    } catch (e) {
+      refState.loaded = false;
+      renderRefList();
+      if (!quiet) toast("시트를 못 읽어서 마지막으로 받아 둔 목록을 보여줘요", { bad: true });
+    }
+  }
+
+  async function submitRef() {
+    const urlEl = $("#refUrl"), memoEl = $("#refMemo"), catEl = $("#refCat"), btn = $("#refSend");
+    const url = urlEl.value.trim(), memo = memoEl.value.trim(), category = catEl.value;
+    // 링크만, 한마디만, 둘 다 — 하나라도 있으면 돼요.
+    if (!url && !memo) { toast("링크나 한마디 중 하나는 적어 주세요", { bad: true }); urlEl.focus(); return; }
+    if (url && !refIsUrl(url)) { toast("링크는 http:// 또는 https:// 로 시작하게 적어 주세요", { bad: true }); urlEl.focus(); return; }
+    btn.disabled = true;
+    const label = btn.textContent;
+    btn.textContent = "보내는 중…";
+    try {
+      const d = await refPost({ action: "addRef", url: url, memo: memo, category: category });
+      if (d && d.item) {
+        refState.list = [d.item, ...refState.list];
+        refState.loaded = true;
+        store.set(K_REF_CACHE, refState.list);
+      }
+      urlEl.value = ""; memoEl.value = ""; catEl.value = "";
+      renderRefList();
+      toast("화니에게 보냈어요. 레퍼런스_대기 시트에 쌓였어요");
+      loadRefs(true);
+    } catch (e) {
+      // 시트가 아직 새 코드로 배되되지 않았거나 연결이 막혔을 때: 이 브라우저에 잠시 담아 둔다가 나중에 다시 보내요.
+      refState.outbox = [{ url: url, memo: memo, category: category, at: "이 브라우저에 저장" }, ...refState.outbox].slice(0, 20);
+      store.set(K_REF_OUT, refState.outbox);
+      urlEl.value = ""; memoEl.value = ""; catEl.value = "";
+      renderRefList();
+      toast("시트로 바로 못 보냈어요. 이 브라우저에 저장해 뒀고, 연결되면 자동으로 보낼게요.", { bad: true });
+    } finally {
+      btn.disabled = false;
+      btn.textContent = label || "저장";
+    }
+  }
+
+  function dropOutbox(idx) {
+    if (!Number.isFinite(idx)) return;
+    refState.outbox = refState.outbox.filter((_, i) => i !== idx);
+    store.set(K_REF_OUT, refState.outbox);
+    renderRefList();
+    toast("저장해 둔 제보를 지룼어요");
+  }
+
+  async function deleteRefItem(it) {
+    if (!it || !it.row) return;
+    try {
+      await refPost({ action: "deleteRef", row: it.row });
+      refState.list = refState.list.filter((x) => x.row !== it.row);
+      store.set(K_REF_CACHE, refState.list);
+      renderRefList();
+      toast("제보를 지룼어요");
+      loadRefs(true);  // 줄 번호가 밀리니 시트에서 다시 읽어요
+    } catch (e) {
+      toast("지우지 못했어요. " + (e && e.message ? e.message : ""), { bad: true });
+    }
+  }
+
   function renderChips() {
     const pool = state.items.filter((i) => {
       if (state.onlyStar && !state.star.has(i.id)) return false;
@@ -852,6 +1073,17 @@
     renderChips();
   });
 
+  // 레퍼런스 제보 칸 (링크만 · 한마디만 · 둘 다 다 괜찮아요)
+  const refIn = document.getElementById("refIn");
+  refIn.addEventListener("toggle", () => { if (refIn.open) loadRefs(true); });
+  document.getElementById("refSend").addEventListener("click", submitRef);
+  for (const id of ["refUrl", "refMemo"]) {
+    document.getElementById(id).addEventListener("keydown", (e) => {
+      if (e.key === "Enter") { e.preventDefault(); submitRef(); }
+    });
+  }
+  renderRefList();
+
   // 모달 닫기: 배경 클릭 · Escape · 닫기 버튼
   modalEl().querySelector(".modal-back").addEventListener("click", closeModal);
   document.addEventListener("keydown", (e) => {
@@ -872,6 +1104,7 @@
   });
 
   load();
+  loadRefs(true); // 제보 대기 목록은 조용히 미리 읽어 둘게요
 })();
 </script>
 </body>
