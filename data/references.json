@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-06T22:40:00+09:00",
+  "updated": "2026-12-07T13:21:00+09:00",
   "items": [
+    {
+      "id": "tip-backrooms-tape3-vhs-echo",
+      "name": "The Backrooms - Tape 3 DELAYED · VHS 잔상 + 물결 왜곡 타이포 따라하기",
+      "desc": "TheMrLeoniasty의 Patreon 공지 이미지(\"The Backrooms - Tape 3\" is DELAYED) 분석. 4:3 VHS 노이즈 블랙 배경 위에 고정폭 픽셀 폰트와 아래로 녹아내리는 5단 Echo 잔상·수평 물결 왜곡·CRT 스캔라인을 애펙·프리미어·포토샵으로 그대로 재현하는 공식.",
+      "point": "4:3 VHS 그레인 + 5단 Echo 잔상(투명도·물결 왜곡 점증) + CRT 스캔라인",
+      "url": "https://www.patreon.com/u33285080/posts/backrooms-tape-3-177441830",
+      "category": "편집 따라하기",
+      "source": "TheMrLeoniasty (Patreon)",
+      "kind": "tip",
+      "tags": [
+        "백룸",
+        "VHS효과",
+        "타이포그래피",
+        "애프터이펙트",
+        "포토샵"
+      ],
+      "prompt": "# The Backrooms - Tape 3 DELAYED · VHS 잔상 타이포 따라하기\n\n## 1. 화면 구성 & 폰트\n- **비율 & 배경**: 4:3 비율(1080×810 등), 순수 검정(#000)이 아니라 살짝 뜬 어두운 노이즈 블랙(#08080A)을 깔아야 테이프 질감이 삼.\n- **폰트**: `VCR OSD Mono` 또는 `VHS` 계통 고정폭 픽셀 폰트.\n  - 윗줄(`The Backrooms-Tape 3`): 정자, 흰색, 깔끔한 수평 정렬.\n  - 아랫줄(`DELAYED`): 기울임(Italic/Oblique) 적용 후 아래로 잔상 5단 복제.\n\n## 2. 핵심: 아래로 녹아내리는 5단 잔상(Echo) 공식\n- 원본 `DELAYED`는 순백(#FFFFFF)으로 맨 위에 두고, 아래로 일정 간격 내리면서 4개 레이어를 추가 복제.\n- **불투명도 계단**: 원본 100% → 2단 55~60% → 3단 35~40% → 4단 18~20% → 5단 8~10%로 점차 흐려지게.\n- **왜곡 점증**: 아래쪽 잔상일수록 수평 물결 왜곡(지글거림)과 가로 방향 블러를 세게 걸어 어둠 속으로 흩어지는 느낌 구현.\n\n## 3. 애프터 이펙트(AE) / 프리미어 세팅\n- **잔상 일그러짐**: `DELAYED` 프리컴프에 `Echo` 이펙트(또는 레이어 4~5개 복제) 후, 아래쪽만 덮는 그라데이션 조정 레이어에 `Wave Warp`(Wave Type: Noise 또는 Sine, Wave Height 3~6, Wave Width 15~25, Direction 0°) + `Fast Box Blur`(Radius 1~3) 적용.\n- **VHS 질감 (전체 조정 레이어)**:\n  1. `Venetian Blinds`: Transition Completion 20~30%, Direction 90°, Width 4~6px로 촘촘한 가로 스캔라인 생성.\n  2. `Noise HLS` (또는 `Add Grain`): 컬러 노이즈를 살짝 주고, 아주 드문드문 RGB 드롭아웃 점(프랙탈 노이즈 대비 극대화) 얹기.\n  3. `Glow` (Threshold 70%, Radius 12, Intensity 0.3)로 흰 글자 주변에 미세한 CRT 빛 번짐 추가.\n  4. 무료 플러그인 `ntsc-rs`를 쓰면 스캔라인·색수차·노이즈를 한 번에 해결 가능.\n\n## 4. 포토샵(정지 이미지) 세팅\n- `DELAYED` 텍스트 레이어 4개 복제 → 아래로 20~25px씩 등간격 배치 → 불투명도 60% / 40% / 20% / 8% 설정.\n- 각 복제 레이어를 스마트 오브젝트로 바꾼 뒤 아래로 갈수록 `필터 > 왜곡 > 물결(Wave)` 또는 `잔물결` 강도와 `흐림 효과 > 가우시안 흐림` 수치를 키워 적용.\n- 최상단에 어두운 노이즈 레이어(컬러 노이즈 + 가끔 보이는 RGB 점)를 `Screen`으로 얹고, 2px 간격 가로줄 패턴을 `Overlay(15%)`로 덮어 마무리.",
+      "added": "2026-12-07"
+    },
     {
       "id": "tip-zepeto-live-highlight-edit",
       "name": "제페토 라이브 하이라이트 57초 숏폼 편집 · 3막 반전 + 자막 4종 분리",
