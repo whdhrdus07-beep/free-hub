@@ -1,70 +1,6 @@
 {
- "updated": "2026-12-07T14:59:24.901395+09:00",
+ "updated": "2026-12-08T04:00:19.944970+09:00",
  "items": [
-  {
-   "id": "533f2df89fc8",
-   "category": "design",
-   "title": "QR Master Pro - PHP Generator",
-   "url": "https://www.codester.com/items/58810/qr-master-pro-php-generator",
-   "source": "Codester",
-   "deadline": "2026-12-07T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58810/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-07T00:10:05.867844+09:00",
-   "notified": false
-  },
-  {
-   "id": "5413d22e6d3c",
-   "category": "design",
-   "title": "Lockify - Stop Copycats WordPress Plugin",
-   "url": "https://www.codester.com/items/58743/lockify-stop-copycats-wordpress-plugin",
-   "source": "Codester",
-   "deadline": "2026-12-07T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58743/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-07T00:10:05.867844+09:00",
-   "notified": false
-  },
-  {
-   "id": "8a5fc5b4a134",
-   "category": "design",
-   "title": "Appointment Reminder System - Python",
-   "url": "https://www.codester.com/items/58394/appointment-reminder-system-python",
-   "source": "Codester",
-   "deadline": "2026-12-07T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58394/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-07T00:10:05.867844+09:00",
-   "notified": false
-  },
-  {
-   "id": "8bfdccf88e22",
-   "category": "design",
-   "title": "OmniAI Professional iOS ChatGPT GPT-5 Native App",
-   "url": "https://www.codester.com/items/57690/omniai-professional-ios-chatgpt-gpt-5-native-app",
-   "source": "Codester",
-   "deadline": "2026-12-07T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/057/57690/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-11-30T08:39:41.185338+09:00",
-   "last_seen": "2026-12-07T00:10:05.867844+09:00",
-   "notified": false
-  },
   {
    "id": "b8da28fb88fb",
    "category": "game",
@@ -160,12 +96,12 @@
    "source": "Creative Market",
    "deadline": "2026-12-08T14:59:59+09:00",
    "summary": "",
-   "image": "https://tint.creativemarket.com/UHfJuiv2YU5BWif4gcPVHJ7C106pWQlE49G66KmbRhA/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU2MjMvNTYyMzEvNTYyMzEwMjUvdmludGFnZS10b2lsZS0zLW8ucG5nIzE3ODYzODAzMzE?1786380331",
+   "image": "https://tint.creativemarket.com/d8bxEvS7vyK319Z_eRi-o8sGguhREy7ssFVrMN4rVYE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU2MjMvNTYyMzEvNTYyMzEwMTgvdmludGFnZS10b2lsZS0xLW8ucG5nIzE3ODYzODAzMzA?1786380330",
    "tags": [
     "이번 주 무료"
    ],
    "first_seen": "2026-12-06T18:46:32.821089+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -181,7 +117,7 @@
     "이번 주 무료"
    ],
    "first_seen": "2026-12-06T18:46:32.821089+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -197,7 +133,7 @@
     "이번 주 무료"
    ],
    "first_seen": "2026-12-06T18:46:32.821089+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -208,12 +144,12 @@
    "source": "Creative Market",
    "deadline": "2026-12-08T14:59:59+09:00",
    "summary": "",
-   "image": "https://tint.creativemarket.com/0PkddZMjj8Gv4KrOxu75lm0s1k9ZKioUVKD8BeHddwg/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzExMjYvMTEyNjAvMTEyNjAwMTEvY21fY2hyaXN0bWFzX2x1bmFyLWNvcHktby5qcGc?1636478808",
+   "image": "https://tint.creativemarket.com/wfUvVb3qC516UZqkV46TJC9eUy_Qxxo77v_AE8RihBE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzkxNy85MTcwLzkxNzAzMzAvY21fbHVuYXJfNi0lRDAlQkElRDAlQkUlRDAlQkYlRDAlQjglRDElOEYtby5qcGc?1606807977",
    "tags": [
     "이번 주 무료"
    ],
    "first_seen": "2026-12-06T18:46:32.821089+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -230,7 +166,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -248,7 +184,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -266,7 +202,7 @@
     "정가 $17.99"
    ],
    "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -316,7 +252,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -332,7 +268,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -348,7 +284,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -364,7 +300,43 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
+   "notified": false
+  },
+  {
+   "id": "b65afed52e99",
+   "category": "game",
+   "title": "Zi (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-15T08:59:00+09:00",
+   "summary": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+   "image": "https://www.gamerpower.com/offers/1/6b16def33d391.jpg",
+   "tags": [
+    "PC",
+    "Epic Games Store",
+    "정가 $8.99"
+   ],
+   "first_seen": "2026-12-08T04:00:19.944970+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
+   "notified": false
+  },
+  {
+   "id": "ac0b05e4dfe9",
+   "category": "game",
+   "title": "Julai (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-15T08:59:00+09:00",
+   "summary": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+   "image": "https://www.gamerpower.com/offers/1/6b16dd6860538.jpg",
+   "tags": [
+    "PC",
+    "Epic Games Store",
+    "정가 $8.99"
+   ],
+   "first_seen": "2026-12-08T04:00:19.944970+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -382,7 +354,7 @@
     "원래 $11.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -400,7 +372,7 @@
     "원래 $21.24"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -418,7 +390,7 @@
     "원래 $17.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -484,7 +456,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -502,7 +474,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -520,7 +492,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -556,7 +528,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -574,7 +546,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -592,7 +564,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -609,7 +581,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -626,7 +598,7 @@
     "정가 $1.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -644,7 +616,7 @@
     "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -662,7 +634,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -680,7 +652,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -698,7 +670,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
@@ -805,7 +777,7 @@
     "정가 $19.99"
    ],
    "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-07T14:59:24.901395+09:00",
+   "last_seen": "2026-12-08T04:00:19.944970+09:00",
    "notified": false
   },
   {
