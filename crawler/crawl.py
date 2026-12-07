@@ -471,13 +471,179 @@ def designbundles_weekly():
     return out
 
 
+# 2026-12-07 사용자 요청: 에픽게임즈 Fab 의 기간한정 무료(Limited-Time Free) 에셋도 모아요.
+# Fab 은 상품 상세가 아니라 페이지에 박혀 있는 JSON(prefetch)으로 목록을 내려줘서
+# requests 만으로도 제목·링크·썸네일·정가·할인 종료일을 그대로 읽을 수 있어요.
+FAB_URL = "https://www.fab.com/limited-time-free"
+FAB_TYPE_KO = {
+    "3d-model": "3D 모델", "tool-and-plugin": "툴·플러그인", "game-template": "게임 템플릿",
+    "audio": "사운드", "vfx": "VFX", "material": "머티리얼", "decal": "데칼",
+    "brush": "브러시", "ui": "UI", "sprites-and-flipbooks": "스프라이트",
+    "tutorials-examples": "튜토리얼", "character": "캐릭터", "environment": "환경",
+}
+FAB_MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june",
+     "july", "august", "september", "october", "november", "december"], 1)}
+
+
+def fab_deadline(text):
+    """'Limited-Time Free (Until December 15 at 9:59 AM ET' → 한국 시간 마감일.
+
+    Fab 은 미국 동부 시각으로 알려주니 그 시간대 그대로 만들어 두고, 저장할 때 KST 로 바꿔요.
+    """
+    m = re.search(r"Until\s+([A-Za-z]+)\s+(\d{1,2})\s+at\s+(\d{1,2}):(\d{2})\s*(AM|PM)\s*ET", text or "", re.I)
+    if not m:
+        return None
+    mon = FAB_MONTHS.get(m.group(1).lower())
+    if not mon:
+        return None
+    hour = int(m.group(3)) % 12 + (12 if m.group(5).upper() == "PM" else 0)
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("America/New_York")
+    except Exception:  # tzdata 없는 환경이면 12월 기준 동부 표준시(-5)
+        tz = timezone(timedelta(hours=-5))
+    n = now()
+    for year in (n.year, n.year + 1):
+        try:
+            due = datetime(year, mon, int(m.group(2)), hour, int(m.group(4)), tzinfo=tz)
+        except ValueError:
+            return None
+        if due > n - timedelta(days=20):
+            return due
+    return None
+
+
+def fab_items_from_json(html_text):
+    """페이지에 박혀 있는 prefetch JSON 에서 기간한정 무료 목록을 꺼내요."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html_text, "html.parser")
+    tag = soup.find("script", id="js-json-data-prefetched-data")
+    if tag is None or not tag.string:
+        return []
+    try:
+        data = json.loads(tag.string)
+    except Exception:
+        return []
+    blade = (data or {}).get("/i/blades/free_content_blade") or {}
+    tiles = blade.get("tiles") or []
+    if not tiles:
+        return []
+    due = fab_deadline(blade.get("title") or "")
+    out = []
+    for tile in tiles:
+        L = (tile or {}).get("listing") or {}
+        uid, title = L.get("uid"), clean(L.get("title") or "")
+        if not uid or not title:
+            continue
+        tier = ((L.get("licenses") or [{}])[0] or {}).get("priceTier") or {}
+        dl = due
+        iso = tier.get("discountEndDate")
+        if iso:
+            try:
+                dl = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+            except ValueError:
+                pass
+        seller = ((L.get("user") or {}).get("sellerName") or "").strip()
+        typ = (L.get("listingType") or L.get("productType") or "").strip()
+        tags = ["기간한정 무료"]
+        if typ:
+            tags.append(FAB_TYPE_KO.get(typ, typ))
+        low = tier.get("lowestPriorPrice")
+        if isinstance(low, (int, float)) and low > 0:
+            tags.append(f"원래 ${low:.2f}")
+        image = ""
+        for thumb in L.get("thumbnails") or []:
+            imgs = thumb.get("images") or []
+            pick = next((i for i in imgs if i.get("width") == 640), None) or (imgs[-1] if imgs else None)
+            if pick and pick.get("url"):
+                image = pick["url"]
+                break
+        out.append(make_item(
+            "3d", title, f"https://www.fab.com/listings/{uid}", "Fab (Epic Games)", dl,
+            " · ".join(x for x in (seller, tags[1] if len(tags) > 1 else "") if x), image, tags,
+        ))
+    return out
+
+
+def fab_items_from_cards(html_text):
+    """prefetch JSON 이 빠졌을 때를 위한 두 번째 길: 화면 카드에서 제목·링크·썸네일만 읽어요."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html_text, "html.parser")
+    hd = next((t for t in soup.find_all(["h1", "h2"])
+               if "Limited-Time Free" in t.get_text(" ", strip=True)), None)
+    due = fab_deadline(hd.get_text(" ", strip=True)) if hd else None
+    out, seen = [], set()
+    for a in soup.select('a[href^="/listings/"]'):
+        href = a["href"].split("?")[0]
+        url = urljoin("https://www.fab.com", href)
+        title = clean(a.get_text(" "))
+        if not title or url in seen:
+            continue
+        seen.add(url)
+        box = a.find_parent("div", class_="nTa5u2sc") or a.parent
+        img = box.find("img") if box else None
+        seller = ""
+        if box:
+            s = box.select_one('a[href^="/sellers/"]')
+            seller = clean(s.get_text(" ")) if s else ""
+        out.append(make_item("3d", title, url, "Fab (Epic Games)", due, seller, "", ["기간한정 무료"]))
+        out[-1]["image"] = (img.get("src") or img.get("data-src") or "") if img else ""
+    return out
+
+
+def fab_items_from_reader():
+    """Cloudflare 등으로 직접 요청이 막히면 r.jina.ai 가 받아 온 마크다운에서 꺼내요."""
+    r = S.get("https://r.jina.ai/" + FAB_URL, timeout=60)
+    r.raise_for_status()
+    md = r.text
+    due = fab_deadline(md)
+    link_rx = re.compile(r"\[([^\[\]]{2,200})\]\((https://www\.fab\.com/listings/[0-9a-f-]+)\)")
+    img_rx = re.compile(r"!\[[^\]]*\]\((https://media\.fab\.com/[^)\s]+)\)")
+    price_rx = re.compile(r"~~\$([0-9.]+)~~")
+    out, seen = [], set()
+    for m in link_rx.finditer(md):
+        title, url = clean(m.group(1)), m.group(2)
+        if not title or url in seen:
+            continue
+        seen.add(url)
+        nxt = link_rx.search(md, m.end())
+        block = md[m.end(): nxt.start() if nxt else len(md)]
+        imgs = img_rx.findall(block)
+        prices = price_rx.findall(block)
+        tags = ["기간한정 무료"] + ([f"원래 ${prices[0]}"] if prices else [])
+        item = make_item("3d", title, url, "Fab (Epic Games)", due, "", imgs[0] if imgs else "", tags)
+        out.append(item)
+    return out
+
+
+def fab_limited_free():
+    """에픽게임즈 Fab 기간한정 무료 (상품 2~3개, 기간은 보통 매달 초~15일).
+
+    한 출처가 막혀도 다른 출처와 기존 Fab 항목은 merge() 가 그대로 살려두니,
+    여기서 실패해도 data/items.json 의 Fab 항목이 지워지지는 않아요.
+    """
+    try:
+        r = S.get(FAB_URL, timeout=25)
+        r.raise_for_status()
+        items = fab_items_from_json(r.text) or fab_items_from_cards(r.text)
+        if items:
+            return items
+        print("  (Fab 페이지에서 무료 항목을 못 찾음 → 읽기 프록시로 다시 시도)")
+    except Exception as e:
+        print(f"  (Fab 직접 요청 실패: {e} → 읽기 프록시로 다시 시도)")
+    return fab_items_from_reader()
+
+
 # 2026-12-06 사용자 요청으로 크리에이티브 마켓(Creative Market) 주간 무료 4개를 다시 수집해요.
 # 다시 빼야 하면 아래 BUILTIN 에서 "creativemarket" 을 지우고, BANNED_SOURCES 에 "creative market",
 # BANNED_HOSTS 에 "creativemarket.com" 을 넣으면 돼요.
 BUILTIN = {"epic": epic, "gamerpower": gamerpower, "gov24": gov24,
            "creativefabrica": creativefabrica_daily, "designbundles": designbundles_weekly,
            "codester": codester_free, "creativemarket": creativemarket_free,
-           "tumblbug": tumblbug_pre_experience}
+           "fab": fab_limited_free, "tumblbug": tumblbug_pre_experience}
 CUSTOM = {"rss": crawl_rss, "html": crawl_html}
 
 

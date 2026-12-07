@@ -47,6 +47,25 @@
   .tools { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font-size: 13px; }
   .tools input[type=search] { flex: 1 1 200px; min-width: 0; padding: 7px 10px; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
   .tools label { display: flex; align-items: center; gap: 5px; color: var(--muted); cursor: pointer; }
+
+  /* 카테고리 순서 정리 시트 */
+  .sheet { position: fixed; inset: 0; z-index: 20; display: flex; align-items: flex-end; justify-content: center; background: rgba(16, 32, 46, .42); }
+  .sheet[hidden] { display: none; }
+  .sheet-card { width: min(520px, 100%); max-height: 86vh; overflow: auto; padding: 16px 16px 14px; background: var(--surface); border-radius: 16px 16px 0 0; box-shadow: 0 -8px 28px rgba(0,0,0,.24); }
+  .sheet-card h2 { margin: 0; font: 400 19px var(--display); }
+  .sheet-help { margin: 5px 0 12px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+  .catlist { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .catrow { display: flex; align-items: center; gap: 8px; padding: 7px 9px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; user-select: none; }
+  .catrow.dragging { border-color: var(--teal); box-shadow: 0 6px 18px rgba(0,0,0,.18); opacity: .96; }
+  .catrow .grab { flex: none; width: 34px; padding: 4px 0; font: 600 17px/1 var(--body); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; cursor: grab; touch-action: none; }
+  .catrow .grab:active { cursor: grabbing; }
+  .catrow .catrow-n { flex: 1; min-width: 0; font: 600 14px var(--body); }
+  .catrow .catrow-n .count { margin-left: 6px; font-weight: 400; color: var(--muted); font-size: 12px; }
+  .catrow .move { flex: none; display: flex; gap: 4px; }
+  .catrow .move button { width: 30px; padding: 3px 0; font: 600 12px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
+  .catrow .move button:disabled { opacity: .35; cursor: not-allowed; }
+  .sheet-acts { display: flex; gap: 8px; margin-top: 14px; }
+  .sheet-acts .btn { flex: 1; padding: 10px; }
   .bulk { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
   .btn { padding: 5px 11px; font: 600 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
   .btn:hover:not(:disabled) { border-color: var(--ink); }
@@ -188,6 +207,7 @@
   <div class="bar">
     <div id="chips" class="chips" role="group" aria-label="카테고리"></div>
     <div class="tools">
+      <button id="catOrderBtn" class="btn" type="button" aria-haspopup="dialog">≡ 카테고리 순서</button>
       <input id="q" type="search" placeholder="이름, 용도, 출처, 태그 검색" aria-label="검색">
       <label><input type="checkbox" id="onlyStar"> 저장한 것만</label>
     </div>
@@ -218,6 +238,18 @@
   <button id="pbClear" class="btn ghost" type="button">선택 해제</button>
 </div>
 
+<div id="catSheet" class="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="catSheet-h">
+    <h2 id="catSheet-h">카테고리 순서</h2>
+    <p class="sheet-help">≡ 를 잡고 위아래로 끌면 순서가 바뀌어요. 바꾼 순서는 이 브라우저에 저장되고 위쪽 카테고리 칩에 바로 반영돼요.</p>
+    <ul id="catList" class="catlist"></ul>
+    <div class="sheet-acts">
+      <button id="catReset" class="btn" type="button">처음 순서로</button>
+      <button id="catDone" class="btn primary" type="button">완료</button>
+    </div>
+  </div>
+</div>
+
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
 <div id="modal" class="modal" hidden>
@@ -241,11 +273,26 @@
   };
   const accOf = (cat) => CAT_COLOR[cat] || "var(--muted)";
   const K_STAR = "fih.refstar";
+  const K_CATORDER = "fih.refcatorder"; // ≡ 핸들로 바꿔 둔 카테고리 순서
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
   };
+  // 저장된 순서 뒤에 빠진 카테고리를 기본 순서대로 붙여요.
+  function readCatOrder() {
+    const saved = store.get(K_CATORDER, null);
+    const base = Array.isArray(saved) ? [...new Set(saved.filter((c) => typeof c === "string" && c))] : [];
+    return [...base, ...CAT_ORDER.filter((c) => !base.includes(c))];
+  }
+  let catOrder = readCatOrder();
+  // 화면에 실제로 존재하는 카테고리 + 기본 목록을 현재 순서로 늘어놓기
+  function orderedCats() {
+    const used = [...new Set(state.items.map((i) => i.category).filter(Boolean))];
+    const mine = catOrder.filter((c) => used.includes(c) || CAT_ORDER.includes(c));
+    const extra = used.filter((c) => !mine.includes(c)).sort((a, b) => a.localeCompare(b, "ko"));
+    return [...mine, ...extra];
+  }
   const state = {
     items: [], updated: null,
     cat: "all", q: "", onlyStar: false,
@@ -308,13 +355,7 @@
 
   function cats() {
     const used = [...new Set(state.items.map((i) => i.category).filter(Boolean))];
-    return used.sort((a, b) => {
-      const ia = CAT_ORDER.indexOf(a), ib = CAT_ORDER.indexOf(b);
-      if (ia === -1 && ib === -1) return a.localeCompare(b, "ko");
-      if (ia === -1) return 1;
-      if (ib === -1) return -1;
-      return ia - ib;
-    });
+    return orderedCats().filter((c) => used.includes(c));
   }
   function matches(it) {
     if (state.onlyStar && !state.star.has(it.id)) return false;
@@ -543,6 +584,90 @@
     b.textContent = on ? "★ 저장됨" : "☆ 저장";
   }
 
+  // ─── 카테고리 순서 편집: ≡ 핸들을 잡아 위아래로 끌거나 ▲▼ 로 한 칸씩 옮겨요 ───
+  let catDrag = null;
+  function saveCatOrder() {
+    catOrder = [...$("#catList").children].map((li) => li.dataset.key);
+    store.set(K_CATORDER, catOrder);
+    renderChips();
+  }
+  function renderCatSheet() {
+    const keys = orderedCats();
+    const rows = keys.map((c, i) => {
+      const n = state.items.filter((it) => it.category === c).length;
+      const li = h("li", { class: "catrow", "data-key": c },
+        h("button", { class: "grab", type: "button", "aria-label": c + " 순서 잡고 드래그", title: "잡고 위아래로 드래그" }, "≡"),
+        h("span", { class: "catrow-n" }, c, h("span", { class: "count" }, n + "곳")),
+        h("span", { class: "move" },
+          h("button", { type: "button", "aria-label": c + " 위로", title: "위로", disabled: i === 0, onclick: () => moveCat(c, -1) }, "▲"),
+          h("button", { type: "button", "aria-label": c + " 아래로", title: "아래로", disabled: i === keys.length - 1, onclick: () => moveCat(c, 1) }, "▼")));
+      li.querySelector(".grab").addEventListener("pointerdown", (e) => startCatDrag(e, li));
+      return li;
+    });
+    $("#catList").replaceChildren(...rows);
+  }
+  function moveCat(key, dir) {
+    const keys = catOrder.slice();
+    const i = keys.indexOf(key), j = i + dir;
+    if (i < 0 || j < 0 || j >= keys.length) return;
+    [keys[i], keys[j]] = [keys[j], keys[i]];
+    catOrder = keys;
+    store.set(K_CATORDER, catOrder);
+    renderCatSheet();
+    renderChips();
+    const row = $("#catList").querySelector('.catrow[data-key="' + CSS.escape(key) + '"]');
+    const btn = row && row.querySelectorAll(".move button")[dir < 0 ? 0 : 1];
+    if (btn && !btn.disabled) btn.focus();
+  }
+  function startCatDrag(e, li) {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    e.preventDefault();
+    const handle = e.currentTarget;
+    catDrag = { li, handle, id: e.pointerId };
+    li.classList.add("dragging");
+    try { handle.setPointerCapture(e.pointerId); } catch {}
+    handle.addEventListener("pointermove", onCatDrag);
+    handle.addEventListener("pointerup", endCatDrag);
+    handle.addEventListener("pointercancel", endCatDrag);
+  }
+  function onCatDrag(e) {
+    if (!catDrag || e.pointerId !== catDrag.id) return;
+    for (const row of [...$("#catList").children]) {
+      if (row === catDrag.li) continue;
+      const r = row.getBoundingClientRect();
+      if (e.clientY >= r.top && e.clientY <= r.bottom) {
+        $("#catList").insertBefore(catDrag.li, e.clientY > r.top + r.height / 2 ? row.nextSibling : row);
+        break;
+      }
+    }
+  }
+  function endCatDrag(e) {
+    if (!catDrag) return;
+    const { li, handle, id } = catDrag;
+    try { handle.releasePointerCapture(id); } catch {}
+    handle.removeEventListener("pointermove", onCatDrag);
+    handle.removeEventListener("pointerup", endCatDrag);
+    handle.removeEventListener("pointercancel", endCatDrag);
+    li.classList.remove("dragging");
+    catDrag = null;
+    saveCatOrder();
+    renderCatSheet();
+  }
+  function openCatSheet() {
+    renderCatSheet();
+    $("#catSheet").hidden = false;
+    document.body.style.overflow = "hidden";
+    const first = $("#catList .grab");
+    if (first) first.focus();
+  }
+  function closeCatSheet() {
+    const s = $("#catSheet");
+    if (s.hidden) return;
+    s.hidden = true;
+    document.body.style.overflow = "";
+    $("#catOrderBtn").focus();
+  }
+
   function renderChips() {
     const pool = state.items.filter((i) => {
       if (state.onlyStar && !state.star.has(i.id)) return false;
@@ -668,9 +793,21 @@
   $("#pbOpen").addEventListener("click", () => openMany(state.items.filter((i) => state.pick.has(i.id))));
   $("#pbClear").addEventListener("click", () => { state.pick.clear(); setPickMany([], false); });
 
+  // 카테고리 순서 시트
+  $("#catOrderBtn").addEventListener("click", openCatSheet);
+  $("#catDone").addEventListener("click", closeCatSheet);
+  $("#catSheet").addEventListener("click", (e) => { if (e.target === e.currentTarget) closeCatSheet(); });
+  $("#catReset").addEventListener("click", () => {
+    catOrder = CAT_ORDER.slice();
+    store.set(K_CATORDER, catOrder);
+    renderCatSheet();
+    renderChips();
+  });
+
   // 모달 닫기: 배경 클릭 · Escape · 닫기 버튼
   modalEl().querySelector(".modal-back").addEventListener("click", closeModal);
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !$("#catSheet").hidden) { e.preventDefault(); closeCatSheet(); return; }
     const m = modalEl();
     if (!m || m.hidden) return;
     if (e.key === "Escape") { e.preventDefault(); closeModal(); return; }

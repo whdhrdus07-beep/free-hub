@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-07T08:52:41.231312+09:00",
+ "updated": "2026-12-07T13:51:22.079475+09:00",
  "items": [
-  {
-   "id": "83c5e140b09c",
-   "category": "game",
-   "title": "Overclocked: A History of Violence (GOG) Giveaway",
-   "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-06T08:59:00+09:00",
-   "summary": "Claim Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
-   "image": "https://www.gamerpower.com/offers/1/6b1025ea2cb90.jpg",
-   "tags": [
-    "PC",
-    "GOG",
-    "정가 $14.99"
-   ],
-   "first_seen": "2026-12-02T23:51:48.903481+09:00",
-   "last_seen": "2026-12-06T08:47:44.556026+09:00",
-   "notified": false
-  },
   {
    "id": "533f2df89fc8",
    "category": "design",
@@ -383,6 +365,60 @@
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
    "last_seen": "2026-12-07T08:52:41.231312+09:00",
+   "notified": false
+  },
+  {
+   "id": "2354807ba437",
+   "category": "3d",
+   "title": "Toy Maker's Workshop Environment",
+   "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "summary": "Switchboard Studios · 3D 모델",
+   "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/b3f7ed36-0e62-4c30-a2f1-e926c1ad50ae.jpg",
+   "tags": [
+    "기간한정 무료",
+    "3D 모델",
+    "원래 $11.99"
+   ],
+   "first_seen": "2026-12-07T13:51:22.079475+09:00",
+   "last_seen": "2026-12-07T13:51:22.079475+09:00",
+   "notified": false
+  },
+  {
+   "id": "f5b8e6f0ada8",
+   "category": "3d",
+   "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
+   "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "summary": "BitProtectStudio · 툴·플러그인",
+   "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/8ce26935-bc18-4cfa-b6ab-64419723ed46.jpg",
+   "tags": [
+    "기간한정 무료",
+    "툴·플러그인",
+    "원래 $21.24"
+   ],
+   "first_seen": "2026-12-07T13:51:22.079475+09:00",
+   "last_seen": "2026-12-07T13:51:22.079475+09:00",
+   "notified": false
+  },
+  {
+   "id": "836ff2225ee5",
+   "category": "3d",
+   "title": "Modular Subway Tunnels",
+   "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "summary": "Abandoned World · 3D 모델",
+   "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/98930884-0aed-485f-99e3-974a34ee57a1.jpg",
+   "tags": [
+    "기간한정 무료",
+    "3D 모델",
+    "원래 $17.99"
+   ],
+   "first_seen": "2026-12-07T13:51:22.079475+09:00",
+   "last_seen": "2026-12-07T13:51:22.079475+09:00",
    "notified": false
   },
   {
