@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>레퍼런스 · 무료 정보 허브</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,7 +61,8 @@
   .refin .rrow { display: flex; flex-wrap: wrap; gap: 8px; }
   .refin input[type=text], .refin select { flex: 1 1 210px; min-width: 0; padding: 8px 10px; font: inherit; font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
   .refin select { flex: 0 1 170px; }
-  .refin .send { flex: 0 0 auto; padding: 8px 16px; font: 600 13px var(--body); color: var(--on-yellow); background: var(--yellow); border: 1px solid var(--ink); border-radius: 8px; cursor: pointer; }
+  .refin input.pin { flex: 0 1 190px; letter-spacing: .12em; }
+  .refin .send { flex: 0 0 auto; padding: 8px 16px; margin-left: auto; font: 600 13px var(--body); color: var(--on-yellow); background: var(--yellow); border: 1px solid var(--ink); border-radius: 8px; cursor: pointer; }
   .refin .send:disabled { opacity: .45; cursor: not-allowed; }
   .refin .hint { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
   .refq { list-style: none; margin: 4px 0 0; padding: 9px 0 0; display: flex; flex-direction: column; gap: 6px; border-top: 1px dashed var(--line); }
@@ -249,9 +251,12 @@
             <option value="국내 아카이브">국내 아카이브</option>
             <option value="영상·모션">영상·모션</option>
           </select>
+        </div>
+        <div class="rrow">
+          <input id="refPin" class="pin" type="password" autocomplete="new-password" maxlength="24" placeholder="비밀코드" aria-label="비밀코드">
           <button id="refSend" class="send" type="button">저장</button>
         </div>
-        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요.</p>
+        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요. 비밀코드는 한 번 넣으면 이 브라우저에만 저장돼요.</p>
         <ul id="refList" class="refq" hidden></ul>
       </div>
     </details>
@@ -332,6 +337,7 @@
   const K_ARC_URL = "fih.arc.url";        // archive.html '시트 연결'에서 저장한 주소가 있으면 그걸 씀
   const K_REF_CACHE = "fih.ref.queue";    // 마지막으로 받아 둔 대기 목록
   const K_REF_OUT = "fih.ref.outbox";     // 아직 시트로 못 보낸 제보
+  const K_REF_PIN = "fih.ref.pin";        // 비밀코드 (이 브라우저에만 저장)
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -779,9 +785,11 @@
     list: store.get(K_REF_CACHE, []),
     outbox: store.get(K_REF_OUT, []),
     loaded: false,
+    err: "",
   };
   const refEndpoint = () => (store.get(K_ARC_URL, "") || "").trim() || REF_SCRIPT_URL;
   const refIsUrl = (u) => /^https?:\/\/\S+/i.test(u);
+  const refPin = () => String(store.get(K_REF_PIN, "") || "").trim();
 
   // Apps Script 는 Content-Type 이 text/plain 이면 CORS 사전 요청(OPTIONS) 없이 POST 를 받아요.
   async function refPost(payload) {
@@ -790,13 +798,17 @@
     try {
       const r = await fetch(refEndpoint(), {
         method: "POST",
-        body: JSON.stringify(payload),
+        body: JSON.stringify({ ...payload, pin: refPin() }),
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         redirect: "follow",
         signal: ctl.signal,
       });
       const d = await r.json();
-      if (!d || d.ok !== true) throw new Error((d && d.error) || "저장을 거절했어요");
+      if (!d || d.ok !== true) {
+        const err = new Error((d && d.error) || "저장을 거절했어요");
+        err.code = (d && d.error) || "";
+        throw err;
+      }
       return d;
     } finally { clearTimeout(timer); }
   }
@@ -804,6 +816,7 @@
   async function refGetList() {
     const u = new URL(refEndpoint());
     u.searchParams.set("mode", "refs");
+    u.searchParams.set("pin", refPin());
     u.searchParams.set("t", String(Date.now()));
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), 15000);
@@ -811,7 +824,11 @@
       const r = await fetch(u.toString(), { cache: "no-store", redirect: "follow", signal: ctl.signal });
       if (!r.ok) throw new Error("HTTP " + r.status);
       const d = await r.json();
-      if (d && d.ok === false) throw new Error(d.error || "스크립트가 오류를 돌려줬어요");
+      if (d && d.ok === false) {
+        const err = new Error(d.error || "스크립트가 오류를 돌려줬어요");
+        err.code = d.error || "";
+        throw err;
+      }
       const arr = Array.isArray(d) ? d : (d && Array.isArray(d.items) ? d.items : []);
       return arr
         // 예전 배포(레퍼런스 엔드포인트가 없을 때)는 아카이브 목록을 돌려줘요 — url·메모가 없는 줄은 걸러요.
@@ -845,9 +862,14 @@
     if (n) { n.hidden = !wait; n.textContent = wait ? wait + "개 대기" : ""; }
     if (!rows.length) {
       box.hidden = false;
-      box.replaceChildren(h("li", {},
-        h("span", { class: "m", style: "color:var(--muted)" },
-          refState.loaded ? "아직 남긴 링크가 없어요. 링크만, 한마디만 적어도 돼요." : "시트를 못 읽었어요. 그래도 제보는 이 브라우저에 남았다가 연결되면 보내드려요.")));
+      const msg = refState.loaded
+        ? "아직 남긴 링크가 없어요. 링크만, 한마디만 적어도 돼요."
+        : refState.err === "pin_mismatch"
+          ? "비밀코드가 맞지 않아 대기 목록을 못 읽었어요. 비밀코드를 다시 넣어 보세요."
+          : refState.err === "pin_not_set"
+            ? "앱스 스크립트에 비밀코드(REF_PIN)를 아직 안 정했어요. 정하고 새 배포하면 목록이 보여요."
+            : "시트를 못 읽었어요. 그래도 제보는 이 브라우저에 남았다가 연결되면 보내드려요.";
+      box.replaceChildren(h("li", {}, h("span", { class: "m", style: "color:var(--muted)" }, msg)));
       return;
     }
     box.hidden = false;
@@ -873,21 +895,25 @@
       const list = await refGetList();
       refState.list = list;
       refState.loaded = true;
+      refState.err = "";
       store.set(K_REF_CACHE, list);
       renderRefList();
     } catch (e) {
       refState.loaded = false;
+      refState.err = (e && e.code) || "";
       renderRefList();
       if (!quiet) toast("시트를 못 읽어서 마지막으로 받아 둔 목록을 보여줘요", { bad: true });
     }
   }
 
   async function submitRef() {
-    const urlEl = $("#refUrl"), memoEl = $("#refMemo"), catEl = $("#refCat"), btn = $("#refSend");
-    const url = urlEl.value.trim(), memo = memoEl.value.trim(), category = catEl.value;
+    const urlEl = $("#refUrl"), memoEl = $("#refMemo"), catEl = $("#refCat"), pinEl = $("#refPin"), btn = $("#refSend");
+    const url = urlEl.value.trim(), memo = memoEl.value.trim(), category = catEl.value, pin = pinEl.value.trim();
     // 링크만, 한마디만, 둘 다 — 하나라도 있으면 돼요.
     if (!url && !memo) { toast("링크나 한마디 중 하나는 적어 주세요", { bad: true }); urlEl.focus(); return; }
     if (url && !refIsUrl(url)) { toast("링크는 http:// 또는 https:// 로 시작하게 적어 주세요", { bad: true }); urlEl.focus(); return; }
+    if (!pin) { toast("비밀코드를 넣어 주세요", { bad: true }); pinEl.focus(); return; }
+    store.set(K_REF_PIN, pin);   // 다음부터는 다시 안 칠 수 있게 이 브라우저에만 저장
     btn.disabled = true;
     const label = btn.textContent;
     btn.textContent = "보내는 중…";
@@ -903,6 +929,16 @@
       toast("화니에게 보냈어요. 레퍼런스_대기 시트에 쌓였어요");
       loadRefs(true);
     } catch (e) {
+      if (e && (e.code === "pin_mismatch" || e.code === "pin_not_set")) {
+        // 비밀코드 문제면 내용은 그대로 두고 비밀코드만 다시 받아요.
+        if (e.code === "pin_mismatch") {
+          toast("비밀코드가 맞지 않아요. 다시 확인해 주세요.", { bad: true });
+          pinEl.focus(); pinEl.select();
+        } else {
+          toast("앱스 스크립트에 비밀코드(REF_PIN)를 아직 안 정했어요. archive.gs 의 REF_PIN 을 채우고 새 배포해 주세요.", { bad: true });
+        }
+        return;
+      }
       // 시트가 아직 새 코드로 배되되지 않았거나 연결이 막혔을 때: 이 브라우저에 잠시 담아 둔다가 나중에 다시 보내요.
       refState.outbox = [{ url: url, memo: memo, category: category, at: "이 브라우저에 저장" }, ...refState.outbox].slice(0, 20);
       store.set(K_REF_OUT, refState.outbox);
@@ -1077,7 +1113,13 @@
   const refIn = document.getElementById("refIn");
   refIn.addEventListener("toggle", () => { if (refIn.open) loadRefs(true); });
   document.getElementById("refSend").addEventListener("click", submitRef);
-  for (const id of ["refUrl", "refMemo"]) {
+  const refPinEl = document.getElementById("refPin");
+  if (refPin()) refPinEl.value = refPin();   // 지난번에 넣은 비밀코드는 다시 안 치게
+  refPinEl.addEventListener("change", () => {
+    const v = refPinEl.value.trim();
+    if (v) store.set(K_REF_PIN, v);
+  });
+  for (const id of ["refUrl", "refMemo", "refPin"]) {
     document.getElementById(id).addEventListener("keydown", (e) => {
       if (e.key === "Enter") { e.preventDefault(); submitRef(); }
     });

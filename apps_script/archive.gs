@@ -40,13 +40,27 @@ var REF_HEADER = ['등록일시', 'URL', '메모', '카테고리 힌트', '상�
 var REF_WAIT = '대기';
 var REF_DONE = '반영완료';
 
+/*  ▼▼▼  여기에만 비밀코드(핀번호)를 넣으면 됩니다  ▼▼▼
+ *  아래 따옴표 안의 '여기에_원하는_핀번호' 를 지우고 원하는 숫자·글자로 바꾸세요. 예: '4821'
+ *  이 칸이 그대로면 레퍼런스 제보 기능은 열리지 않아요 (pin_not_set).
+ *  바꾼 뒤에는 꼭 배포 > 배포 관리 > 수정 > 버전: 새 버전 으로 다시 배포해 주세요.
+ *  (같은 배포를 수정하면 /exec 주소가 그대로라 화면에 다시 넣을 필요가 없어요)
+ *  스크립트 속성으로 따로 보관하고 싶으면 프로젝트 설정 > 스크립트 속성에
+ *  이름 REF_PIN, 값 (핀번호) 을 넣으면 이 줄보다 우선해서 쓰여요.
+ */
+var REF_PIN = '여기에_원하는_핀번호';
+
 /** 전체 목록을 돌려줍니다. GET .../exec */
 function doGet(e) {
   try {
     var action = (e && e.parameter && e.parameter.action) || 'list';
     if (action === 'ping') return json({ ok: true, pong: true, at: new Date().toISOString() });
-    // references.html 이 대기 목록을 읽어 갈 때 (?mode=refs 또는 ?action=refs)
-    if (action === 'refs' || (e && e.parameter && e.parameter.mode === 'refs')) return json(refList_());
+    // references.html 이 대기 목록을 읽어 갈 때 (?mode=refs 또는 ?action=refs) — 비밀코드 필요
+    if (action === 'refs' || (e && e.parameter && e.parameter.mode === 'refs')) {
+      var bad = pinCheck_(e && e.parameter && e.parameter.pin);
+      if (bad) return json(bad);
+      return json(refList_());
+    }
 
     var sheet = sheet_();
     var last = sheet.getLastRow();
@@ -90,9 +104,9 @@ function doPost(e) {
     lock.waitLock(20000);
     var body = readBody_(e);
     var action = body.action || 'markChecked';
-    if (action === 'addRef') return json(addRef_(body));
-    if (action === 'deleteRef') return json(deleteRef_(body));
-    if (action === 'markRefDone') return json(markRefDone_(body));
+    if (action === 'addRef') return json(pinChecked_(body, function () { return addRef_(body); }));
+    if (action === 'deleteRef') return json(pinChecked_(body, function () { return deleteRef_(body); }));
+    if (action === 'markRefDone') return json(pinChecked_(body, function () { return markRefDone_(body); }));
     if (action !== 'markChecked') return json({ ok: false, error: '알 수 없는 action: ' + action });
 
     var rows = (body.rows || []).map(Number).filter(function (n) { return n > HEADER_ROWS && isFinite(n); });
@@ -120,6 +134,36 @@ function doPost(e) {
 }
 
 /** ───────── 레퍼런스_대기 ───────── */
+
+/**
+ * 비밀코드 확인.
+ * 통과하면 null, 아니면 돌려줄 오류 JSON 을 만들어요.
+ *   pin_not_set  : REF_PIN 을 아직 안 정했어요
+ *   pin_mismatch : 적어 보낸 비밀코드가 달라요
+ */
+function pinCheck_(got) {
+  var want = refPin_();
+  if (!want) return { ok: false, error: 'pin_not_set' };
+  if (String(got === null || got === undefined ? '' : got).trim() !== want) return { ok: false, error: 'pin_mismatch' };
+  return null;
+}
+
+/** 스크립트 속성 REF_PIN 이 있으면 그걸, 없으면 위쪽 var REF_PIN 을 씀. 둘 다 비었으면 빈 문자열. */
+function refPin_() {
+  var fromProps = '';
+  try { fromProps = PropertiesService.getScriptProperties().getProperty('REF_PIN') || ''; } catch (ignore) {}
+  var pin = fromProps || REF_PIN || '';
+  pin = String(pin).trim();
+  if (pin === '여기에_원하는_핀번호') pin = '';   // 자리표시자 그대로면 아직 안 정한 것으로 봐요
+  return pin;
+}
+
+/** 비밀코드를 확인한 뒤에만 실제 작업(fn)을 실행해요. */
+function pinChecked_(body, fn) {
+  var bad = pinCheck_(body && body.pin);
+  if (bad) return bad;
+  return fn();
+}
 
 /** "레퍼런스_대기" 탭을 찾고, 없으면 머리글과 함께 새로 만들어요. */
 function refSheet_() {
