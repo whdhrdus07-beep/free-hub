@@ -91,22 +91,24 @@
   .tools input[type=search] { flex: 1 1 180px; min-width: 0; }
   .tools label { display: flex; align-items: center; gap: 4px; color: var(--muted); cursor: pointer; }
 
-  /* 카테고리 순서 정리 시트 */
+  /* 사이트 순서 정리 시트 */
   .sheet { position: fixed; inset: 0; z-index: 20; display: flex; align-items: flex-end; justify-content: center; background: rgba(16, 32, 46, .42); }
   .sheet[hidden] { display: none; }
   .sheet-card { width: min(520px, 100%); max-height: 86vh; overflow: auto; padding: 16px 16px 14px; background: var(--surface); border-radius: 16px 16px 0 0; box-shadow: 0 -8px 28px rgba(0,0,0,.24); }
   .sheet-card h2 { margin: 0; font: 400 19px var(--display); }
   .sheet-help { margin: 5px 0 12px; color: var(--muted); font-size: 12px; line-height: 1.45; }
-  .catlist { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
-  .catrow { display: flex; align-items: center; gap: 8px; padding: 7px 9px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; user-select: none; }
-  .catrow.dragging { border-color: var(--teal); box-shadow: 0 6px 18px rgba(0,0,0,.18); opacity: .96; }
-  .catrow .grab { flex: none; width: 34px; padding: 4px 0; font: 600 17px/1 var(--body); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; cursor: grab; touch-action: none; }
-  .catrow .grab:active { cursor: grabbing; }
-  .catrow .catrow-n { flex: 1; min-width: 0; font: 600 14px var(--body); }
-  .catrow .catrow-n .count { margin-left: 6px; font-weight: 400; color: var(--muted); font-size: 12px; }
-  .catrow .move { flex: none; display: flex; gap: 4px; }
-  .catrow .move button { width: 30px; padding: 3px 0; font: 600 12px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
-  .catrow .move button:disabled { opacity: .35; cursor: not-allowed; }
+  .sitelist { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .siterow { display: flex; align-items: center; gap: 8px; padding: 7px 9px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; user-select: none; }
+  .siterow.dragging { border-color: var(--teal); box-shadow: 0 6px 18px rgba(0,0,0,.18); opacity: .96; }
+  .siterow .grab { flex: none; width: 34px; padding: 4px 0; font: 600 17px/1 var(--body); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; cursor: grab; touch-action: none; }
+  .siterow .grab:active { cursor: grabbing; }
+  .siterow .siterow-n { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 5px; font: 600 14px var(--body); }
+  .siterow .siterow-n .badge { padding: 0 5px; font: 600 10px/1.5 var(--body); color: var(--teal); border: 1px solid var(--teal); border-radius: 4px; }
+  .siterow .siterow-n .raw { font: 400 11px var(--body); color: var(--muted); }
+  .siterow .siterow-n .count { font-weight: 400; color: var(--muted); font-size: 12px; }
+  .siterow .move { flex: none; display: flex; gap: 4px; }
+  .siterow .move button { width: 30px; padding: 3px 0; font: 600 12px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
+  .siterow .move button:disabled { opacity: .35; cursor: not-allowed; }
   .sheet-acts { display: flex; gap: 8px; margin-top: 14px; }
   .sheet-acts .btn { flex: 1; padding: 10px; }
   .bulk { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 7px; }
@@ -230,7 +232,7 @@
     </div>
     <div id="chips" class="chips" role="group" aria-label="카테고리"></div>
     <div class="tools">
-      <button id="catOrderBtn" class="btn" type="button" aria-haspopup="dialog">≡ 카테고리 순서</button>
+      <button id="siteOrderBtn" class="btn" type="button" aria-haspopup="dialog">≡ 사이트 순서</button>
       <input id="q" type="search" placeholder="제목, 출처, 태그 검색" aria-label="검색">
       <select id="sort" aria-label="정렬">
         <option value="deadline">마감 임박순</option>
@@ -268,14 +270,14 @@
   <button id="pbClear" class="btn ghost" type="button">선택 해제</button>
 </div>
 
-<div id="catSheet" class="sheet" hidden>
-  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="catSheet-h">
-    <h2 id="catSheet-h">카테고리 순서</h2>
-    <p class="sheet-help">≡ 를 잡고 위아래로 끌면 순서가 바뀌어요. 바꾼 순서는 이 브라우저에 저장되고 위쪽 카테고리 칩에 바로 반영돼요.</p>
-    <ul id="catList" class="catlist"></ul>
+<div id="siteSheet" class="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="siteSheet-h">
+    <h2 id="siteSheet-h">사이트 순서</h2>
+    <p class="sheet-help">≡ 를 잡고 위아래로 끌면 사이트별 섹션 순서가 바뀌어요. 바꾼 순서는 이 브라우저에 저장돼요.</p>
+    <ul id="siteList" class="sitelist"></ul>
     <div class="sheet-acts">
-      <button id="catReset" class="btn" type="button">처음 순서로</button>
-      <button id="catDone" class="btn primary" type="button">완료</button>
+      <button id="siteReset" class="btn" type="button">처음 순서로</button>
+      <button id="siteDone" class="btn primary" type="button">완료</button>
     </div>
   </div>
 </div>
@@ -313,22 +315,15 @@
   // 탬퍼몽키 스크립트가 보낸 항목(Creative Fabrica·디자인번들·Creative Market)을 읽어올 Apps Script 웹 앱 주소 (…/exec). 비워두면 안 읽어요.
   const HUB_URL = "https://script.google.com/macros/s/AKfycbwjvfWSvjrNo6O3ULle4ijdKCkF4JdM1TuOLRVExvo3B5IkZgXopjs9wd2zMKbf0ryK/exec";
   const K_STAR = "fih.star", K_DONE = "fih.done"; // 예전 화면과 같은 키를 써서 확인 상태를 그대로 이어받아요
-  const K_CATORDER = "fih.catorder"; // ≡ 핸들로 바꿔 둔 카테고리 순서
+  const K_SITEORDER = "fih.sourceorder"; // 본문 사이트별 섹션 위아래 순서
+  // 섹션 기본 순서. 목록에 없는(새로 생긴) 사이트는 뒤에 가나다순으로 붙어요.
+  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "Codester", "텀블벅 체험단",
+    "Epic Games", "Fab (Epic Games)", "GamePower", "보조금24"];
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
   };
-  // 카테고리 순서: 저장된 순서 → 빠진 카테고리는 기본 순서대로 뒤에 붙여요.
-  const DEFAULT_CAT_ORDER = CATS.map(([k]) => k);
-  function readCatOrder() {
-    const saved = store.get(K_CATORDER, null);
-    if (!Array.isArray(saved)) return DEFAULT_CAT_ORDER.slice();
-    const known = [...new Set(saved.filter((k) => DEFAULT_CAT_ORDER.includes(k)))];
-    return [...known, ...DEFAULT_CAT_ORDER.filter((k) => !known.includes(k))];
-  }
-  let catOrder = readCatOrder();
-  const orderedCats = () => catOrder.map((k) => CATS.find(([c]) => c === k)).filter(Boolean);
   const state = {
     items: [], updated: null,
     tab: "todo", cat: "all", q: "", sort: "deadline", onlyStar: false,
@@ -336,6 +331,30 @@
     pick: new Set(),
   };
   const $ = (s) => document.querySelector(s);
+
+  // ─── 사이트(출처)별 섹션 순서 ───
+  // state.items 에 실제로 있는 모든 source 를 하나의 목록으로 관리해요.
+  // 기본값은 SOURCE_ORDER, 거기에 없는 사이트는 가나다순으로 뒤에 붙여요.
+  let siteOrder = null; // 처음 한 번만 저장된 값을 읽어요
+  function presentSources() {
+    return [...new Set(state.items.map((i) => String(i.source || "").trim()).filter(Boolean))];
+  }
+  function defaultSiteOrder() {
+    const present = presentSources();
+    const head = SOURCE_ORDER.filter((s) => present.includes(s));
+    const tail = present.filter((s) => !SOURCE_ORDER.includes(s)).sort((a, b) => a.localeCompare(b, "ko"));
+    return [...head, ...tail];
+  }
+  // 저장된 순서를 먼저 두고, 그 사이에 새로 생긴 사이트는 기본 자리에 끼워 넣어요.
+  function siteOrderNow() {
+    const def = defaultSiteOrder();
+    const saved = Array.isArray(siteOrder) ? siteOrder : store.get(K_SITEORDER, null);
+    const kept = Array.isArray(saved)
+      ? [...new Set(saved.filter((s) => typeof s === "string" && def.includes(s)))]
+      : [];
+    siteOrder = [...kept, ...def.filter((s) => !kept.includes(s))];
+    return siteOrder;
+  }
 
   // 크롤링한 데이터는 신뢰할 수 없으니 innerHTML 없이 textContent 로만 그린다
   function h(tag, attrs = {}, ...kids) {
@@ -530,141 +549,151 @@
             h("span", { class: "src" }, siteName(it)), " · ", whenText(it.deadline), " 마감"))));
   }
 
-  // ─── 카테고리 순서 편집: ≡ 핸들을 잡아 위아래로 끌거나 ▲▼ 로 한 칸씩 옮겨요 ───
+  // ─── 사이트 순서 편집: ≡ 핸들을 잡아 위아래로 끌거나 ▲▼ 로 한 칸씩 옮겨요 ───
+  // 본문은 카테고리가 아니라 출처(사이트)별 섹션으로 나뉘어 있어서, 여기서 바꾸는 순서가
+  // 그대로 뒤쪽 사이트 섹션 위아래 순서가 돼요.
   // 터치·펜은 Pointer Events, 데스크톱 브라우저의 기본 드래그는 HTML5 DnD 로 받아요.
-  let catDrag = null, catHtmlDrag = null;
-  function catCounts() {
+  let siteDrag = null, siteHtmlDrag = null;
+  function siteCounts() {
     const m = {};
-    for (const [k] of CATS) m[k] = state.items.filter((i) => catOf(i) === k).length;
+    for (const it of state.items) {
+      const s = String(it.source || "").trim();
+      if (s) m[s] = (m[s] || 0) + 1;
+    }
     return m;
   }
-  function saveCatOrder() {
-    catOrder = [...$("#catList").children].map((li) => li.dataset.key);
-    store.set(K_CATORDER, catOrder);
-    renderChips();
+  function saveSiteOrder() {
+    siteOrder = [...$("#siteList").children].map((li) => li.dataset.source);
+    store.set(K_SITEORDER, siteOrder);
+    render(); // 뒤쪽 본문 사이트 섹션 순서를 바로 바꿔요
   }
-  function renderCatSheet() {
-    const counts = catCounts();
-    const list = orderedCats();
-    const rows = list.map(([k, name], i) => {
-      const li = h("li", { class: "catrow", "data-key": k },
-        h("button", { class: "grab", type: "button", draggable: "true", "aria-label": name + " 순서 잡고 드래그", title: "잡고 위아래로 드래그" }, "≡"),
-        h("span", { class: "catrow-n" }, name, h("span", { class: "count" }, counts[k] + "건")),
+  function renderSiteSheet() {
+    const counts = siteCounts();
+    const list = siteOrderNow();
+    const rows = list.map((s, i) => {
+      const ko = siteName({ source: s });
+      const li = h("li", { class: "siterow", "data-source": s },
+        h("button", { class: "grab", type: "button", draggable: "true", "aria-label": s + " 순서 잡고 드래그", title: "잡고 위아래로 드래그" }, "≡"),
+        h("span", { class: "siterow-n" },
+          h("span", { class: "badge" }, "사이트"),
+          h("span", { class: "name" }, ko),
+          ko !== s ? h("span", { class: "raw" }, s) : null,
+          h("span", { class: "count" }, (counts[s] || 0) + "건")),
         h("span", { class: "move" },
-          h("button", { type: "button", "aria-label": name + " 위로", title: "위로", disabled: i === 0, onclick: () => moveCat(k, -1) }, "▲"),
-          h("button", { type: "button", "aria-label": name + " 아래로", title: "아래로", disabled: i === list.length - 1, onclick: () => moveCat(k, 1) }, "▼")));
-      li.querySelector(".grab").addEventListener("pointerdown", (e) => startCatDrag(e, li));
+          h("button", { type: "button", "aria-label": s + " 위로", title: "위로", disabled: i === 0, onclick: () => moveSite(s, -1) }, "▲"),
+          h("button", { type: "button", "aria-label": s + " 아래로", title: "아래로", disabled: i === list.length - 1, onclick: () => moveSite(s, 1) }, "▼")));
+      li.querySelector(".grab").addEventListener("pointerdown", (e) => startSiteDrag(e, li));
       li.querySelector(".grab").addEventListener("dragstart", (e) => startHtmlDrag(e, li));
       li.addEventListener("dragover", (e) => onHtmlDragOver(e, li));
       li.addEventListener("drop", (e) => {
         e.preventDefault();
         // dragover 없이 드롭만 온 경우에도 놓은 줄 위치로 옮겨요.
-        if (catHtmlDrag) {
+        if (siteHtmlDrag) {
           const r = li.getBoundingClientRect();
-          reorderTo(e.clientY > 0 ? e.clientY : r.top + r.height / 2, catHtmlDrag.li);
+          reorderTo(e.clientY > 0 ? e.clientY : r.top + r.height / 2, siteHtmlDrag.li);
         }
         endHtmlDrag();
       });
       li.addEventListener("dragend", endHtmlDrag);
       return li;
     });
-    $("#catList").replaceChildren(...rows);
+    $("#siteList").replaceChildren(...rows);
   }
-  function moveCat(key, dir) {
-    const keys = catOrder.slice();
-    const i = keys.indexOf(key), j = i + dir;
+  function moveSite(source, dir) {
+    const keys = siteOrderNow().slice();
+    const i = keys.indexOf(source), j = i + dir;
     if (i < 0 || j < 0 || j >= keys.length) return;
     [keys[i], keys[j]] = [keys[j], keys[i]];
-    catOrder = keys;
-    store.set(K_CATORDER, catOrder);
-    renderCatSheet();
-    renderChips();
-    const row = $("#catList").querySelector('.catrow[data-key="' + CSS.escape(key) + '"]');
+    siteOrder = keys;
+    store.set(K_SITEORDER, siteOrder);
+    render();
+    renderSiteSheet();
+    const row = $("#siteList").querySelector('.siterow[data-source="' + CSS.escape(source) + '"]');
     const btn = row && row.querySelectorAll(".move button")[dir < 0 ? 0 : 1];
     if (btn && !btn.disabled) btn.focus();
   }
   // 잡은 줄을 포인터 Y 위치에 맞는 자리로 옮겨요 (포인터·HTML5 드래그 공통)
   function reorderTo(y, li) {
-    for (const row of [...$("#catList").children]) {
+    for (const row of [...$("#siteList").children]) {
       if (row === li) continue;
       const r = row.getBoundingClientRect();
       if (y >= r.top && y <= r.bottom) {
-        $("#catList").insertBefore(li, y > r.top + r.height / 2 ? row.nextSibling : row);
+        $("#siteList").insertBefore(li, y > r.top + r.height / 2 ? row.nextSibling : row);
         return;
       }
     }
   }
-  function startCatDrag(e, li) {
+  function startSiteDrag(e, li) {
     if (e.pointerType === "mouse" && e.button !== 0) return;
     // 터치에서만 기본 동작(스크롤)을 막아요. 마우스는 기본 드래그(HTML5 DnD)도 함께 살려둬요.
     if (e.pointerType !== "mouse") e.preventDefault();
     const handle = e.currentTarget;
-    catDrag = { li, handle, id: e.pointerId };
+    siteDrag = { li, handle, id: e.pointerId };
     li.classList.add("dragging");
     try { handle.setPointerCapture(e.pointerId); } catch {}
-    handle.addEventListener("pointermove", onCatDrag);
-    handle.addEventListener("pointerup", endCatDrag);
-    handle.addEventListener("pointercancel", cancelCatDrag);
+    handle.addEventListener("pointermove", onSiteDrag);
+    handle.addEventListener("pointerup", endSiteDrag);
+    handle.addEventListener("pointercancel", cancelSiteDrag);
   }
-  function onCatDrag(e) {
-    if (!catDrag || e.pointerId !== catDrag.id) return;
-    reorderTo(e.clientY, catDrag.li);
+  function onSiteDrag(e) {
+    if (!siteDrag || e.pointerId !== siteDrag.id) return;
+    reorderTo(e.clientY, siteDrag.li);
   }
-  function endCatDrag(e) {
-    if (!catDrag) return;
-    const { li, handle, id } = catDrag;
+  function endSiteDrag() {
+    if (!siteDrag) return;
+    const { li, handle, id } = siteDrag;
     try { handle.releasePointerCapture(id); } catch {}
-    handle.removeEventListener("pointermove", onCatDrag);
-    handle.removeEventListener("pointerup", endCatDrag);
-    handle.removeEventListener("pointercancel", endCatDrag);
+    handle.removeEventListener("pointermove", onSiteDrag);
+    handle.removeEventListener("pointerup", endSiteDrag);
+    handle.removeEventListener("pointercancel", cancelSiteDrag);
     li.classList.remove("dragging");
-    catDrag = null;
-    saveCatOrder();
-    renderCatSheet(); // ▲▼ 막힘 상태를 새 순서로 다시 그림
+    siteDrag = null;
+    saveSiteOrder();
+    renderSiteSheet(); // ▲▼ 막힘 상태를 새 순서로 다시 그림
   }
   // 마우스로 잡았을 때 브라우저가 기본 드래그(HTML5 DnD)를 시작하면 pointercancel 이 와요.
   // 그때 목록을 다시 그리면 드래그 중인 줄이 사라져 드롭까지 못 가니, 표시만 지우고 넘겨요.
-  function cancelCatDrag() {
-    if (!catDrag) return;
-    const { li, handle, id } = catDrag;
+  function cancelSiteDrag() {
+    if (!siteDrag) return;
+    const { li, handle, id } = siteDrag;
     try { handle.releasePointerCapture(id); } catch {}
-    handle.removeEventListener("pointermove", onCatDrag);
-    handle.removeEventListener("pointerup", endCatDrag);
-    handle.removeEventListener("pointercancel", cancelCatDrag);
-    if (!catHtmlDrag) li.classList.remove("dragging");
-    catDrag = null;
+    handle.removeEventListener("pointermove", onSiteDrag);
+    handle.removeEventListener("pointerup", endSiteDrag);
+    handle.removeEventListener("pointercancel", cancelSiteDrag);
+    if (!siteHtmlDrag) li.classList.remove("dragging");
+    siteDrag = null;
   }
   function startHtmlDrag(e, li) {
-    catHtmlDrag = { li };
-    try { e.dataTransfer.setData("text/plain", li.dataset.key); e.dataTransfer.effectAllowed = "move"; } catch {}
+    siteHtmlDrag = { li };
+    try { e.dataTransfer.setData("text/plain", li.dataset.source); e.dataTransfer.effectAllowed = "move"; } catch {}
     li.classList.add("dragging");
   }
   function onHtmlDragOver(e, li) {
-    if (!catHtmlDrag) return;
+    if (!siteHtmlDrag) return;
     e.preventDefault();
     try { e.dataTransfer.dropEffect = "move"; } catch {}
-    reorderTo(e.clientY, catHtmlDrag.li);
+    reorderTo(e.clientY, siteHtmlDrag.li);
   }
   function endHtmlDrag() {
-    if (!catHtmlDrag) return;
-    catHtmlDrag.li.classList.remove("dragging");
-    catHtmlDrag = null;
-    saveCatOrder();
-    renderCatSheet();
+    if (!siteHtmlDrag) return;
+    siteHtmlDrag.li.classList.remove("dragging");
+    siteHtmlDrag = null;
+    saveSiteOrder();
+    renderSiteSheet();
   }
-  function openCatSheet() {
-    renderCatSheet();
-    $("#catSheet").hidden = false;
+  function openSiteSheet() {
+    renderSiteSheet();
+    $("#siteSheet").hidden = false;
     document.body.style.overflow = "hidden";
-    const first = $("#catList .grab");
+    const first = $("#siteList .grab");
     if (first) first.focus();
   }
-  function closeCatSheet() {
-    const s = $("#catSheet");
+  function closeSiteSheet() {
+    const s = $("#siteSheet");
     if (s.hidden) return;
     s.hidden = true;
     document.body.style.overflow = "";
-    $("#catOrderBtn").focus();
+    $("#siteOrderBtn").focus();
   }
 
   function renderPinned() {
@@ -685,16 +714,14 @@
 
   function renderChips() {
     const pool = state.items.filter(tabOf);
-    const cats = orderedCats().filter(([k]) => pool.some((i) => catOf(i) === k));
+    const cats = CATS.filter(([k]) => pool.some((i) => catOf(i) === k));
     if (state.cat !== "all" && !cats.some(([k]) => k === state.cat)) state.cat = "all";
     const mk = (key, name, n) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.cat === key), onclick: () => { state.cat = key; render(); } }, name, h("span", { class: "n" }, n));
     $("#chips").replaceChildren(mk("all", "전체", pool.length),
       ...cats.map(([k, name]) => mk(k, name, pool.filter((i) => catOf(i) === k).length)));
   }
 
-  // 섹션 제목을 출처(사이트 이름)로 묶어서 보여줄 때 쓰는 고정 순서. 목록에 없는 출처는 뒤에 가나다순으로 붙음.
-  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "Codester", "텀블벅 체험단",
-    "Epic Games", "Fab (Epic Games)", "GamePower", "보조금24"];
+  // 섹션은 사이트(출처)별로 묶고, 위 시트에서 정한 순서대로 위아래에 놓아요.
 
   function updateBulk() {
     const t = target();
@@ -730,11 +757,12 @@
         : ["조건에 맞는 항목이 없어요", "검색어나 카테고리를 바꿔보세요."];
       main.append(h("p", { class: "empty" }, h("b", {}, empty[0]), empty[1]));
     }
+    // 사이트(출처) 섹션 순서는 ≡ 사이트 순서 시트에서 정한 순서를 따라요.
+    const order = siteOrderNow();
+    const rank = new Map(order.map((s, idx) => [s, idx]));
     const sources = [...new Set(list.map((i) => i.source))].sort((a, b) => {
-      const ia = SOURCE_ORDER.indexOf(a), ib = SOURCE_ORDER.indexOf(b);
-      if (ia === -1 && ib === -1) return a.localeCompare(b, "ko");
-      if (ia === -1) return 1;
-      if (ib === -1) return -1;
+      const ia = rank.has(a) ? rank.get(a) : 9999, ib = rank.has(b) ? rank.get(b) : 9999;
+      if (ia === ib) return String(a).localeCompare(String(b), "ko");
       return ia - ib;
     });
     for (const src of sources) {
@@ -932,18 +960,18 @@
   });
   $("#pbClear").addEventListener("click", () => { state.pick.clear(); setPickMany([], false); });
 
-  // 카테고리 순서 시트
-  $("#catOrderBtn").addEventListener("click", openCatSheet);
-  $("#catDone").addEventListener("click", closeCatSheet);
-  $("#catSheet").addEventListener("click", (e) => { if (e.target === e.currentTarget) closeCatSheet(); });
-  $("#catReset").addEventListener("click", () => {
-    catOrder = DEFAULT_CAT_ORDER.slice();
-    store.set(K_CATORDER, catOrder);
-    renderCatSheet();
-    renderChips();
+  // 사이트 순서 시트
+  $("#siteOrderBtn").addEventListener("click", openSiteSheet);
+  $("#siteDone").addEventListener("click", closeSiteSheet);
+  $("#siteSheet").addEventListener("click", (e) => { if (e.target === e.currentTarget) closeSiteSheet(); });
+  $("#siteReset").addEventListener("click", () => {
+    siteOrder = defaultSiteOrder(); // 처음 순서로 되돌리고 저장해요
+    store.set(K_SITEORDER, siteOrder);
+    render();
+    renderSiteSheet();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !$("#catSheet").hidden) { e.preventDefault(); closeCatSheet(); }
+    if (e.key === "Escape" && !$("#siteSheet").hidden) { e.preventDefault(); closeSiteSheet(); }
   });
 
   load();
