@@ -585,7 +585,8 @@
   }
 
   // ─── 카테고리 순서 편집: ≡ 핸들을 잡아 위아래로 끌거나 ▲▼ 로 한 칸씩 옮겨요 ───
-  let catDrag = null;
+  // 터치·펜은 Pointer Events, 데스크톱 브라우저의 기본 드래그는 HTML5 DnD 로 받아요.
+  let catDrag = null, catHtmlDrag = null;
   function saveCatOrder() {
     catOrder = [...$("#catList").children].map((li) => li.dataset.key);
     store.set(K_CATORDER, catOrder);
@@ -596,12 +597,16 @@
     const rows = keys.map((c, i) => {
       const n = state.items.filter((it) => it.category === c).length;
       const li = h("li", { class: "catrow", "data-key": c },
-        h("button", { class: "grab", type: "button", "aria-label": c + " 순서 잡고 드래그", title: "잡고 위아래로 드래그" }, "≡"),
+        h("button", { class: "grab", type: "button", draggable: "true", "aria-label": c + " 순서 잡고 드래그", title: "잡고 위아래로 드래그" }, "≡"),
         h("span", { class: "catrow-n" }, c, h("span", { class: "count" }, n + "곳")),
         h("span", { class: "move" },
           h("button", { type: "button", "aria-label": c + " 위로", title: "위로", disabled: i === 0, onclick: () => moveCat(c, -1) }, "▲"),
           h("button", { type: "button", "aria-label": c + " 아래로", title: "아래로", disabled: i === keys.length - 1, onclick: () => moveCat(c, 1) }, "▼")));
       li.querySelector(".grab").addEventListener("pointerdown", (e) => startCatDrag(e, li));
+      li.querySelector(".grab").addEventListener("dragstart", (e) => startHtmlDrag(e, li));
+      li.addEventListener("dragover", (e) => onHtmlDragOver(e, li));
+      li.addEventListener("drop", (e) => { e.preventDefault(); endHtmlDrag(); });
+      li.addEventListener("dragend", endHtmlDrag);
       return li;
     });
     $("#catList").replaceChildren(...rows);
@@ -619,9 +624,21 @@
     const btn = row && row.querySelectorAll(".move button")[dir < 0 ? 0 : 1];
     if (btn && !btn.disabled) btn.focus();
   }
+  // 잡은 줄을 포인터 Y 위치에 맞는 자리로 옮겨요 (포인터·HTML5 드래그 공통)
+  function reorderTo(y, li) {
+    for (const row of [...$("#catList").children]) {
+      if (row === li) continue;
+      const r = row.getBoundingClientRect();
+      if (y >= r.top && y <= r.bottom) {
+        $("#catList").insertBefore(li, y > r.top + r.height / 2 ? row.nextSibling : row);
+        return;
+      }
+    }
+  }
   function startCatDrag(e, li) {
     if (e.pointerType === "mouse" && e.button !== 0) return;
-    e.preventDefault();
+    // 터치에서만 기본 동작(스크롤)을 막아요. 마우스는 기본 드래그(HTML5 DnD)도 함께 살려둬요.
+    if (e.pointerType !== "mouse") e.preventDefault();
     const handle = e.currentTarget;
     catDrag = { li, handle, id: e.pointerId };
     li.classList.add("dragging");
@@ -632,14 +649,7 @@
   }
   function onCatDrag(e) {
     if (!catDrag || e.pointerId !== catDrag.id) return;
-    for (const row of [...$("#catList").children]) {
-      if (row === catDrag.li) continue;
-      const r = row.getBoundingClientRect();
-      if (e.clientY >= r.top && e.clientY <= r.bottom) {
-        $("#catList").insertBefore(catDrag.li, e.clientY > r.top + r.height / 2 ? row.nextSibling : row);
-        break;
-      }
-    }
+    reorderTo(e.clientY, catDrag.li);
   }
   function endCatDrag(e) {
     if (!catDrag) return;
@@ -650,6 +660,24 @@
     handle.removeEventListener("pointercancel", endCatDrag);
     li.classList.remove("dragging");
     catDrag = null;
+    saveCatOrder();
+    renderCatSheet();
+  }
+  function startHtmlDrag(e, li) {
+    catHtmlDrag = { li };
+    try { e.dataTransfer.setData("text/plain", li.dataset.key); e.dataTransfer.effectAllowed = "move"; } catch {}
+    li.classList.add("dragging");
+  }
+  function onHtmlDragOver(e, li) {
+    if (!catHtmlDrag) return;
+    e.preventDefault();
+    try { e.dataTransfer.dropEffect = "move"; } catch {}
+    reorderTo(e.clientY, catHtmlDrag.li);
+  }
+  function endHtmlDrag() {
+    if (!catHtmlDrag) return;
+    catHtmlDrag.li.classList.remove("dragging");
+    catHtmlDrag = null;
     saveCatOrder();
     renderCatSheet();
   }
