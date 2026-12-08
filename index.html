@@ -32,6 +32,12 @@
   .nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
   .tab { padding: 5px 12px; font: 600 13px var(--body); text-decoration: none; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; }
   .tab[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .famrow { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 0 0 10px; font: 600 11.5px var(--body); }
+  .famrow .ft { margin-right: 2px; font: 600 10px var(--body); letter-spacing: .08em; color: var(--muted); }
+  .famrow a { display: inline-flex; align-items: center; gap: 4px; height: 25px; padding: 0 9px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
+  .famrow a:hover { border-color: var(--ink); }
+  .famrow a.on { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 700; }
+  @media (max-width: 560px) { .famrow .ft { display: none; } .famrow a { height: 23px; padding: 0 8px; font-size: 11px; } }
   h1 { margin: 0; font: 400 34px/1.1 var(--display); letter-spacing: -0.01em; }
   .meta { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
   .notice { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--yellow); background: var(--surface); font-size: 13px; }
@@ -204,6 +210,12 @@
 <body>
 <div class="wrap">
   <header class="top">
+    <div class="famrow" role="navigation" aria-label="패밀리 사이트">
+      <span class="ft">패밀리</span>
+      <a class="on" href="./" aria-current="page">🎁 무료 허브</a>
+      <a href="https://whdhrdus07-beep.github.io/buildit-hub/">🗺️ 빌드잇 허브</a>
+      <a href="https://whdhrdus07-beep.github.io/cut-atelier/">🎬 컷 아틀리에</a>
+    </div>
     <nav class="nav" aria-label="페이지">
       <a class="tab" href="./" aria-current="page">무료 정보 허브</a>
       <a class="tab" href="archive.html">한정무료 아카이브</a>
@@ -257,6 +269,7 @@
       <span class="ft">패밀리 사이트</span>
       <span class="here" aria-current="page">무료 정보 허브</span>
       <a href="https://whdhrdus07-beep.github.io/buildit-hub/">빌드잇 허브</a>
+      <a href="https://whdhrdus07-beep.github.io/cut-atelier/">컷 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/kkoma-promptkit/">꼬마 프롬프트 제조기</a>
       <a href="https://hwani-portfolio.vercel.app">포트폴리오</a>
     </nav>
