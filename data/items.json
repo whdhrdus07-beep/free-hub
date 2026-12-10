@@ -1,63 +1,6 @@
 {
- "updated": "2026-12-11T02:15:00+09:00",
+ "updated": "2026-12-11T06:55:43.302743+09:00",
  "items": [
-  {
-   "id": "8c25d8100267",
-   "category": "photo",
-   "title": "아이클릭아트 무료콘텐츠 (월 100컷 · 주간 무료 30컷)",
-   "url": "https://www.iclickart.co.kr/free/freeimage",
-   "source": "아이클릭아트",
-   "deadline": null,
-   "summary": "무료회원 가입 + 마케팅 정보 수신 동의(이메일·SMS·유선상담) 후 매월 100컷 다운로드(같은 이미지 재다운로드도 컷 차감). 주간무료이미지 30컷은 매주 새 콘텐츠로 업데이트되고, 월페이퍼(/free/wallpaper)·한국관광공사(/free/tour) 무료 이미지도 함께 제공. 회원 유지 기간에만 사용 가능하고 재배포·유료판매·공모전/전시 출품·로고/CI/BI 등록·AI 학습/NFT 사용은 금지.",
-   "image": "",
-   "tags": [
-    "월 100컷 무료",
-    "주간 무료 30컷",
-    "한국관광공사"
-   ],
-   "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-11T02:15:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "65100a82dfb4",
-   "category": "design",
-   "title": "아이클릭아트 무료 PPT 템플릿 (JPG + PPT 원본)",
-   "url": "https://www.iclickart.co.kr/free/pptfree",
-   "source": "아이클릭아트",
-   "deadline": null,
-   "summary": "발표·보고서·수업 자료용 무료 PPT 템플릿을 웹용 JPG와 PPT 원본 파일로 제공. 무료회원(마케팅 정보 수신 동의) 기준 월 100컷 다운로드이고, PPT에 쓴 글꼴은 유료회원 폰트라 없으면 텍스트 박스가 썸네일과 다르게 보일 수 있어요.",
-   "image": "",
-   "tags": [
-    "무료 PPT",
-    "PPT 원본",
-    "월 100컷 무료"
-   ],
-   "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-11T02:15:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "e2741058297d",
-   "category": "design",
-   "title": "아이클릭아트 무료폰트 (TTF · OTF)",
-   "url": "https://www.iclickart.co.kr/free/fontfree",
-   "source": "아이클릭아트",
-   "deadline": null,
-   "summary": "회원 편의로 제공하는 무료폰트(TTF·OTF) 모음. 폰트 저작권은 각 폰트 저작권자에게 있어 사용 전 공식 홈페이지의 사용범위를 확인해야 하고, 폰트 파일 자체의 유료판매·양도·변형은 금지.",
-   "image": "",
-   "tags": [
-    "무료폰트",
-    "TTF",
-    "OTF"
-   ],
-   "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-11T02:15:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
   {
    "id": "bc264f819b0f",
    "category": "game",
@@ -131,6 +74,62 @@
    "notified": false
   },
   {
+   "id": "0963bc13ec0b",
+   "category": "design",
+   "title": "Paws Doggy",
+   "url": "https://www.creativefabrica.com/product/paws-doggy/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-11T15:00:00+09:00",
+   "summary": "12/10 데일리 기프트(폰트) — 강아지 발바닥 테마 디스플레이 폰트, 상업용 라이선스 포함. 하루(12/11 15:00까지)만 무료.",
+   "image": "https://cdn.creativefabrica.com/2022/05/05/Paws-Doggy-Fonts-30079514-1-1.png",
+   "tags": [
+    "폰트",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "first_seen": "2026-12-10T18:15:00+09:00",
+   "last_seen": "2026-12-10T18:15:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "ff9d3f0b0e26",
+   "category": "design",
+   "title": "Christmas Cute Underneath",
+   "url": "https://www.creativefabrica.com/product/christmas-cute-underneath/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-11T15:00:00+09:00",
+   "summary": "12/10 데일리 기프트(그래픽) — 겨울 코트에 파묻힌 사람과 문구 디자인, PNG·SVG 2파일. 상업용 라이선스, 24시간 한정.",
+   "image": "https://cdn.creativefabrica.com/2025/11/20/Christmas-Cute-Underneath-Graphics-135915573-1.png",
+   "tags": [
+    "그래픽",
+    "겨울",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "first_seen": "2026-12-10T18:15:00+09:00",
+   "last_seen": "2026-12-10T18:15:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "325859a7aaa0",
+   "category": "design",
+   "title": "Cute Christmas Trees",
+   "url": "https://www.creativefabrica.com/daily-gifts",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-11T15:00:00+09:00",
+   "summary": "12/10 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 트리 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스, 24시간 한정.",
+   "image": "",
+   "tags": [
+    "크래프트",
+    "크리스마스",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "first_seen": "2026-12-10T18:15:00+09:00",
+   "last_seen": "2026-12-10T18:15:00+09:00",
+   "notified": false
+  },
+  {
    "id": "2b4b12177b6d",
    "category": "design",
    "title": "Christy - Winter Font",
@@ -179,7 +178,7 @@
     "정가 $14.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -195,7 +194,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -211,7 +210,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -227,7 +226,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -243,7 +242,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -261,7 +260,7 @@
     "정가 $8.99"
    ],
    "first_seen": "2026-12-08T04:00:19.944970+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -279,7 +278,7 @@
     "정가 $8.99"
    ],
    "first_seen": "2026-12-08T04:00:19.944970+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -351,6 +350,70 @@
    "notified": false
   },
   {
+   "id": "cbba2681c7ff",
+   "category": "design",
+   "title": "Après-Ski Clipart",
+   "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/mEI85d8SdsiuZqfrrRdOlhVBUvc5lF9NmpMnAsQxBm4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjkvcHJldmlld18wNi1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
+   "id": "a9b0ef5aec1d",
+   "category": "design",
+   "title": "Workbook Creator CANVA",
+   "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
+   "id": "404f93884236",
+   "category": "design",
+   "title": "Retro Groovy Merry Christmas",
+   "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/hgVOSi-N5LdkGr5cCsNWhr7NUQOrmsz6BIO9A2se1VE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjUvNTE2NTIvNTE2NTI4NDQvcHJlc2VudC0wMS1vLnBuZyMxNzI3MTU1NjI5?1727155629",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
+   "id": "396821c20a2a",
+   "category": "design",
+   "title": "Eyesome - Modern Font Duo",
+   "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/XVJ6VaISEVNe8ctfSqpvtTfZ3EHWOs3RBE35MhKSYgM/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzIvMS1vLnBuZw?1651480711",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
    "id": "2354807ba437",
    "category": "3d",
    "title": "Toy Maker's Workshop Environment",
@@ -365,7 +428,7 @@
     "원래 $11.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-10T18:15:00+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -383,7 +446,7 @@
     "원래 $21.24"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-10T18:15:00+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -401,7 +464,7 @@
     "원래 $17.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-10T18:15:00+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -478,6 +541,75 @@
    "notified": false
   },
   {
+   "id": "f78acb31a2c3",
+   "category": "game",
+   "title": "Skull and Bones Deluxe Edition",
+   "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
+   "source": "Epic Games",
+   "deadline": "2026-12-18T01:00:00+09:00",
+   "summary": "Skull and Bones Deluxe Edition",
+   "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
+   "id": "bfdd62187de4",
+   "category": "game",
+   "title": "Horn (Mobile) Giveaway",
+   "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-18T08:59:00+09:00",
+   "summary": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not be available in all regions.",
+   "image": "https://www.gamerpower.com/offers/1/6b1ad107b29d4.jpg",
+   "tags": [
+    "Android",
+    "iOS"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
+   "id": "e34bf54cf1ef",
+   "category": "game",
+   "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-18T08:59:00+09:00",
+   "summary": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss ",
+   "image": "https://www.gamerpower.com/offers/1/6b1acda17369a.jpg",
+   "tags": [
+    "PC",
+    "Epic Games Store",
+    "정가 $39.99"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
+   "id": "72329f2aee7f",
+   "category": "game",
+   "title": "TTPK (Stove) Giveaway",
+   "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-23T08:59:00+09:00",
+   "summary": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+   "image": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
+   "tags": [
+    "PC",
+    "정가 $2.99"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "notified": false
+  },
+  {
    "id": "cbf0504e201b",
    "category": "trial",
    "title": "눈떠보니 수인 미녀들이 나를 기다린다 (쪼물락 스튜디오)",
@@ -524,7 +656,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -542,7 +674,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -560,8 +692,65 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
+  },
+  {
+   "id": "8c25d8100267",
+   "category": "photo",
+   "title": "아이클릭아트 무료콘텐츠 (월 100컷 · 주간 무료 30컷)",
+   "url": "https://www.iclickart.co.kr/free/freeimage",
+   "source": "아이클릭아트",
+   "deadline": null,
+   "summary": "무료회원 가입 + 마케팅 정보 수신 동의(이메일·SMS·유선상담) 후 매월 100컷 다운로드(같은 이미지 재다운로드도 컷 차감). 주간무료이미지 30컷은 매주 새 콘텐츠로 업데이트되고, 월페이퍼(/free/wallpaper)·한국관광공사(/free/tour) 무료 이미지도 함께 제공. 회원 유지 기간에만 사용 가능하고 재배포·유료판매·공모전/전시 출품·로고/CI/BI 등록·AI 학습/NFT 사용은 금지.",
+   "image": "",
+   "tags": [
+    "월 100컷 무료",
+    "주간 무료 30컷",
+    "한국관광공사"
+   ],
+   "first_seen": "2026-12-11T02:15:00+09:00",
+   "last_seen": "2026-12-11T02:15:00+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "65100a82dfb4",
+   "category": "design",
+   "title": "아이클릭아트 무료 PPT 템플릿 (JPG + PPT 원본)",
+   "url": "https://www.iclickart.co.kr/free/pptfree",
+   "source": "아이클릭아트",
+   "deadline": null,
+   "summary": "발표·보고서·수업 자료용 무료 PPT 템플릿을 웹용 JPG와 PPT 원본 파일로 제공. 무료회원(마케팅 정보 수신 동의) 기준 월 100컷 다운로드이고, PPT에 쓴 글꼴은 유료회원 폰트라 없으면 텍스트 박스가 썸네일과 다르게 보일 수 있어요.",
+   "image": "",
+   "tags": [
+    "무료 PPT",
+    "PPT 원본",
+    "월 100컷 무료"
+   ],
+   "first_seen": "2026-12-11T02:15:00+09:00",
+   "last_seen": "2026-12-11T02:15:00+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "e2741058297d",
+   "category": "design",
+   "title": "아이클릭아트 무료폰트 (TTF · OTF)",
+   "url": "https://www.iclickart.co.kr/free/fontfree",
+   "source": "아이클릭아트",
+   "deadline": null,
+   "summary": "회원 편의로 제공하는 무료폰트(TTF·OTF) 모음. 폰트 저작권은 각 폰트 저작권자에게 있어 사용 전 공식 홈페이지의 사용범위를 확인해야 하고, 폰트 파일 자체의 유료판매·양도·변형은 금지.",
+   "image": "",
+   "tags": [
+    "무료폰트",
+    "TTF",
+    "OTF"
+   ],
+   "first_seen": "2026-12-11T02:15:00+09:00",
+   "last_seen": "2026-12-11T02:15:00+09:00",
+   "notified": false,
+   "pinned": true
   },
   {
    "id": "0fc2052ab60d",
@@ -578,7 +767,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -596,7 +785,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -632,7 +821,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -650,7 +839,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -668,7 +857,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -685,7 +874,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -702,7 +891,7 @@
     "정가 $1.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -720,7 +909,7 @@
     "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -738,7 +927,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -756,7 +945,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -774,7 +963,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-11T06:55:43.302743+09:00",
    "notified": false
   },
   {
@@ -1102,62 +1291,6 @@
    "last_seen": "2026-12-10T18:15:00+09:00",
    "notified": false,
    "pinned": true
-  },
-  {
-   "id": "0963bc13ec0b",
-   "category": "design",
-   "title": "Paws Doggy",
-   "url": "https://www.creativefabrica.com/product/paws-doggy/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-11T15:00:00+09:00",
-   "summary": "12/10 데일리 기프트(폰트) — 강아지 발바닥 테마 디스플레이 폰트, 상업용 라이선스 포함. 하루(12/11 15:00까지)만 무료.",
-   "image": "https://cdn.creativefabrica.com/2022/05/05/Paws-Doggy-Fonts-30079514-1-1.png",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "first_seen": "2026-12-10T18:15:00+09:00",
-   "last_seen": "2026-12-10T18:15:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "ff9d3f0b0e26",
-   "category": "design",
-   "title": "Christmas Cute Underneath",
-   "url": "https://www.creativefabrica.com/product/christmas-cute-underneath/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-11T15:00:00+09:00",
-   "summary": "12/10 데일리 기프트(그래픽) — 겨울 코트에 파묻힌 사람과 문구 디자인, PNG·SVG 2파일. 상업용 라이선스, 24시간 한정.",
-   "image": "https://cdn.creativefabrica.com/2025/11/20/Christmas-Cute-Underneath-Graphics-135915573-1.png",
-   "tags": [
-    "그래픽",
-    "겨울",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "first_seen": "2026-12-10T18:15:00+09:00",
-   "last_seen": "2026-12-10T18:15:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "325859a7aaa0",
-   "category": "design",
-   "title": "Cute Christmas Trees",
-   "url": "https://www.creativefabrica.com/daily-gifts",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-11T15:00:00+09:00",
-   "summary": "12/10 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 트리 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스, 24시간 한정.",
-   "image": "",
-   "tags": [
-    "크래프트",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "first_seen": "2026-12-10T18:15:00+09:00",
-   "last_seen": "2026-12-10T18:15:00+09:00",
-   "notified": false
   },
   {
    "id": "f24361954598",
