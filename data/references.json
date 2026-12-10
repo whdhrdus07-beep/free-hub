@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:16:00+09:00",
+ "updated": "2026-12-11T02:15:00+09:00",
  "items": [
   {
    "id": "tip-korean-jjirasi-flyer-design",
@@ -255,6 +255,22 @@
     "표준 라이선스"
    ],
    "added": "2026-12-03"
+  },
+  {
+   "id": "iclickart-free",
+   "name": "아이클릭아트 무료콘텐츠",
+   "desc": "국내 디자인 소스 포털 아이클릭아트의 무료 이미지(주간 무료 30컷)·무료 PPT(PPT 원본)·무료폰트·월페이퍼·한국관광공사 무료 이미지. 마케팅 수신 동의 후 월 100컷 다운로드.",
+   "point": "주간 무료 30컷 + 무료 PPT 원본",
+   "url": "https://www.iclickart.co.kr/free/freeimage",
+   "category": "이미지·무드보드",
+   "source": "국내 플랫폼",
+   "tags": [
+    "월 100컷",
+    "주간 무료 30컷",
+    "무료 PPT",
+    "한국관광공사"
+   ],
+   "added": "2026-12-11"
   },
   {
    "id": "yandex-images",

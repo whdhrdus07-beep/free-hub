@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-10T18:16:00+09:00",
+ "updated": "2026-12-11T02:15:00+09:00",
  "items": [
+  {
+   "id": "8c25d8100267",
+   "category": "photo",
+   "title": "아이클릭아트 무료콘텐츠 (월 100컷 · 주간 무료 30컷)",
+   "url": "https://www.iclickart.co.kr/free/freeimage",
+   "source": "아이클릭아트",
+   "deadline": null,
+   "summary": "무료회원 가입 + 마케팅 정보 수신 동의(이메일·SMS·유선상담) 후 매월 100컷 다운로드(같은 이미지 재다운로드도 컷 차감). 주간무료이미지 30컷은 매주 새 콘텐츠로 업데이트되고, 월페이퍼(/free/wallpaper)·한국관광공사(/free/tour) 무료 이미지도 함께 제공. 회원 유지 기간에만 사용 가능하고 재배포·유료판매·공모전/전시 출품·로고/CI/BI 등록·AI 학습/NFT 사용은 금지.",
+   "image": "",
+   "tags": [
+    "월 100컷 무료",
+    "주간 무료 30컷",
+    "한국관광공사"
+   ],
+   "first_seen": "2026-12-11T02:15:00+09:00",
+   "last_seen": "2026-12-11T02:15:00+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "65100a82dfb4",
+   "category": "design",
+   "title": "아이클릭아트 무료 PPT 템플릿 (JPG + PPT 원본)",
+   "url": "https://www.iclickart.co.kr/free/pptfree",
+   "source": "아이클릭아트",
+   "deadline": null,
+   "summary": "발표·보고서·수업 자료용 무료 PPT 템플릿을 웹용 JPG와 PPT 원본 파일로 제공. 무료회원(마케팅 정보 수신 동의) 기준 월 100컷 다운로드이고, PPT에 쓴 글꼴은 유료회원 폰트라 없으면 텍스트 박스가 썸네일과 다르게 보일 수 있어요.",
+   "image": "",
+   "tags": [
+    "무료 PPT",
+    "PPT 원본",
+    "월 100컷 무료"
+   ],
+   "first_seen": "2026-12-11T02:15:00+09:00",
+   "last_seen": "2026-12-11T02:15:00+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "e2741058297d",
+   "category": "design",
+   "title": "아이클릭아트 무료폰트 (TTF · OTF)",
+   "url": "https://www.iclickart.co.kr/free/fontfree",
+   "source": "아이클릭아트",
+   "deadline": null,
+   "summary": "회원 편의로 제공하는 무료폰트(TTF·OTF) 모음. 폰트 저작권은 각 폰트 저작권자에게 있어 사용 전 공식 홈페이지의 사용범위를 확인해야 하고, 폰트 파일 자체의 유료판매·양도·변형은 금지.",
+   "image": "",
+   "tags": [
+    "무료폰트",
+    "TTF",
+    "OTF"
+   ],
+   "first_seen": "2026-12-11T02:15:00+09:00",
+   "last_seen": "2026-12-11T02:15:00+09:00",
+   "notified": false,
+   "pinned": true
+  },
   {
    "id": "bc264f819b0f",
    "category": "game",
