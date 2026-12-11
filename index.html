@@ -351,7 +351,7 @@
   // 기본값은 SOURCE_ORDER, 거기에 없는 사이트는 가나다순으로 뒤에 붙여요.
   let siteOrder = null; // 처음 한 번만 저장된 값을 읽어요
   function presentSources() {
-    return [...new Set(state.items.map((i) => String(i.source || "").trim()).filter(Boolean))];
+    return [...new Set(active().map((i) => String(i.source || "").trim()).filter(Boolean))];
   }
   function defaultSiteOrder() {
     const present = presentSources();
@@ -409,6 +409,16 @@
     const b = new Date(t.getFullYear(), t.getMonth(), t.getDate());
     return Math.round((a - b) / 864e5);
   }
+  // 2026-12-12 사용자 요청: 마감이 지난 항목은 어느 탭에서도 보이지 않게 한다
+  // 날짜가 아니라 시각 단위로 봐요 — 마감일 당일 오후 3시 마감은 3시가 지나면, 자정 마감은 자정이 지나면 빠져요.
+  // dday() 는 배지(D-0·오늘) 계산에만 그대로 써요.
+  function expired(it) {
+    if (!it || !it.deadline) return false;
+    const t = new Date(it.deadline).getTime();
+    return !isNaN(t) && t < Date.now();
+  }
+  // 화면에 쓸 수 있는(마감이 남은) 항목만 모은 목록
+  const active = () => state.items.filter((it) => !expired(it));
   function stamp(n, badge) {
     if (n === null) return h("span", { class: "stamp open" }, badge || "상시");
     if (n < 0) return h("span", { class: "stamp" }, "마감");
@@ -442,6 +452,7 @@
   function visible() {
     const q = state.q.trim().toLowerCase();
     return state.items.filter((it) => {
+      if (expired(it)) return false; // 2026-12-12 사용자 요청: 마감 지난 항목은 세 탭 어디에도 안 보이게
       if (!tabOf(it)) return false;
       if (state.cat !== "all" && catOf(it) !== state.cat) return false;
       if (state.onlyStar && !state.star.has(it.id)) return false;
@@ -570,7 +581,7 @@
   let siteDrag = null, siteHtmlDrag = null;
   function siteCounts() {
     const m = {};
-    for (const it of state.items) {
+    for (const it of active()) {
       const s = String(it.source || "").trim();
       if (s) m[s] = (m[s] || 0) + 1;
     }
@@ -711,15 +722,15 @@
   }
 
   function renderPinned() {
-    const items = state.items.filter((i) => PINNED_SOURCES.includes(i.source) && !state.done.has(i.id));
+    const items = active().filter((i) => PINNED_SOURCES.includes(i.source) && !state.done.has(i.id));
     $("#pinned").hidden = !items.length;
     $("#pinned-n").textContent = items.length ? items.length + "개" : "";
     $("#pinned-list").replaceChildren(...items.map(mini));
   }
 
   function renderSoon() {
-    const soon = state.items
-      .filter((i) => i.source !== "GamePower" && !state.done.has(i.id) && i.deadline && dday(i.deadline) !== null && dday(i.deadline) >= 0 && dday(i.deadline) <= 3)
+    const soon = active()
+      .filter((i) => i.source !== "GamePower" && !state.done.has(i.id) && !expired(i) && dday(i.deadline) !== null && dday(i.deadline) >= 0 && dday(i.deadline) <= 3)
       .sort((a, b) => +new Date(a.deadline) - +new Date(b.deadline)).slice(0, 12);
     $("#soon").hidden = !soon.length;
     $("#soon-n").textContent = soon.length ? soon.length + "개" : "";
@@ -727,7 +738,7 @@
   }
 
   function renderChips() {
-    const pool = state.items.filter(tabOf);
+    const pool = active().filter(tabOf);
     const cats = CATS.filter(([k]) => pool.some((i) => catOf(i) === k));
     if (state.cat !== "all" && !cats.some(([k]) => k === state.cat)) state.cat = "all";
     const mk = (key, name, n) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.cat === key), onclick: () => { state.cat = key; render(); } }, name, h("span", { class: "n" }, n));
@@ -792,14 +803,15 @@
         h("ul", { class: "gallery" }, g.map(card))));
     }
 
-    const todo = state.items.filter((i) => !state.done.has(i.id)).length;
+    const items = active(); // 탭 숫자·상단 문구도 마감 지난 항목을 빼고 세요
+    const todo = items.filter((i) => !state.done.has(i.id)).length;
     $("#n-todo").textContent = todo;
-    $("#n-arch").textContent = state.items.length - todo;
-    $("#n-all").textContent = state.items.length;
+    $("#n-arch").textContent = items.length - todo;
+    $("#n-all").textContent = items.length;
     for (const b of document.querySelectorAll(".seg")) b.setAttribute("aria-pressed", String(b.dataset.tab === state.tab));
 
     const when = state.updated ? new Date(state.updated).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" }) : "-";
-    $("#meta").textContent = `마지막 수집 ${when} · 미확인 ${todo}건 · 아카이브 ${state.items.length - todo}건 · 전체 ${state.items.length}건`;
+    $("#meta").textContent = `마지막 수집 ${when} · 미확인 ${todo}건 · 아카이브 ${items.length - todo}건 · 전체 ${items.length}건`;
 
     renderPinned();
     renderSoon();
@@ -924,13 +936,9 @@
     // 거르는 출처 목록에 있는 항목은 어느 쪽 데이터에서 왔든 화면에서 빼요.
     items = items.filter((it) => !isBanned(it));
 
-    // 크롤러처럼 마감이 하루 지난 항목은 목록에서 빼요(이미 확인한 항목은 아카이브에 남겨요).
-    const dayAgo = Date.now() - 864e5;
-    items = items.filter((it) => {
-      if (!it.deadline || state.done.has(it.id)) return true;
-      const t = new Date(it.deadline).getTime();
-      return isNaN(t) || t >= dayAgo;
-    });
+    // 2026-12-12 사용자 요청: 마감이 지난 항목은 목록에서도 빼요(확인한 항목이라도 아카이브에 남기지 않아요).
+    // 기준은 화면의 expired() 와 같아요 — 저장된 ★·확인 상태 값은 건드리지 않아요.
+    items = items.filter((it) => !expired(it));
 
     if (ok) {
       state.items = items;

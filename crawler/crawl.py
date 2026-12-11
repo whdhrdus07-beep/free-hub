@@ -682,12 +682,14 @@ def merge(old, fresh, t):
     for it in old.values():
         if is_banned(it):
             continue  # 거르는 출처로 정한 항목은 예전 목록에 남아 있어도 걷어내요
+        dl = datetime.fromisoformat(it["deadline"]) if it.get("deadline") else None
+        # 2026-12-12 사용자 요청: 마감이 지난 항목은 데이터에서도 지워요(하루 유예 없이, pinned 포함).
+        # 상시 항목은 deadline 이 없어서 여기 걸리지 않아요.
+        if dl and dl < now():
+            continue
         if it.get("pinned"):
             keep.append(it)  # 손으로 넣은 상시 항목은 크롤러가 지우지 않아요
             continue
-        dl = datetime.fromisoformat(it["deadline"]) if it.get("deadline") else None
-        if dl and dl < now() - timedelta(days=1):
-            continue  # 마감 지난 항목 정리
         if not dl and datetime.fromisoformat(it["last_seen"]) < now() - timedelta(days=14):
             continue  # 2주간 안 보인 상시 항목 정리
         keep.append(it)
