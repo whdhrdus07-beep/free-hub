@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:20:00+09:00",
+ "updated": "2026-12-11T22:30:55.184304+09:00",
  "items": [
   {
    "id": "bc264f819b0f",
@@ -103,7 +103,63 @@
     "정가 $14.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
+   "notified": false
+  },
+  {
+   "category": "design",
+   "title": "Good Star",
+   "url": "https://www.creativefabrica.com/product/good-star/",
+   "summary": "12/11 데일리 기프트(폰트) — Creative Fabrica Fonts의 폰트. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
+   "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/28/Good-Star-Fonts-54974138-1-1-312x208.png",
+   "tags": [
+    "폰트",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "id": "09ff4b5d54b3",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-12T15:00:00+09:00",
+   "first_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-11T18:20:00+09:00",
+   "notified": false
+  },
+  {
+   "category": "design",
+   "title": "Made with Christmas Magic",
+   "url": "https://www.creativefabrica.com/product/made-with-christmas-magic/",
+   "summary": "12/11 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 그래픽. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
+   "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/18/Made-With-Magic-Graphics-135735773-1-312x208.png",
+   "tags": [
+    "그래픽",
+    "크리스마스",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "id": "1ccbfd415ff6",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-12T15:00:00+09:00",
+   "first_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-11T18:20:00+09:00",
+   "notified": false
+  },
+  {
+   "category": "design",
+   "title": "Merry Christmas with Coastal Decor",
+   "url": "https://www.creativefabrica.com/product/merry-christmas-with-coastal-decor/",
+   "summary": "12/11 데일리 기프트(크래프트) — Creative Fabrica Crafts의 코스탈 크리스마스 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
+   "image": "https://www.creativefabrica.com/wp-content/uploads/2021/11/01/1635799738/Merry-Christmas-with-coastal-decor-312x208.jpg",
+   "tags": [
+    "크래프트",
+    "크리스마스",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "id": "1e33247d700f",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-12T15:00:00+09:00",
+   "first_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-11T18:20:00+09:00",
    "notified": false
   },
   {
@@ -119,7 +175,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -135,7 +191,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -151,7 +207,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -167,7 +223,7 @@
     "무료"
    ],
    "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -185,7 +241,7 @@
     "정가 $8.99"
    ],
    "first_seen": "2026-12-08T04:00:19.944970+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -203,7 +259,7 @@
     "정가 $8.99"
    ],
    "first_seen": "2026-12-08T04:00:19.944970+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -275,6 +331,70 @@
    "notified": false
   },
   {
+   "id": "396821c20a2a",
+   "category": "design",
+   "title": "Eyesome - Modern Font Duo",
+   "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/mwT8JKKPwDTBQJJnGD4LTLFMtwwTwKo8mIgant6IDkE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzUvNC1vLnBuZw?1651480708",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T22:30:55.184304+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
+   "notified": false
+  },
+  {
+   "id": "cbba2681c7ff",
+   "category": "design",
+   "title": "Après-Ski Clipart",
+   "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/M2tnsG5sVwDxQ_zJEQ-RUz7Rt-DPzcLQr31_KW9Gce4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjYvcHJldmlld18wMS1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T22:30:55.184304+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
+   "notified": false
+  },
+  {
+   "id": "404f93884236",
+   "category": "design",
+   "title": "Retro Groovy Merry Christmas",
+   "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/hgVOSi-N5LdkGr5cCsNWhr7NUQOrmsz6BIO9A2se1VE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjUvNTE2NTIvNTE2NTI4NDQvcHJlc2VudC0wMS1vLnBuZyMxNzI3MTU1NjI5?1727155629",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T22:30:55.184304+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
+   "notified": false
+  },
+  {
+   "id": "a9b0ef5aec1d",
+   "category": "design",
+   "title": "Workbook Creator CANVA",
+   "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-11T22:30:55.184304+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
+   "notified": false
+  },
+  {
    "id": "2354807ba437",
    "category": "3d",
    "title": "Toy Maker's Workshop Environment",
@@ -289,7 +409,7 @@
     "원래 $11.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -307,7 +427,7 @@
     "원래 $21.24"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -325,7 +445,7 @@
     "원래 $17.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -415,7 +535,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -432,7 +552,7 @@
     "iOS"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -450,7 +570,7 @@
     "정가 $39.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -467,7 +587,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -517,7 +637,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -535,7 +655,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -553,7 +673,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -628,7 +748,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -646,25 +766,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
-   "notified": false
-  },
-  {
-   "id": "d1c57ebd9b8b",
-   "category": "game",
-   "title": "Sausage Hunter (Indiegala) Giveaway",
-   "url": "https://www.gamerpower.com/open/sausage-hunter-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "The hunt for the magic sausage starts now! Download Sausage Hunter for free on IndieGala. Sausage Hunter is a 2D platformer with hand-drawn graphics and intriguing puzzles... plus a kitten and sausage",
-   "image": "https://www.gamerpower.com/offers/1/68eadb2d6f0c4.jpg",
-   "tags": [
-    "PC",
-    "DRM-Free",
-    "정가 $29.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-11-27T10:27:31.646633+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -682,7 +784,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -700,7 +802,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -718,7 +820,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -735,7 +837,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -752,7 +854,7 @@
     "정가 $1.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -770,7 +872,7 @@
     "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -788,7 +890,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -806,7 +908,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -824,7 +926,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-11T22:30:55.184304+09:00",
    "notified": false
   },
   {
@@ -1166,62 +1268,6 @@
     "체험단"
    ],
    "first_seen": "2026-12-10T18:15:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "Good Star",
-   "url": "https://www.creativefabrica.com/product/good-star/",
-   "summary": "12/11 데일리 기프트(폰트) — Creative Fabrica Fonts의 폰트. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/28/Good-Star-Fonts-54974138-1-1-312x208.png",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "id": "09ff4b5d54b3",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "Made with Christmas Magic",
-   "url": "https://www.creativefabrica.com/product/made-with-christmas-magic/",
-   "summary": "12/11 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 그래픽. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/18/Made-With-Magic-Graphics-135735773-1-312x208.png",
-   "tags": [
-    "그래픽",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "id": "1ccbfd415ff6",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "Merry Christmas with Coastal Decor",
-   "url": "https://www.creativefabrica.com/product/merry-christmas-with-coastal-decor/",
-   "summary": "12/11 데일리 기프트(크래프트) — Creative Fabrica Crafts의 코스탈 크리스마스 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2021/11/01/1635799738/Merry-Christmas-with-coastal-decor-312x208.jpg",
-   "tags": [
-    "크래프트",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "id": "1e33247d700f",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "first_seen": "2026-12-11T18:20:00+09:00",
    "last_seen": "2026-12-11T18:20:00+09:00",
    "notified": false
   }
