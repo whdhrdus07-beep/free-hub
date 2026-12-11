@@ -2,6 +2,93 @@
  "updated": "2026-12-11T22:30:55.184304+09:00",
  "items": [
   {
+   "id": "bc264f819b0f",
+   "category": "game",
+   "title": "Strange Antiquities",
+   "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
+   "source": "Epic Games",
+   "deadline": "2026-12-11T01:00:00+09:00",
+   "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to",
+   "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-04T04:17:52.301576+09:00",
+   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "notified": false
+  },
+  {
+   "id": "22a08543e142",
+   "category": "game",
+   "title": "Hidden around the World (Mobile) Giveaway",
+   "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-11T08:59:00+09:00",
+   "summary": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not be available in all regions.",
+   "image": "https://www.gamerpower.com/offers/1/6b119473de1d9.jpg",
+   "tags": [
+    "Android",
+    "iOS",
+    "정가 $2.99"
+   ],
+   "first_seen": "2026-12-04T04:17:52.301576+09:00",
+   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "notified": false
+  },
+  {
+   "id": "21386a1fe747",
+   "category": "game",
+   "title": "Strange Antiquities (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-11T08:59:00+09:00",
+   "summary": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+   "image": "https://www.gamerpower.com/offers/1/6b119210cd1c2.jpg",
+   "tags": [
+    "PC",
+    "Epic Games Store",
+    "정가 $17.99"
+   ],
+   "first_seen": "2026-12-04T04:17:52.301576+09:00",
+   "last_seen": "2026-12-10T11:19:33.130099+09:00",
+   "notified": false
+  },
+  {
+   "id": "2b4b12177b6d",
+   "category": "design",
+   "title": "Christy - Winter Font",
+   "url": "https://fontbundles.net/free-font-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-12T00:00:00+09:00",
+   "summary": "겨울 무드 스크립트 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/1-78927f4a106446368ff035a0c0b9af93c3e7ddd0b595160bc7224c90ad7f7b02.jpg",
+   "tags": [
+    "이번 주 무료",
+    "폰트"
+   ],
+   "first_seen": "2026-12-05T18:25:00+09:00",
+   "last_seen": "2026-12-11T18:20:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "39696e1e5ede",
+   "category": "design",
+   "title": "Laser Cut Christmas Wine Glass Ornaments 4x Designs",
+   "url": "https://designbundles.net/free-design-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-12T00:00:00+09:00",
+   "summary": "와인잔에 거는 크리스마스 오너먼트 레이저컷 4종. Glowforge용 SVG, 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/christmas-ornaments-designs-ec27c4112ae4f9106288fdbdb105382909393ec9c516c9aef1911dd773cdc1ba.jpg",
+   "tags": [
+    "이번 주 무료",
+    "SVG"
+   ],
+   "first_seen": "2026-12-05T18:25:00+09:00",
+   "last_seen": "2026-12-11T18:20:00+09:00",
+   "notified": false
+  },
+  {
    "id": "248e65e012bd",
    "category": "game",
    "title": "Call of Juarez: Gunslinger (Steam) Giveaway",

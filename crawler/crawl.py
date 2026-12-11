@@ -683,12 +683,17 @@ def merge(old, fresh, t):
         if is_banned(it):
             continue  # 거르는 출처로 정한 항목은 예전 목록에 남아 있어도 걷어내요
         dl = datetime.fromisoformat(it["deadline"]) if it.get("deadline") else None
-        # 2026-12-12 사용자 요청: 마감이 지난 항목은 데이터에서도 지워요(하루 유예 없이, pinned 포함).
-        # 상시 항목은 deadline 이 없어서 여기 걸리지 않아요.
-        if dl and dl < now():
-            continue
         if it.get("pinned"):
+            # 2026-12-12 사용자 요청: 마감이 있는 pinned 항목은 마감되면 정리해요(상시 항목은 deadline 이 없어요).
+            if dl and dl < now():
+                continue
             keep.append(it)  # 손으로 넣은 상시 항목은 크롤러가 지우지 않아요
+            continue
+        # 2026-12-12 사용자 요청: 마감이 지난 항목은 화면 어느 탭에도 안 보이게 해요(index.html 의 expired()).
+        # 화면은 items.json 을 먼저 읽고 탭 피드(HUB_URL)는 없는 id 만 더해요. 그래서 마감된 항목을 바로 지우면
+        # 같은 id 가 탭 피드에서 마감 없는(상시) 항목으로 되살아나요. 마감 뒤 14일은 데이터에 남겨 두고
+        # (화면에서는 안 보여요) 탭 피드 쪽 사본을 가로채게 하고, 그 뒤에 데이터에서도 정리해요.
+        if dl and dl < now() - timedelta(days=14):
             continue
         if not dl and datetime.fromisoformat(it["last_seen"]) < now() - timedelta(days=14):
             continue  # 2주간 안 보인 상시 항목 정리
@@ -743,7 +748,9 @@ def main():
     first_run = not old  # 첫 실행에서 수십 건이 한꺼번에 메일로 가지 않게
     keep = merge(old, fresh, t)
 
-    targets = pick_notify(keep, conf, t, allow_new=not first_run)
+    # 마감이 지난 항목은 화면에서도 안 보이니 알림에서도 빼요
+    live = [i for i in keep if not (i.get("deadline") and datetime.fromisoformat(i["deadline"]) < now())]
+    targets = pick_notify(live, conf, t, allow_new=not first_run)
     if send_webhook(targets):
         ids = {i["id"] for i in targets}
         for it in keep:
