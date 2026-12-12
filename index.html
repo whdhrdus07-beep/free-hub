@@ -166,14 +166,17 @@
   .list-one .card { flex-direction: row; align-items: center; gap: 8px; padding: 7px 10px 7px 8px; border-radius: 10px; overflow: visible; }
   .list-one .pickwrap { position: static; flex: none; width: 22px; height: 22px; background: transparent; box-shadow: none; }
   .list-one .pickwrap input { width: 16px; height: 16px; }
-  .list-one .ph { flex: none; width: 50px; height: 28px; aspect-ratio: auto; padding: 0; background: transparent; overflow: visible; }
+  /* 작은 썸네일(4:3 · 54×40) — 체크박스 바로 오른쪽에 두고 사진은 모서리만 둥글게 잘라요. */
+  .list-one .ph { flex: none; width: 54px; height: 40px; aspect-ratio: auto; padding: 0; background: var(--line); border-radius: 6px; overflow: hidden; }
   .list-one .ph img { position: static; display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
   .list-one .ph .noimg { display: none; }
-  .list-one .ph .stamp { position: static; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; min-width: 0; padding: 0; font: 600 11px/1 var(--body); color: var(--teal); background: transparent; border: 1px solid var(--teal); border-radius: 6px; box-shadow: none; transform: none; }
-  .list-one .ph .stamp.today, .list-one .ph .stamp.soon { color: var(--on-red); background: var(--red); border-color: var(--red); }
-  .list-one .ph .flag { display: none; }
+  .list-one .ph:has(.noimg) { display: none; }   /* 썸네일이 없으면 빈 칸을 남기지 않아요 */
+  .list-one .ph .stamp, .list-one .ph .flag { display: none; }
+  /* 상시 배지: 썸네일·제목 사이에 작은 알약으로 */
+  .list-one .obadge { flex: none; padding: 2px 8px; font: 600 11px/1.5 var(--body); color: var(--teal); background: transparent; border: 1px solid var(--teal); border-radius: 999px; white-space: nowrap; }
+  .list-one .obadge.today, .list-one .obadge.soon { color: var(--on-red); background: var(--red); border-color: var(--red); }
   .list-one .body { flex: 1 1 auto; min-width: 0; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 2px 8px; padding: 0; }
-  .list-one .ctitle { display: block; flex: 1 1 200px; min-width: 0; overflow: hidden; font-size: 13.5px; line-height: 1.4; white-space: nowrap; text-overflow: ellipsis; -webkit-line-clamp: unset; -webkit-box-orient: initial; }
+  .list-one .ctitle { display: block; flex: 1 1 0; min-width: 0; overflow: hidden; font-size: 13.5px; line-height: 1.4; white-space: nowrap; text-overflow: ellipsis; -webkit-line-clamp: unset; -webkit-box-orient: initial; }
   .list-one .csub { flex: none; }
   .list-one .cacts { flex: none; margin: 0; padding: 0; gap: 5px; }
   .list-one .cacts button { flex: none; padding: 4px 8px; white-space: nowrap; }
@@ -217,7 +220,9 @@
     .gacts { margin-left: 0; }
     .due { grid-template-columns: 1fr; }
     .list-one .card { gap: 6px; padding: 6px 8px; }
-    .list-one .ph { width: 42px; height: 26px; }
+    .list-one .ph { width: 46px; height: 34px; }
+    .list-one .obadge { padding: 2px 6px; font-size: 10.5px; }
+    .list-one .ctitle { font-size: 12.5px; }
     .list-one .csub { display: none; }
     .list-one .cacts button { padding: 4px 6px; font-size: 10.5px; }
     .seg { padding: 6px 10px; font-size: 13px; }
@@ -361,6 +366,13 @@
   const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "아이클릭아트", "Pngtree", "셀수스 협동조합", "Codester", "텀블벅 체험단",
     "Epic Games", "Fab (Epic Games)", "GamePower", "보조금24"];
   // 2026-12-13 사용자 요청: 이 두 섹션은 썸네일 카드 대신 한 줄에 1개씩 세로 목록으로 보여줘요.
+  // 한 줄 카드(list-one)용 상시 배지: 썸네일 옆에 작은 알약으로 붙어요
+  function obadge(n, badge) {
+    if (n === null) return h("span", { class: "obadge" }, badge || "상시");
+    if (n < 0) return h("span", { class: "obadge" }, "마감");
+    if (n === 0) return h("span", { class: "obadge today" }, "오늘");
+    return h("span", { class: "obadge" + (n <= 3 ? " soon" : "") }, "D-" + n);
+  }
   const LIST_ONE_SOURCES = ["Pngtree", "셀수스 협동조합"];
 
   const store = {
@@ -414,7 +426,13 @@
     }
     return el;
   }
-  const safeUrl = (u) => (/^https?:\/\/\S+/i.test(String(u || "").trim()) ? String(u).trim() : null);
+  const safeUrl = (u) => {
+    const s = String(u || "").trim();
+    if (/^https?:\/\/\S+/i.test(s)) return s;
+    // 같은 사이트 안의 썸네일(assets/…)만 상대 경로로 허용해요. 바깥 경로·상위 폴더는 막아요.
+    if (/^assets\/[\w./-]+$/.test(s) && !s.includes("..")) return s;
+    return null;
+  };
 
   let toastTimer = null;
   function hideToast() { const el = $("#toast"); if (el) { el.hidden = true; el.replaceChildren(); } }
@@ -548,6 +566,7 @@
     const url = safeUrl(it.url);
     const isNew = it.first_seen && Date.now() - new Date(it.first_seen) < 864e5;
     const starred = state.star.has(it.id), done = state.done.has(it.id), picked = state.pick.has(it.id);
+    const one = LIST_ONE_SOURCES.includes(it.source); // 한 줄 목록은 썸네일 옆에 상시 배지를 따로 세워요
     // 카드의 빈 여백을 눌러도 선택이 토글돼요. 링크·버튼·체크박스는 원래 역할대로 동작해요.
     return h("li", { class: "card" + (done ? " done" : "") + (picked ? " picked" : ""), "data-id": it.id,
       onclick: (e) => {
@@ -559,8 +578,10 @@
           onchange: (e) => setPick(it.id, e.target.checked) })),
       photo(it, { "aria-pressed": String(picked), "aria-label": "선택 토글: " + it.title,
         onclick: () => setPick(it.id, !state.pick.has(it.id)) },
-        stamp(n, it.badge), done ? h("span", { class: "flag done" }, "확인") : isNew ? h("span", { class: "flag new" }, "신규") : null),
+        one ? null : stamp(n, it.badge),
+        done ? h("span", { class: "flag done" }, "확인") : isNew ? h("span", { class: "flag new" }, "신규") : null),
       h("div", { class: "body" },
+        one ? obadge(n, it.badge) : null,
         url ? h("a", { class: "ctitle", href: url, target: "_blank", rel: "noopener noreferrer", title: it.title }, it.title)
             : h("span", { class: "ctitle" }, it.title),
         h("span", { class: "csub" },

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150" role="img" aria-label="목업">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6F0EB"/>
+      <stop offset="1" stop-color="#CBE0D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="150" fill="url(#bg)"/>
+  <g fill="#8FB3A6" opacity=".45">
+    <circle cx="14" cy="16" r="2"/><circle cx="34" cy="10" r="2"/><circle cx="56" cy="18" r="2"/>
+    <circle cx="176" cy="20" r="2"/><circle cx="192" cy="34" r="2"/><circle cx="16" cy="132" r="2"/>
+    <circle cx="190" cy="130" r="2"/><circle cx="168" cy="140" r="2"/>
+  </g>
+  <!-- 택배 상자 -->
+  <path d="M24 92 L56 76 L88 92 L56 108 Z" fill="#F5DFB2" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 92 V126 L56 142 V108 Z" fill="#EACB92" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M88 92 V126 L56 142 V108 Z" fill="#DCB677" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56 76 V108" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 84 L56 92 L72 84" fill="none" stroke="#16202E" stroke-width="3" stroke-linecap="round"/>
+  <!-- 스마트폰 -->
+  <rect x="110" y="24" width="66" height="110" rx="11" fill="#FFFFFF" stroke="#16202E" stroke-width="3"/>
+  <rect x="119" y="35" width="48" height="82" rx="4" fill="#137A78"/>
+  <rect x="124" y="41" width="26" height="7" rx="3.5" fill="#FFD84A"/>
+  <rect x="124" y="56" width="38" height="5" rx="2.5" fill="#CFEAE7" opacity=".9"/>
+  <rect x="124" y="66" width="30" height="5" rx="2.5" fill="#CFEAE7" opacity=".7"/>
+  <rect x="124" y="80" width="38" height="26" rx="4" fill="#0E5F5D"/>
+  <circle cx="143" cy="121" r="4" fill="#16202E"/>
+</svg>

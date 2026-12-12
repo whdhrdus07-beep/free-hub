@@ -825,7 +825,7 @@
    "source": "Pngtree",
    "deadline": null,
    "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 스마트폰·노트북·티셔츠·패키지·인쇄물 목업 PNG/PSD 모음(이미지 1만 5천+ · 템플릿 2,400+). 상세 페이지에서 바로 내려받아 합성에 쓰면 돼요.",
-   "image": "",
+   "image": "assets/thumbs/pngtree-mockup.svg",
    "tags": [
     "회원권",
     "목업"
@@ -843,7 +843,7 @@
    "source": "Pngtree",
    "deadline": null,
    "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 텍스트 효과·빛·파티클·반짝임 등 이펙트 PNG/PSD 소스 모음. 썸네일·포스터 마감용으로 쓰기 좋아요.",
-   "image": "",
+   "image": "assets/thumbs/pngtree-effect.svg",
    "tags": [
     "회원권",
     "이펙트"
@@ -861,7 +861,7 @@
    "source": "Pngtree",
    "deadline": null,
    "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 포스터·배너·SNS·PPT 템플릿(PSD/AI) 모음. 카드뉴스·상세페이지 초안 잡을 때 꺼내 쓰면 돼요.",
-   "image": "",
+   "image": "assets/thumbs/pngtree-template.svg",
    "tags": [
     "회원권",
     "템플릿"
@@ -879,7 +879,7 @@
    "source": "Pngtree",
    "deadline": null,
    "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 종이·금속·패브릭·그라데이션 등 재질·패턴·표면 텍스처 모음. 배경·합성 질감 올릴 때 써요.",
-   "image": "",
+   "image": "assets/thumbs/pngtree-texture.svg",
    "tags": [
     "회원권",
     "텍스처"
@@ -897,7 +897,7 @@
    "source": "Pngtree",
    "deadline": null,
    "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 누끼 딴 투명 PNG와 배경 이미지 모음. 일러스트·합성 소스로 바로 쓰면 돼요.",
-   "image": "",
+   "image": "assets/thumbs/pngtree-transparent.svg",
    "tags": [
     "회원권",
     "PNG · 배경"
@@ -915,7 +915,7 @@
    "source": "셀수스 협동조합",
    "deadline": null,
    "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 저작권 프리 사진 자료 모음. 출처 표기·사용 조건은 상세 페이지에서 한 번 확인해요.",
-   "image": "",
+   "image": "assets/thumbs/celsus-photo.svg",
    "tags": [
     "무상공유",
     "사진"
@@ -933,7 +933,7 @@
    "source": "셀수스 협동조합",
    "deadline": null,
    "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 사운드·음악 오디오 자료 모음. 영상 배경음·효과음 소스로 쓰면 돼요.",
-   "image": "",
+   "image": "assets/thumbs/celsus-audio.svg",
    "tags": [
     "무상공유",
     "오디오"
@@ -951,7 +951,7 @@
    "source": "셀수스 협동조합",
    "deadline": null,
    "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 영상 소스 모음. 릴스·쇼츠 컷 사이에 끼울 소재로 쓰면 돼요.",
-   "image": "",
+   "image": "assets/thumbs/celsus-video.svg",
    "tags": [
     "무상공유",
     "동영상"
@@ -969,7 +969,7 @@
    "source": "셀수스 협동조합",
    "deadline": null,
    "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 대본·시나리오 등 텍스트·원고 모음. 영상 기획·연출 참고용으로 봐요.",
-   "image": "",
+   "image": "assets/thumbs/celsus-script.svg",
    "tags": [
     "무상공유",
     "대본·시나리오"
@@ -987,7 +987,7 @@
    "source": "셀수스 협동조합",
    "deadline": null,
    "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 그 주에 인기 있는 무상공유 자료를 모아 둔 목록. 뭘 받을지 고를 때 먼저 보면 돼요.",
-   "image": "",
+   "image": "assets/thumbs/celsus-best.svg",
    "tags": [
     "무상공유",
     "베스트"

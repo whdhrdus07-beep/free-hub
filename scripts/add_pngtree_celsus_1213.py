@@ -26,7 +26,7 @@ def row(category, title, url, source, summary, tags):
         "source": source,
         "deadline": None,
         "summary": summary,
-        "image": "",
+        "image": THUMBS.get(url, ""),   # 작은 대표 썸네일(assets/thumbs) — 다시 돌려도 지워지지 않게
         "tags": tags,
         "first_seen": NOW,
         "last_seen": NOW,
@@ -37,6 +37,20 @@ def row(category, title, url, source, summary, tags):
 
 HOLD = "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능."
 SHARE = "저작권 프리 자료 무상공유 · 상시 이용 가능."
+
+# 한 줄 카드(list-one)에 붙는 작은 썸네일 — scripts/thumbs_pngtree_celsus_1213.py 와 같은 값
+THUMBS = {
+    "https://kor.pngtree.com/so/목업": "assets/thumbs/pngtree-mockup.svg",
+    "https://kor.pngtree.com/so/이펙트": "assets/thumbs/pngtree-effect.svg",
+    "https://kor.pngtree.com/so/템플릿": "assets/thumbs/pngtree-template.svg",
+    "https://kor.pngtree.com/so/텍스처": "assets/thumbs/pngtree-texture.svg",
+    "https://kor.pngtree.com/so/배경": "assets/thumbs/pngtree-transparent.svg",
+    "https://www.celsus.org/photo": "assets/thumbs/celsus-photo.svg",
+    "https://www.celsus.org/25": "assets/thumbs/celsus-audio.svg",
+    "https://www.celsus.org/26": "assets/thumbs/celsus-video.svg",
+    "https://www.celsus.org/1558586000": "assets/thumbs/celsus-script.svg",
+    "https://www.celsus.org/21": "assets/thumbs/celsus-best.svg",
+}
 
 new = [
     # ── Pngtree (kor.pngtree.com) ──

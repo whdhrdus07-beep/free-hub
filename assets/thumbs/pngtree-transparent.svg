@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150" role="img" aria-label="투명 PNG와 배경">
+  <defs>
+    <linearGradient id="cut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD84A"/>
+      <stop offset=".55" stop-color="#3FC3B4"/>
+      <stop offset="1" stop-color="#137A78"/>
+    </linearGradient>
+  </defs>
+  <pattern id="checker" width="24" height="24" patternUnits="userSpaceOnUse">
+    <rect width="24" height="24" fill="#FFFFFF"/>
+    <rect width="12" height="12" fill="#D3DCE4"/>
+    <rect x="12" y="12" width="12" height="12" fill="#D3DCE4"/>
+  </pattern>
+  <rect width="200" height="150" fill="url(#checker)"/>
+  <!-- 누끼 선택 영역 -->
+  <ellipse cx="100" cy="74" rx="66" ry="54" fill="none" stroke="#1B5FD1" stroke-width="2.4" stroke-dasharray="7 6" opacity=".8"/>
+  <!-- 잘라낸 오브제 -->
+  <g>
+    <path d="M100 22 C112 46 128 56 152 60 C128 66 112 74 100 104 C88 74 72 66 48 60 C72 56 88 46 100 22 Z" fill="url(#cut)" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M100 40 C106 56 114 62 130 66 C114 70 106 78 100 94 C94 78 86 70 70 66 C86 62 94 56 100 40 Z" fill="#FFFFFF" opacity=".28"/>
+  </g>
+  <g fill="#16202E" opacity=".7">
+    <rect x="18" y="112" width="30" height="9" rx="4.5"/>
+    <rect x="152" y="34" width="30" height="9" rx="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150" role="img" aria-label="이펙트">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="48%" r="58%">
+      <stop offset="0" stop-color="#7C57E8" stop-opacity=".95"/>
+      <stop offset="0.55" stop-color="#3B2A78" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#141024" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFF6C9" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFD84A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="150" fill="#141024"/>
+  <rect width="200" height="150" fill="url(#glow)"/>
+  <circle cx="100" cy="70" r="46" fill="url(#core)"/>
+  <path d="M100 24 C105 56 111 62 144 70 C111 78 105 84 100 116 C95 84 89 78 56 70 C89 62 95 56 100 24 Z" fill="#FFD84A"/>
+  <path d="M152 34 C154 46 157 49 169 52 C157 55 154 58 152 70 C150 58 147 55 135 52 C147 49 150 46 152 34 Z" fill="#FFFFFF" opacity=".95"/>
+  <path d="M46 88 C47.7 96 49.7 98 58 100 C49.7 102 47.7 104 46 112 C44.3 104 42.3 102 34 100 C42.3 98 44.3 96 46 88 Z" fill="#6FE0DC"/>
+  <g fill="#FFFFFF">
+    <circle cx="128" cy="112" r="3.2"/><circle cx="70" cy="40" r="2.4"/>
+    <circle cx="164" cy="96" r="2.2"/><circle cx="38" cy="34" r="2"/>
+  </g>
+  <circle cx="100" cy="70" r="3.4" fill="#FFFFFF"/>
+</svg>

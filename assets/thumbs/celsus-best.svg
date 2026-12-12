@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150" role="img" aria-label="금주의 베스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE06B"/>
+      <stop offset=".6" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#EFAE22"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="38%" cy="26%" r="60%">
+      <stop offset="0" stop-color="#FFF8D6" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFF8D6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="150" fill="url(#bg)"/>
+  <rect width="200" height="150" fill="url(#shine)"/>
+  <!-- 리본 -->
+  <path d="M64 86 L86 96 L86 132 L75 122 L64 132 Z" fill="#D0313A" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M136 86 L114 96 L114 132 L125 122 L136 132 Z" fill="#D0313A" stroke="#16202E" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 메달 -->
+  <circle cx="100" cy="66" r="42" fill="#FFFFFF" stroke="#16202E" stroke-width="3.6"/>
+  <circle cx="100" cy="66" r="33" fill="none" stroke="#16202E" stroke-width="1.8" stroke-dasharray="5 5" opacity=".45"/>
+  <path d="M100 36 L108.6 56.5 L131 58.5 L114 73 L119.5 95 L100 83 L80.5 95 L86 73 L69 58.5 L91.4 56.5 Z" fill="#D0313A" stroke="#16202E" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- 반짝임 -->
+  <g fill="#FFFFFF">
+    <path d="M168 30 C169.4 37 171 38.6 178 40 C171 41.4 169.4 43 168 50 C166.6 43 165 41.4 158 40 C165 38.6 166.6 37 168 30 Z"/>
+    <path d="M32 44 C33 48.4 34 49.6 38 51 C34 52.4 33 53.6 32 58 C31 53.6 30 52.4 26 51 C30 49.6 31 48.4 32 44 Z" opacity=".9"/>
+  </g>
+  <circle cx="172" cy="116" r="3" fill="#16202E" opacity=".35"/>
+  <circle cx="26" cy="106" r="2.6" fill="#16202E" opacity=".35"/>
+</svg>
