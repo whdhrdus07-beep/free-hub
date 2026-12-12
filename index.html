@@ -159,6 +159,24 @@
   .cacts { margin-top: auto; padding: 6px 8px 8px; display: flex; gap: 6px; }
   .cacts button { flex: 1; padding: 5px 4px; font: 600 11px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
   .cacts .star[aria-pressed="true"] { color: var(--on-yellow); background: var(--yellow); border-color: var(--yellow); }
+
+  /* 가로 한 줄 목록 섹션(Pngtree·셀수스 협동조합): 5개가 세로로 한눈에 들어오게
+     체크박스 · 상시 배지 · 제목 링크 · 태그 · 저장/확인함을 한 줄에 정렬해요. */
+  .gallery.list-one { grid-template-columns: 1fr; gap: 7px; }
+  .list-one .card { flex-direction: row; align-items: center; gap: 8px; padding: 7px 10px 7px 8px; border-radius: 10px; overflow: visible; }
+  .list-one .pickwrap { position: static; flex: none; width: 22px; height: 22px; background: transparent; box-shadow: none; }
+  .list-one .pickwrap input { width: 16px; height: 16px; }
+  .list-one .ph { flex: none; width: 50px; height: 28px; aspect-ratio: auto; padding: 0; background: transparent; overflow: visible; }
+  .list-one .ph img { position: static; display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
+  .list-one .ph .noimg { display: none; }
+  .list-one .ph .stamp { position: static; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; min-width: 0; padding: 0; font: 600 11px/1 var(--body); color: var(--teal); background: transparent; border: 1px solid var(--teal); border-radius: 6px; box-shadow: none; transform: none; }
+  .list-one .ph .stamp.today, .list-one .ph .stamp.soon { color: var(--on-red); background: var(--red); border-color: var(--red); }
+  .list-one .ph .flag { display: none; }
+  .list-one .body { flex: 1 1 auto; min-width: 0; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 2px 8px; padding: 0; }
+  .list-one .ctitle { display: block; flex: 1 1 200px; min-width: 0; overflow: hidden; font-size: 13.5px; line-height: 1.4; white-space: nowrap; text-overflow: ellipsis; -webkit-line-clamp: unset; -webkit-box-orient: initial; }
+  .list-one .csub { flex: none; }
+  .list-one .cacts { flex: none; margin: 0; padding: 0; gap: 5px; }
+  .list-one .cacts button { flex: none; padding: 4px 8px; white-space: nowrap; }
   .empty { margin: 40px 0; color: var(--muted); text-align: center; }
   .empty b { display: block; margin-bottom: 4px; color: var(--ink); font: 400 19px var(--display); }
   footer { padding: 32px 0 48px; color: var(--muted); font-size: 12px; }
@@ -198,6 +216,10 @@
     .group h2 { font-size: 19px; }
     .gacts { margin-left: 0; }
     .due { grid-template-columns: 1fr; }
+    .list-one .card { gap: 6px; padding: 6px 8px; }
+    .list-one .ph { width: 42px; height: 26px; }
+    .list-one .csub { display: none; }
+    .list-one .cacts button { padding: 4px 6px; font-size: 10.5px; }
     .seg { padding: 6px 10px; font-size: 13px; }
     .daily > li { flex: 1 1 calc(50% - 3px); min-width: 0; }
     .dcard { max-width: 100%; padding-right: 8px; }
@@ -310,12 +332,13 @@
   const SOURCE_KO = {
     "Creative Fabrica": "크리에이티브 패브리카", "Creative Market": "크리에이티브 마켓", "디자인번들": "디자인번들",
     "유토이미지": "유토이미지", "아이클릭아트": "아이클릭아트", "Codester": "Codester", "Epic Games": "에픽게임즈", "GamePower": "게임파워",
+    "Pngtree": "Pngtree", "셀수스 협동조합": "셀수스 협동조합",
     "텀블벅 체험단": "텀블벅", "보조금24": "보조금24", "Steam": "스팀", "GOG": "GOG", "인디갈라": "인디갈라",
     "Postype": "포스타입", "BOOTH": "BOOTH", "Fab (Epic Games)": "에픽게임즈 Fab",
   };
   const SITE_HOST = {
     "postype.com": "포스타입", "tumblbug.com": "텀블벅", "utoimage.com": "유토이미지",
-    "iclickart.co.kr": "아이클릭아트",
+    "iclickart.co.kr": "아이클릭아트", "pngtree.com": "Pngtree", "celsus.org": "셀수스 협동조합",
     "epicgames.com": "에픽게임즈", "steampowered.com": "스팀", "gog.com": "GOG", "indiegala.com": "인디갈라",
     "creativefabrica.com": "크리에이티브 패브리카", "designbundles.net": "디자인번들", "designbundles.com": "디자인번들",
     "codester.com": "Codester", "gamerpower.com": "게임파워", "booth.pm": "BOOTH", "gov.kr": "보조금24",
@@ -335,8 +358,10 @@
   const K_STAR = "fih.star", K_DONE = "fih.done"; // 예전 화면과 같은 키를 써서 확인 상태를 그대로 이어받아요
   const K_SITEORDER = "fih.sourceorder"; // 본문 사이트별 섹션 위아래 순서
   // 섹션 기본 순서. 목록에 없는(새로 생긴) 사이트는 뒤에 가나다순으로 붙어요.
-  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "아이클릭아트", "Codester", "텀블벅 체험단",
+  const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "아이클릭아트", "Pngtree", "셀수스 협동조합", "Codester", "텀블벅 체험단",
     "Epic Games", "Fab (Epic Games)", "GamePower", "보조금24"];
+  // 2026-12-13 사용자 요청: 이 두 섹션은 썸네일 카드 대신 한 줄에 1개씩 세로 목록으로 보여줘요.
+  const LIST_ONE_SOURCES = ["Pngtree", "셀수스 협동조합"];
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -804,7 +829,7 @@
             state.tab === "archive" ? null
               : h("button", { class: "gbtn", type: "button", "aria-label": src + " 일괄 확인", onclick: () => applyDone(g.map((i) => i.id), true) }, "일괄 확인 (" + g.length + ")")
           )),
-        h("ul", { class: "gallery" }, g.map(card))));
+        h("ul", { class: "gallery" + (LIST_ONE_SOURCES.includes(src) ? " list-one" : "") }, g.map(card))));
     }
 
     const items = active(); // 탭 숫자·상단 문구도 마감 지난 항목을 빼고 세요

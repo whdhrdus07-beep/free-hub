@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:08:38.574600+09:00",
+ "updated": "2026-12-13T02:21:08+09:00",
  "items": [
   {
    "id": "bc264f819b0f",
@@ -814,6 +814,186 @@
    ],
    "first_seen": "2026-12-11T02:15:00+09:00",
    "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "5191454a5b62",
+   "category": "design",
+   "title": "Pngtree 목업 (패키지 · 디바이스 · 인쇄)",
+   "url": "https://kor.pngtree.com/so/목업",
+   "source": "Pngtree",
+   "deadline": null,
+   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 스마트폰·노트북·티셔츠·패키지·인쇄물 목업 PNG/PSD 모음(이미지 1만 5천+ · 템플릿 2,400+). 상세 페이지에서 바로 내려받아 합성에 쓰면 돼요.",
+   "image": "",
+   "tags": [
+    "회원권",
+    "목업"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "c66dc1727191",
+   "category": "design",
+   "title": "Pngtree 이펙트 (텍스트 효과 · 빛 · 파티클)",
+   "url": "https://kor.pngtree.com/so/이펙트",
+   "source": "Pngtree",
+   "deadline": null,
+   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 텍스트 효과·빛·파티클·반짝임 등 이펙트 PNG/PSD 소스 모음. 썸네일·포스터 마감용으로 쓰기 좋아요.",
+   "image": "",
+   "tags": [
+    "회원권",
+    "이펙트"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "a701a27ca782",
+   "category": "design",
+   "title": "Pngtree 템플릿 (포스터 · 배너 · SNS)",
+   "url": "https://kor.pngtree.com/so/템플릿",
+   "source": "Pngtree",
+   "deadline": null,
+   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 포스터·배너·SNS·PPT 템플릿(PSD/AI) 모음. 카드뉴스·상세페이지 초안 잡을 때 꺼내 쓰면 돼요.",
+   "image": "",
+   "tags": [
+    "회원권",
+    "템플릿"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "6f9f4b124889",
+   "category": "design",
+   "title": "Pngtree 텍스처 (재질 · 패턴 · 표면)",
+   "url": "https://kor.pngtree.com/so/텍스처",
+   "source": "Pngtree",
+   "deadline": null,
+   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 종이·금속·패브릭·그라데이션 등 재질·패턴·표면 텍스처 모음. 배경·합성 질감 올릴 때 써요.",
+   "image": "",
+   "tags": [
+    "회원권",
+    "텍스처"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "e00ca807f1eb",
+   "category": "photo",
+   "title": "Pngtree 투명 PNG · 배경 (누끼 · 일러스트)",
+   "url": "https://kor.pngtree.com/so/배경",
+   "source": "Pngtree",
+   "deadline": null,
+   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 누끼 딴 투명 PNG와 배경 이미지 모음. 일러스트·합성 소스로 바로 쓰면 돼요.",
+   "image": "",
+   "tags": [
+    "회원권",
+    "PNG · 배경"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "695b9a322c4a",
+   "category": "photo",
+   "title": "셀수스 협동조합 사진 (저작권 프리 무상공유)",
+   "url": "https://www.celsus.org/photo",
+   "source": "셀수스 협동조합",
+   "deadline": null,
+   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 저작권 프리 사진 자료 모음. 출처 표기·사용 조건은 상세 페이지에서 한 번 확인해요.",
+   "image": "",
+   "tags": [
+    "무상공유",
+    "사진"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "eae12fe58b61",
+   "category": "etc",
+   "title": "셀수스 협동조합 오디오 (사운드 · 음악 무상공유)",
+   "url": "https://www.celsus.org/25",
+   "source": "셀수스 협동조합",
+   "deadline": null,
+   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 사운드·음악 오디오 자료 모음. 영상 배경음·효과음 소스로 쓰면 돼요.",
+   "image": "",
+   "tags": [
+    "무상공유",
+    "오디오"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "167269a44a4b",
+   "category": "etc",
+   "title": "셀수스 협동조합 동영상 (영상 소스 무상공유)",
+   "url": "https://www.celsus.org/26",
+   "source": "셀수스 협동조합",
+   "deadline": null,
+   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 영상 소스 모음. 릴스·쇼츠 컷 사이에 끼울 소재로 쓰면 돼요.",
+   "image": "",
+   "tags": [
+    "무상공유",
+    "동영상"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "d4701c665e44",
+   "category": "etc",
+   "title": "셀수스 협동조합 대본 · 시나리오 (텍스트 · 원고 모음)",
+   "url": "https://www.celsus.org/1558586000",
+   "source": "셀수스 협동조합",
+   "deadline": null,
+   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 대본·시나리오 등 텍스트·원고 모음. 영상 기획·연출 참고용으로 봐요.",
+   "image": "",
+   "tags": [
+    "무상공유",
+    "대본·시나리오"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
+   "notified": false,
+   "pinned": true
+  },
+  {
+   "id": "b8224d74e93e",
+   "category": "etc",
+   "title": "셀수스 협동조합 금주의 베스트 (인기 무상공유 자료)",
+   "url": "https://www.celsus.org/21",
+   "source": "셀수스 협동조합",
+   "deadline": null,
+   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 그 주에 인기 있는 무상공유 자료를 모아 둔 목록. 뭘 받을지 고를 때 먼저 보면 돼요.",
+   "image": "",
+   "tags": [
+    "무상공유",
+    "베스트"
+   ],
+   "first_seen": "2026-12-13T02:21:08+09:00",
+   "last_seen": "2026-12-13T02:21:08+09:00",
    "notified": false,
    "pinned": true
   },
