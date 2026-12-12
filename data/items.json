@@ -68,7 +68,7 @@
     "폰트"
    ],
    "first_seen": "2026-12-05T18:25:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -85,7 +85,7 @@
     "SVG"
    ],
    "first_seen": "2026-12-05T18:25:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -121,7 +121,7 @@
    "source": "Creative Fabrica",
    "deadline": "2026-12-12T15:00:00+09:00",
    "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -140,7 +140,7 @@
    "source": "Creative Fabrica",
    "deadline": "2026-12-12T15:00:00+09:00",
    "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -159,7 +159,63 @@
    "source": "Creative Fabrica",
    "deadline": "2026-12-12T15:00:00+09:00",
    "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "5584feebe00b",
+   "category": "design",
+   "title": "Toast Bread",
+   "url": "https://www.creativefabrica.com/product/toast-bread/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-13T15:00:00+09:00",
+   "summary": "12/12 데일리 기프트(폰트) — Creative Fabrica Fonts의 동글동글 토스트 감성 디스플레이 폰트. 상업용 라이선스 포함, 12/13 15:00까지 24시간 무료.",
+   "image": "https://www.creativefabrica.com/wp-content/uploads/2024/05/16/Toast-Bread-Fonts-97742046-1-312x208.png",
+   "tags": [
+    "폰트",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "cd36a9f9aa80",
+   "category": "design",
+   "title": "Christmas Lights Dog",
+   "url": "https://www.creativefabrica.com/product/christmas-lights-dog/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-13T15:00:00+09:00",
+   "summary": "12/12 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 전구를 뒤집어쓴 강아지 일러스트. 상업용 라이선스 포함, 12/13 15:00까지 무료.",
+   "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/17/Christmas-Lights-Dog-Graphics-135689032-1-312x208.png",
+   "tags": [
+    "그래픽",
+    "크리스마스",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "6072e83eef5b",
+   "category": "design",
+   "title": "The Magic of Christmas is Not in the Presents but in His Presence",
+   "url": "https://www.creativefabrica.com/product/the-magic-of-christmas-is-not-in-the-presents-but-in-his-presence-2/",
+   "source": "Creative Fabrica",
+   "deadline": "2026-12-13T15:00:00+09:00",
+   "summary": "12/12 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 문구 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/13 15:00까지 무료.",
+   "image": "https://www.creativefabrica.com/wp-content/uploads/2020/11/09/1604957286/The-magic-of-christmas-is-not-in-the-presents-but-312x208.jpg",
+   "tags": [
+    "크래프트",
+    "크리스마스",
+    "데일리 기프트",
+    "24시간"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -276,7 +332,7 @@
     "주간무료"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -293,7 +349,7 @@
     "주간무료"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -310,7 +366,7 @@
     "주간무료"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -327,71 +383,7 @@
     "주간무료"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "396821c20a2a",
-   "category": "design",
-   "title": "Eyesome - Modern Font Duo",
-   "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "",
-   "image": "https://tint.creativemarket.com/XVJ6VaISEVNe8ctfSqpvtTfZ3EHWOs3RBE35MhKSYgM/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzIvMS1vLnBuZw?1651480711",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "first_seen": "2026-12-11T22:30:55.184304+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
-   "notified": false
-  },
-  {
-   "id": "cbba2681c7ff",
-   "category": "design",
-   "title": "Après-Ski Clipart",
-   "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "",
-   "image": "https://tint.creativemarket.com/M2tnsG5sVwDxQ_zJEQ-RUz7Rt-DPzcLQr31_KW9Gce4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjYvcHJldmlld18wMS1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "first_seen": "2026-12-11T22:30:55.184304+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
-   "notified": false
-  },
-  {
-   "id": "404f93884236",
-   "category": "design",
-   "title": "Retro Groovy Merry Christmas",
-   "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "",
-   "image": "https://tint.creativemarket.com/rtZ3yzsHLNQ53xE4LVFHKJHogo3srQXYbA-VemjtLJE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjEvNTE2MTUvNTE2MTU4OTcvcHJlc2VudC0wNC1vLnBuZyMxNzI3MTU1NjU4?1727155658",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "first_seen": "2026-12-11T22:30:55.184304+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
-   "notified": false
-  },
-  {
-   "id": "a9b0ef5aec1d",
-   "category": "design",
-   "title": "Workbook Creator CANVA",
-   "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "",
-   "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "first_seen": "2026-12-11T22:30:55.184304+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -409,7 +401,7 @@
     "원래 $11.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -427,7 +419,7 @@
     "원래 $21.24"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -445,7 +437,7 @@
     "원래 $17.99"
    ],
    "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-12T18:08:38.574600+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -455,16 +447,16 @@
    "url": "https://cheonjun.com/products/cheonjun-store-100",
    "source": "천준스토어",
    "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "18:15 기준 119시간 남음. Basketball.zip 22.9MB 바로 다운로드. 클립스튜디오 외곽선 3D 소품, 링크 공유만 가능, 파일 재배포·판매 금지.",
+   "summary": "18:15 기준 95시간 남음 (12/16 17:15 무료 종료). Basketball.zip 22.9MB 바로 다운로드. 클립스튜디오 외곽선 3D 소품, 링크 공유만 가능, 파일 재배포·판매 금지.",
    "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
    "tags": [
     "클립스튜디오",
     "3D 소품",
     "무료→유료 전환",
-    "119시간 남음"
+    "95시간 남음"
    ],
    "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -474,16 +466,16 @@
    "url": "https://cheonjun.com/products/cheonjun-store-99",
    "source": "천준스토어",
    "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "18:15 기준 119시간 남음. 클립스튜디오 외곽선 3D 소품, 로그인 없이 바로 다운로드. 링크 공유만 가능, 파일 재배포·판매 금지.",
+   "summary": "18:15 기준 95시간 남음 (12/16 17:15 무료 종료). 클립스튜디오 외곽선 3D 소품, 로그인 없이 바로 다운로드. 링크 공유만 가능, 파일 재배포·판매 금지.",
    "image": "https://cheonjun.com/api/product-images/4dea3ee3-6351-40d9-a76e-89a5173dca4a-image.jpg",
    "tags": [
     "클립스튜디오",
     "3D 소품",
     "무료→유료 전환",
-    "119시간 남음"
+    "95시간 남음"
    ],
    "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -493,16 +485,16 @@
    "url": "https://cheonjun.com/products/cheonjun-store-98",
    "source": "천준스토어",
    "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "18:15 기준 119시간 남음. 클립스튜디오 외곽선 3D 소품, 로그인 없이 바로 다운로드. 링크 공유만 가능, 파일 재배포·판매 금지.",
+   "summary": "18:15 기준 95시간 남음 (12/16 17:15 무료 종료). 클립스튜디오 외곽선 3D 소품, 로그인 없이 바로 다운로드. 링크 공유만 가능, 파일 재배포·판매 금지.",
    "image": "https://cheonjun.com/api/product-images/9402cb9c-59a2-49a1-8467-4fb442cf8caa-image.jpg",
    "tags": [
     "클립스튜디오",
     "3D 소품",
     "무료→유료 전환",
-    "119시간 남음"
+    "95시간 남음"
    ],
    "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -518,7 +510,7 @@
     "체험단"
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-08T18:55:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -574,6 +566,42 @@
    "notified": false
   },
   {
+   "id": "39696e1e5ede",
+   "category": "design",
+   "title": "The Christmas Joy Plus Bundle - Pack of 25 Exciting Designs",
+   "url": "https://designbundles.net/free-design-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "summary": "이번 주 무료 디자인(12/12 교체) — 크리스마스 디자인 25종 묶음, SVG. 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
+   "tags": [
+    "이번 주 무료",
+    "SVG",
+    "크리스마스"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "421385e81f8c",
+   "category": "design",
+   "title": "Elfie - Free Font Of The Week",
+   "url": "https://fontbundles.net/free-font-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "summary": "이번 주 무료 폰트(12/12 교체) — 엘프 감성 장식 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/95df11aa1466d4369831d8f4dc141c4f735989833fcc1ebdca821c075930775c.jpg",
+   "tags": [
+    "이번 주 무료",
+    "폰트",
+    "크리스마스"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
    "id": "72329f2aee7f",
    "category": "game",
    "title": "TTPK (Stove) Giveaway",
@@ -604,6 +632,44 @@
    ],
    "first_seen": "2026-12-02T18:07:35.711055+09:00",
    "last_seen": "2026-12-08T18:55:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "a98d77b23500",
+   "category": "design",
+   "title": "후광부터 문양까지 〈헤일로소재〉 무료 소재 (패턴브러쉬 40종)",
+   "url": "https://tumblbug.com/halo_1",
+   "source": "텀블벅",
+   "deadline": "2026-12-24T23:59:00+09:00",
+   "summary": "웹툰배경제작소 펀딩(692% 달성) 기념 무료 공개분 — 패턴브러쉬 자개 20종 + 라인 20종(.sut), 프로젝트 소개의 Pattern Brush40 다운로드에서 받기. 후원 여부와 무관하게 무료, 상업·비상업 사용 가능(재배포·양도 금지).",
+   "image": "",
+   "tags": [
+    "클립스튜디오",
+    "패턴브러쉬",
+    "웹툰 소재",
+    "무료 배포"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "4355ecec7030",
+   "category": "etc",
+   "title": "DearOrbit — 일정·가계부·메모 통합 관리 프로그램 (12/25까지 무료)",
+   "url": "https://www.postype.com/@whit5water/post/23848026",
+   "source": "포스타입",
+   "deadline": "2026-12-25T00:00:00+09:00",
+   "summary": "2026-12-12 공개, 12/25 자정까지 무료(이후 배포 미정). 일정·가계부·달력·메모·갤러리·테마 꾸미기·유튜브 노래재생·항목별 스티커를 한 프로그램에 담았고 안 쓰는 메뉴는 끌 수 있음. Windows x64 실행 파일 78.7MB.",
+   "image": "",
+   "tags": [
+    "자작 프로그램",
+    "일정관리",
+    "Windows",
+    "기간한정 무료"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -709,7 +775,7 @@
     "한국관광공사"
    ],
    "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -728,7 +794,7 @@
     "월 100컷 무료"
    ],
    "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -747,7 +813,7 @@
     "OTF"
    ],
    "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -994,7 +1060,7 @@
     "표준라이선스"
    ],
    "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -1013,7 +1079,7 @@
     "상시"
    ],
    "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -1032,7 +1098,7 @@
     "주간 무료"
    ],
    "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -1077,13 +1143,13 @@
    "url": "https://tumblbug.com/eehnus",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "브라패드 내장 탑·볼륨 팬츠 요가복. 알림신청 226명.",
+   "summary": "브라패드 내장 탑·볼륨 팬츠 요가복. 알림신청 229명.",
    "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFlM2QxOWNmLTgwMTctNGQzNC04NzVhLWVkN2FlZDM4NTRhOS82ZjI2MTc5NS1hN2NlLTRlNzEtYmZlMC05MjIzM2I2ZGY5OWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-04T18:10:27+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -1142,13 +1208,13 @@
    "url": "https://tumblbug.com/joseon72",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "7중 딥머스크 향 세안제 2탄. 알림신청 119명.",
+   "summary": "7중 딥머스크의 농밀함. 알림신청 125명.",
    "image": "",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -1174,13 +1240,13 @@
    "url": "https://tumblbug.com/book_atelier",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "직접 만드는 미니북 책갈피와 미니 책장 키트. 알림신청 70명.",
+   "summary": "미니북 책갈피 키트. 알림신청 78명.",
    "image": "",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -1190,13 +1256,13 @@
    "url": "https://tumblbug.com/8203",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "봄 향기 싱크로율 100% 향수, 새 프로젝트. 알림신청 82명.",
+   "summary": "[팬콜/누적1억] 다시만나는 봄숲속 향기. 알림신청 91명.",
    "image": "",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -1222,13 +1288,13 @@
    "url": "https://tumblbug.com/henji",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "신는 순간 7.5cm 커지는 키높이 스니커즈 HENJI. 알림신청 294명.",
+   "summary": "7.5cm 키높이 스니커즈. 알림신청 392명.",
    "image": "",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-09T18:20:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   },
   {
@@ -1248,7 +1314,7 @@
     "최신 2026-06-04"
    ],
    "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -1269,7 +1335,7 @@
     "무료 21종"
    ],
    "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false,
    "pinned": true
   },
@@ -1280,13 +1346,51 @@
    "url": "https://tumblbug.com/perfume_muk",
    "source": "텀블벅 체험단",
    "deadline": null,
-   "summary": "사색을 담은 묵향 향기, 재출시 프로젝트. 알림신청 58명(12/11 18:20 기준).",
+   "summary": "사색을 담은 묵향 향기. 알림신청 65명.",
    "image": "",
    "tags": [
     "체험단"
    ],
    "first_seen": "2026-12-10T18:15:00+09:00",
-   "last_seen": "2026-12-11T18:20:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "2f7107d056e3",
+   "category": "3d",
+   "title": "침엽수 3D 소재 세트 5종 (잎 없음)",
+   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329627",
+   "source": "클립스튜디오",
+   "deadline": null,
+   "summary": "2026-12-11 공개, 기간 한정 무료. 일본 산림의 침엽수 5종(삼나무·사이프러스·레드소나무·전나무·낙송) 3D 소재. 클튜 4.2.0 이상 PRO/EX, 스튜디오 모드 이용.",
+   "image": "",
+   "tags": [
+    "클립스튜디오",
+    "3D",
+    "소재집",
+    "한정기간 무료"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "2ed8a7901f38",
+   "category": "3d",
+   "title": "3D 눈송이 귀걸이",
+   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329623",
+   "source": "클립스튜디오",
+   "deadline": null,
+   "summary": "2026-12-11 공개, 한정기간 무료(이후 100CP 전환). 크리스마스용 3D 눈송이 귀걸이 오브젝트, 클튜 4.2.0 이상 PRO/EX·DEBUT.",
+   "image": "",
+   "tags": [
+    "클립스튜디오",
+    "3D 오브젝트",
+    "크리스마스",
+    "한정기간 무료"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-12T18:30:00+09:00",
    "notified": false
   }
  ]
