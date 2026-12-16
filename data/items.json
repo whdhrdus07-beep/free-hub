@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:40:58.953465+09:00",
+ "updated": "2026-12-16T17:21:13.180826+09:00",
  "items": [
   {
    "id": "bc264f819b0f",
@@ -657,7 +657,7 @@
     "지금 무료"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -674,7 +674,7 @@
     "iOS"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -692,7 +692,7 @@
     "정가 $39.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -744,7 +744,7 @@
     "무료"
    ],
    "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -760,7 +760,7 @@
     "무료"
    ],
    "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -776,7 +776,7 @@
     "무료"
    ],
    "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -792,7 +792,7 @@
     "무료"
    ],
    "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -873,7 +873,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -931,6 +931,60 @@
    "notified": false
   },
   {
+   "id": "cac283a464ac",
+   "category": "3d",
+   "title": "Inspection System Pro by Moonville",
+   "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "summary": "Moonville Entertainment · game-system",
+   "image": "https://media.fab.com/image_previews/gallery_images/b5b38a1e-ab77-461c-8699-dc6dcd470e10/433ebab0-acd2-4a4a-a985-5796f3629b54.jpg",
+   "tags": [
+    "기간한정 무료",
+    "game-system",
+    "원래 $19.99"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
+   "notified": false
+  },
+  {
+   "id": "8cdf1207a769",
+   "category": "3d",
+   "title": "Frostscape",
+   "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "summary": "CropCraft Studios · 3D 모델",
+   "image": "https://media.fab.com/image_previews/gallery_images/30422cd7-ce88-424d-975c-5f33ad3eb0e0/7a476adb-47d6-4d3c-ab57-da1d14494f97.jpg",
+   "tags": [
+    "기간한정 무료",
+    "3D 모델",
+    "원래 $17.49"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
+   "notified": false
+  },
+  {
+   "id": "9837d4b5f255",
+   "category": "3d",
+   "title": "VLGS 2D Sidescroller Framework",
+   "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "summary": "Vanlife Game Studio · 게임 템플릿",
+   "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/6c7b5952-c135-4bad-84aa-5c38d374d89f.jpg",
+   "tags": [
+    "기간한정 무료",
+    "게임 템플릿",
+    "원래 $9.99"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
+   "notified": false
+  },
+  {
    "id": "12970da4e94a",
    "category": "trial",
    "title": "내 작은 물건을 꼬옥 안아주는 동물 오브제 (알리오)",
@@ -961,7 +1015,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -979,7 +1033,25 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-15T22:40:58.953465+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
+   "notified": false
+  },
+  {
+   "id": "6ca0dbfaeebb",
+   "category": "game",
+   "title": "Courier of the Dead (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+   "source": "GamePower",
+   "deadline": "2027-01-04T08:59:00+09:00",
+   "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on t",
+   "image": "https://www.gamerpower.com/offers/1/6b21cfbee416f.jpg",
+   "tags": [
+    "PC",
+    "Epic Games Store",
+    "정가 $6.99"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -997,7 +1069,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1015,7 +1087,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1033,7 +1105,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1288,7 +1360,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1306,7 +1378,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1324,7 +1396,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1342,7 +1414,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1360,7 +1432,7 @@
     "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1377,7 +1449,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1394,7 +1466,7 @@
     "정가 $1.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1412,7 +1484,7 @@
     "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1430,7 +1502,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1448,7 +1520,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
@@ -1466,7 +1538,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-16T17:21:13.180826+09:00",
    "notified": false
   },
   {
