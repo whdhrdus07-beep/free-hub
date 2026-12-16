@@ -1019,7 +1019,10 @@
     applyDone(target().filter((i) => !state.done.has(i.id)).map((i) => i.id), true);
   });
   $("#unmarkSel").addEventListener("click", () => {
-    applyDone(target().filter((i) => state.done.has(i.id)).map((i) => i.id), false);
+    const ids = target().filter((i) => state.done.has(i.id)).map((i) => i.id);
+    if (!ids.length) return;
+    if (!confirm(`${ids.length}개 항목을 미확인으로 되돌릴까요?`)) return;
+    applyDone(ids, false);
   });
   $("#pickAll").addEventListener("change", (e) => {
     const ids = visible().sort(cmp).map((i) => i.id);
