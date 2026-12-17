@@ -19,42 +19,6 @@
    "notified": false
   },
   {
-   "id": "22a08543e142",
-   "category": "game",
-   "title": "Hidden around the World (Mobile) Giveaway",
-   "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-11T08:59:00+09:00",
-   "summary": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not be available in all regions.",
-   "image": "https://www.gamerpower.com/offers/1/6b119473de1d9.jpg",
-   "tags": [
-    "Android",
-    "iOS",
-    "정가 $2.99"
-   ],
-   "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "21386a1fe747",
-   "category": "game",
-   "title": "Strange Antiquities (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-11T08:59:00+09:00",
-   "summary": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
-   "image": "https://www.gamerpower.com/offers/1/6b119210cd1c2.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $17.99"
-   ],
-   "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
    "id": "2b4b12177b6d",
    "category": "design",
    "title": "Christy - Winter Font",
@@ -83,6 +47,8 @@
    "tags": [
     "PC",
     "Steam",
+    "액션",
+    "아케이드",
     "정가 $14.99"
    ],
    "first_seen": "2026-12-10T11:19:33.130099+09:00",
@@ -105,7 +71,8 @@
    "deadline": "2026-12-12T15:00:00+09:00",
    "first_seen": "2026-12-11T18:20:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-12"
   },
   {
    "category": "design",
@@ -124,7 +91,8 @@
    "deadline": "2026-12-12T15:00:00+09:00",
    "first_seen": "2026-12-11T18:20:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-12"
   },
   {
    "category": "design",
@@ -143,7 +111,8 @@
    "deadline": "2026-12-12T15:00:00+09:00",
    "first_seen": "2026-12-11T18:20:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-12"
   },
   {
    "id": "5584feebe00b",
@@ -161,7 +130,8 @@
    ],
    "first_seen": "2026-12-12T18:30:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-13"
   },
   {
    "id": "cd36a9f9aa80",
@@ -180,7 +150,8 @@
    ],
    "first_seen": "2026-12-12T18:30:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-13"
   },
   {
    "id": "6072e83eef5b",
@@ -199,7 +170,8 @@
    ],
    "first_seen": "2026-12-12T18:30:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-13"
   },
   {
    "id": "5f2c7ce17f7f",
@@ -281,7 +253,8 @@
    "source": "Creative Fabrica",
    "first_seen": "2026-12-13T18:15:30+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-14"
   },
   {
    "category": "design",
@@ -299,7 +272,8 @@
    "source": "Creative Fabrica",
    "first_seen": "2026-12-13T18:15:30+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-14"
   },
   {
    "category": "design",
@@ -318,43 +292,8 @@
    "source": "Creative Fabrica",
    "first_seen": "2026-12-13T18:15:30+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "b65afed52e99",
-   "category": "game",
-   "title": "Zi (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-15T08:59:00+09:00",
-   "summary": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-   "image": "https://www.gamerpower.com/offers/1/6b16def33d391.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $8.99"
-   ],
-   "first_seen": "2026-12-08T04:00:19.944970+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "ac0b05e4dfe9",
-   "category": "game",
-   "title": "Julai (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-15T08:59:00+09:00",
-   "summary": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-   "image": "https://www.gamerpower.com/offers/1/6b16dd6860538.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $8.99"
-   ],
-   "first_seen": "2026-12-08T04:00:19.944970+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-14"
   },
   {
    "id": "c4d1ac71e09c",
@@ -486,7 +425,7 @@
    "source": "돈드로우",
    "deadline": "2026-12-15T23:59:00+09:00",
    "summary": "2026-12-01~12-15 기간한정 무료배포(오늘 마감). 크리스마스 테이블보·스프·빵·샴페인·케이크·눈사람 디저트 SKP 소품 2개(137.72MB). 개인·상업 웹툰/출판/일러스트 사용 가능, 변형 공유·재배포·재판매 금지. 돈드로우 무료 회원 로그인 후 0원 다운로드.",
-   "image": "",
+   "image": "https://dontdraw.com/_upload_file/20250314141120_Zq4.png",
    "tags": [
     "스케치업",
     "3D 소품",
@@ -509,6 +448,7 @@
    "tags": [
     "PC",
     "Steam",
+    "아케이드",
     "정가 $6.99"
    ],
    "first_seen": "2026-12-15T22:40:58.953465+09:00",
@@ -528,10 +468,11 @@
     "데일리 기프트",
     "24시간"
    ],
-   "image": "",
+   "image": "https://cdn.creativefabrica.com/2024/05/14/Funny-Star-Fonts-97606342-1.png",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-16"
   },
   {
    "id": "baec037ed031",
@@ -546,10 +487,11 @@
     "데일리 기프트",
     "24시간"
    ],
-   "image": "",
+   "image": "https://cdn.creativefabrica.com/2026/02/06/Try-Again-Tomorrow-Radiant-Mantra-Graphics-141854368-1.png",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-16"
   },
   {
    "id": "56481c3e8066",
@@ -568,7 +510,8 @@
    "image": "",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-16"
   },
   {
    "id": "a97e6a11c64f",
@@ -638,7 +581,7 @@
     "웹툰 소재",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/17/08/2330817/thumbnail?1797325904",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -656,10 +599,11 @@
     "데일리 기프트",
     "24시간"
    ],
-   "image": "",
+   "image": "https://cdn.creativefabrica.com/2025/10/03/Stay-Fair-Fonts-132229997-1.png",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-17"
   },
   {
    "id": "aa934aba297a",
@@ -675,10 +619,11 @@
     "24시간",
     "SVG"
    ],
-   "image": "",
+   "image": "https://cdn.creativefabrica.com/2025/11/12/Holiday-Mischief-Elf-Graphics-135317447-1.png",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-17"
   },
   {
    "id": "aa31bd2a58e8",
@@ -694,10 +639,11 @@
     "24시간",
     "SVG"
    ],
-   "image": "",
+   "image": "https://cdn.creativefabrica.com/2022/12/26/1672088453/Christmas-Post-Card-Vintage-Ephemera-Santa-Claus.jpg",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
+   "notified": false,
+   "group": "cf-daily-2026-12-17"
   },
   {
    "id": "0795358541e4",
@@ -727,41 +673,6 @@
    "tags": [
     "Epic",
     "지금 무료"
-   ],
-   "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "bfdd62187de4",
-   "category": "game",
-   "title": "Horn (Mobile) Giveaway",
-   "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-18T08:59:00+09:00",
-   "summary": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not be available in all regions.",
-   "image": "https://www.gamerpower.com/offers/1/6b1ad107b29d4.jpg",
-   "tags": [
-    "Android",
-    "iOS"
-   ],
-   "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "e34bf54cf1ef",
-   "category": "game",
-   "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-18T08:59:00+09:00",
-   "summary": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss ",
-   "image": "https://www.gamerpower.com/offers/1/6b1acda17369a.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $39.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
    "last_seen": "2026-12-17T05:44:52.599814+09:00",
@@ -879,6 +790,7 @@
    "tags": [
     "PC",
     "Itch.io",
+    "공포",
     "정가 $10.00"
    ],
    "first_seen": "2026-12-17T05:44:52.599814+09:00",
@@ -960,6 +872,9 @@
    "image": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
    "tags": [
     "PC",
+    "스토브",
+    "도트",
+    "액션",
     "정가 $2.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
@@ -990,7 +905,7 @@
    "source": "텀블벅",
    "deadline": "2026-12-24T23:59:00+09:00",
    "summary": "웹툰배경제작소 펀딩(692% 달성) 기념 무료 공개분 — 패턴브러쉬 자개 20종 + 라인 20종(.sut), 프로젝트 소개의 Pattern Brush40 다운로드에서 받기. 후원 여부와 무관하게 무료, 상업·비상업 사용 가능(재배포·양도 금지).",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzRkMGE0YTY3LTJjZjYtNDUxZi1hNTI3LTg1Y2FkNmRlOWEwZS9hODcxMmMxNy00ODYwLTRlN2ItYjJjYy01ZTM3YmNhYjE5NGYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "클립스튜디오",
     "패턴브러쉬",
@@ -1009,7 +924,7 @@
    "source": "포스타입",
    "deadline": "2026-12-25T00:00:00+09:00",
    "summary": "2026-12-12 공개, 12/25 자정까지 무료(이후 배포 미정). 일정·가계부·달력·메모·갤러리·테마 꾸미기·유튜브 노래재생·항목별 스티커를 한 프로그램에 담았고 안 쓰는 메뉴는 끌 수 있음. Windows x64 실행 파일 78.7MB.",
-   "image": "",
+   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/08/36/8e1fd816604900448004847676.gif?w=1000&h=500&q=65",
    "tags": [
     "자작 프로그램",
     "일정관리",
@@ -1102,45 +1017,10 @@
    "tags": [
     "PC",
     "Itch.io",
+    "공포",
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "9126aec57843",
-   "category": "game",
-   "title": "Bunnyhop (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2027-01-01T08:59:00+09:00",
-   "summary": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing you",
-   "image": "https://www.gamerpower.com/offers/1/6b207153c5fa5.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $4.99"
-   ],
-   "first_seen": "2026-12-15T22:40:58.953465+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "6ca0dbfaeebb",
-   "category": "game",
-   "title": "Courier of the Dead (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2027-01-04T08:59:00+09:00",
-   "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on t",
-   "image": "https://www.gamerpower.com/offers/1/6b21cfbee416f.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $6.99"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
    "last_seen": "2026-12-17T05:44:52.599814+09:00",
    "notified": false
   },
@@ -1156,45 +1036,10 @@
    "tags": [
     "PC",
     "Itch.io",
+    "플랫포머",
     "정가 $2.99"
    ],
    "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "1ef40c83d0ae",
-   "category": "game",
-   "title": "PInlody Midnight Gold (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2027-01-10T08:59:00+09:00",
-   "summary": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
-   "image": "https://www.gamerpower.com/offers/1/6b1a077733ee3.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $4.99"
-   ],
-   "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "0691736b81ba",
-   "category": "game",
-   "title": "Wondering Heart (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
-   "source": "GamePower",
-   "deadline": "2027-01-10T08:59:00+09:00",
-   "summary": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
-   "image": "https://www.gamerpower.com/offers/1/6b1a056d75138.jpg",
-   "tags": [
-    "PC",
-    "Epic Games Store",
-    "정가 $4.99"
-   ],
-   "first_seen": "2026-12-10T11:19:33.130099+09:00",
    "last_seen": "2026-12-17T05:44:52.599814+09:00",
    "notified": false
   },
@@ -1206,7 +1051,7 @@
    "source": "아이클릭아트",
    "deadline": null,
    "summary": "무료회원 가입 + 마케팅 정보 수신 동의(이메일·SMS·유선상담) 후 매월 100컷 다운로드(같은 이미지 재다운로드도 컷 차감). 주간무료이미지 30컷은 매주 새 콘텐츠로 업데이트되고, 월페이퍼(/free/wallpaper)·한국관광공사(/free/tour) 무료 이미지도 함께 제공. 회원 유지 기간에만 사용 가능하고 재배포·유료판매·공모전/전시 출품·로고/CI/BI 등록·AI 학습/NFT 사용은 금지.",
-   "image": "",
+   "image": "https://thumb14.iclickart.co.kr/Thumb14/17220000/17212335.jpg",
    "tags": [
     "월 100컷 무료",
     "주간 무료 30컷",
@@ -1225,7 +1070,7 @@
    "source": "아이클릭아트",
    "deadline": null,
    "summary": "발표·보고서·수업 자료용 무료 PPT 템플릿을 웹용 JPG와 PPT 원본 파일로 제공. 무료회원(마케팅 정보 수신 동의) 기준 월 100컷 다운로드이고, PPT에 쓴 글꼴은 유료회원 폰트라 없으면 텍스트 박스가 썸네일과 다르게 보일 수 있어요.",
-   "image": "",
+   "image": "https://thumb14.iclickart.co.kr/Thumb14/15640000/15636529.jpg",
    "tags": [
     "무료 PPT",
     "PPT 원본",
@@ -1244,7 +1089,7 @@
    "source": "아이클릭아트",
    "deadline": null,
    "summary": "회원 편의로 제공하는 무료폰트(TTF·OTF) 모음. 폰트 저작권은 각 폰트 저작권자에게 있어 사용 전 공식 홈페이지의 사용범위를 확인해야 하고, 폰트 파일 자체의 유료판매·양도·변형은 금지.",
-   "image": "",
+   "image": "https://thumb14.iclickart.co.kr/Thumb14/17020000/17015769.jpg",
    "tags": [
     "무료폰트",
     "TTF",
@@ -1447,24 +1292,7 @@
    "tags": [
     "PC",
     "DRM-Free",
-    "정가 $29.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "f675ce850a6c",
-   "category": "game",
-   "title": "Best Plumber (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
-   "image": "https://www.gamerpower.com/offers/1/68f40b259de93.jpg",
-   "tags": [
-    "PC",
-    "DRM-Free",
+    "퍼즐",
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
@@ -1483,6 +1311,8 @@
    "tags": [
     "PC",
     "DRM-Free",
+    "액션",
+    "아케이드",
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
@@ -1501,25 +1331,9 @@
    "tags": [
     "PC",
     "DRM-Free",
+    "도트",
+    "플랫포머",
     "정가 $4.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "00a5e9299a71",
-   "category": "game",
-   "title": "Dwarven Realms (Steam) Key Giveaway",
-   "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points",
-   "image": "https://www.gamerpower.com/offers/1/6a59119a8eb8d.jpg",
-   "tags": [
-    "PC",
-    "Steam",
-    "정가 $9.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
    "last_seen": "2026-12-17T05:44:52.599814+09:00",
@@ -1536,42 +1350,9 @@
    "image": "https://www.gamerpower.com/offers/1/69567c4ee0fa3.jpg",
    "tags": [
     "PC",
+    "스토브",
+    "액션",
     "정가 $24.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "db0ca3b1d4c0",
-   "category": "game",
-   "title": "Sharknado VR (Rift) Giveaway",
-   "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
-   "image": "https://www.gamerpower.com/offers/1/689aece93310e.jpg",
-   "tags": [
-    "VR",
-    "정가 $1.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-17T05:44:52.599814+09:00",
-   "notified": false
-  },
-  {
-   "id": "aa4dbce6a312",
-   "category": "game",
-   "title": "Dual Chroma: Academy Carols (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-   "image": "https://www.gamerpower.com/offers/1/63c6f67bb9c8b.jpg",
-   "tags": [
-    "PC",
-    "Itch.io",
-    "정가 $2.00"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
    "last_seen": "2026-12-17T05:44:52.599814+09:00",
@@ -1589,6 +1370,8 @@
    "tags": [
     "PC",
     "DRM-Free",
+    "공포",
+    "퍼즐",
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
@@ -1607,6 +1390,8 @@
    "tags": [
     "PC",
     "DRM-Free",
+    "공포",
+    "아케이드",
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
@@ -1625,6 +1410,8 @@
    "tags": [
     "PC",
     "DRM-Free",
+    "플랫포머",
+    "아케이드",
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
@@ -1709,7 +1496,7 @@
    "source": "디자인번들",
    "deadline": null,
    "summary": "SVG·PNG·폰트·템플릿 등 100% 무료 리소스 모음. 대부분 프리미엄(상업용) 라이선스 포함이고, 이번 주 무료 4종도 이 페이지에서 확인할 수 있어요.",
-   "image": "",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
    "tags": [
     "무료 리소스",
     "상업용 라이선스",
@@ -1732,6 +1519,8 @@
    "tags": [
     "PC",
     "DRM-Free",
+    "공포",
+    "액션",
     "정가 $19.99"
    ],
    "first_seen": "2026-12-04T04:17:52.301576+09:00",
@@ -1827,7 +1616,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "7중 딥머스크의 농밀함. 알림신청 131명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2IxNTM4YjljLTdjYTQtNDE3OC1hNzFjLTU2YzYwZWZmZTg1OC84OTg2OTIwOS1kODQzLTRiNDctYTY5Mi02MWRhY2VjYzU5ZjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "체험단"
    ],
@@ -1843,7 +1632,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "원고지 규칙이 저절로 맞춰지는 PC 원고지 프로그램, 빨간 펜 첨삭·원고지 PDF 출력. 알림신청 70명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2NjNGVhYzg1LThkYTctNGFhYS05YmExLTU1ZTYyMTQxOWNhMS8xODI3OWJlMi0zOWNkLTQ3ZDYtOTVlMS1lMWJhZmY5ZDJmMjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "체험단"
    ],
@@ -1859,7 +1648,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "직접 만드는 미니북 책갈피 키트. 알림신청 122명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2Y4MTVhNzIyLTA5NzktNDMxMS04YWY2LTZhZmIxYjQ0NTg3ZS81NDY0MWM4MS04ZDI5LTQ1YzktODdjZi1mMTNkNGYxMjIxZDMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "체험단"
    ],
@@ -1875,7 +1664,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "[팬콜/누적1억] 다시만나는 봄숲속 향기. 알림신청 98명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2YzNzVmMzE4LWQ4YzQtNGNmZS05MGVhLWY4NTBhZjYwYjEwMC84OTM1ZmE1ZC0wZjJjLTRlODQtODkwYi0yMmQzNDliMDdkMTMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTI0MCwiaGVpZ2h0IjoxMjQwLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "tags": [
     "체험단"
    ],
@@ -1891,7 +1680,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "앞뒤를 뒤집어 읽는 양면 제본, 같은 날 두 신문과 두 시선을 담은 3부작 제1권. 알림신청 10명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2I3N2Q4NGUyLWVkYWQtNDViNy05NzkyLWNlZTBjZDAzMmE2NS9mM2JhZDczOS05M2ZmLTQ5MjEtYjhjOC00NzAwN2E1ZTUxMWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "체험단"
    ],
@@ -1907,7 +1696,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "7.5cm 키높이 스니커즈. 알림신청 668명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2I1MjE4MzhjLWY0NjItNGIzNi04MmMzLTk4NjY5YmFhOThkMi9iZDA0OWRmMi0zNTcwLTRkYWEtOTgwZS0zNTY0MjIyMDE3OTIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "체험단"
    ],
@@ -1965,7 +1754,7 @@
    "source": "텀블벅 체험단",
    "deadline": null,
    "summary": "사색을 담은 묵향 향기. 알림신청 70명.",
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzdhYTVhYTUzLTUxNWYtNDYzMi04M2U4LTU1ZjkxMjQzNDBjOC9lMThkNWE0MC00NzJiLTQwMWUtYWExNi04MjAzYzkwZTYxNzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "tags": [
     "체험단"
    ],
@@ -1981,7 +1770,7 @@
    "source": "클립스튜디오",
    "deadline": null,
    "summary": "2026-12-11 공개, 기간 한정 무료. 일본 산림의 침엽수 5종(삼나무·사이프러스·레드소나무·전나무·낙송) 3D 소재. 클튜 4.2.0 이상 PRO/EX, 스튜디오 모드 이용.",
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/27/96/2329627/thumbnail?1796984228",
    "tags": [
     "클립스튜디오",
     "3D",
@@ -2000,7 +1789,7 @@
    "source": "클립스튜디오",
    "deadline": null,
    "summary": "2026-12-11 공개, 한정기간 무료(이후 100CP 전환). 크리스마스용 3D 눈송이 귀걸이 오브젝트, 클튜 4.2.0 이상 PRO/EX·DEBUT.",
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/23/96/2329623/thumbnail?1796984286",
    "tags": [
     "클립스튜디오",
     "3D 오브젝트",
@@ -2016,7 +1805,7 @@
    "title": "【한정 기간 무료 제공】반짝이는 브러시 (nise)",
    "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329930",
    "summary": "2026-12-12 공개, 며칠 내 유료 전환 예정인 한정 기간 무료 소재. 겹치면 달라붙는 효과 브러시 세트(반짝임·트로추어 타입, 스탬프·연속·산란). 클튜 PRO/EX·DEBUT, 그리기 색으로 색 변경.",
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/30/99/2329930/thumbnail?1797298510",
    "tags": [
     "클립스튜디오",
     "브러시",
@@ -2035,7 +1824,7 @@
    "title": "【한정 기간 무료 제공】뼈로 3D 구부림 타이 유니폼 (ふたばそざい)",
    "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330151",
    "summary": "2026-12-12 자료 추가(한정 기간 무료). 뼈대가 들어 있어 끝과 각 부위를 잡아 자유롭게 구부리는 교복 넥타이 3D 오브젝트, 색상 7종. 클튜 PRO/EX·DEBUT·MODELER.",
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/51/01/2330151/thumbnail?1797130941",
    "tags": [
     "클립스튜디오",
     "3D 오브젝트",
@@ -2081,7 +1870,7 @@
     "3D 오브젝트",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/29/99/2329929/thumbnail?1797380648",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2101,7 +1890,7 @@
     "파괴",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/04/02/2330204/thumbnail?1797159755",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2121,7 +1910,7 @@
     "학교",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/48/03/2330348/thumbnail?1797347175",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2141,7 +1930,7 @@
     "상점",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/65/04/2330465/thumbnail?1797348004",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2161,7 +1950,7 @@
     "바위",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/93/96/2329693/thumbnail?1797142978",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2180,7 +1969,7 @@
     "남성",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/11/03/2330311/thumbnail?1797147857",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2200,7 +1989,7 @@
     "크리스마스",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/30/05/2330530/thumbnail?1797232729",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2220,7 +2009,7 @@
     "크리스마스",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/32/05/2330532/thumbnail?1797232724",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2240,7 +2029,7 @@
     "크리스마스",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/31/05/2330531/thumbnail?1797232727",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2256,7 +2045,7 @@
    "tags": [
     "체험단"
    ],
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6InBvc3QvMjdlMGUwNTgtMThlYi00MGFmLTkyY2MtZGE5NDJjYWFiNmY5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTAwMCwiaGVpZ2h0IjoxMDAwLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2272,7 +2061,7 @@
    "tags": [
     "체험단"
    ],
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzc4YzNiYTY5LTJhM2UtNDNjYy04MTUwLWM3ZDYwMjdiYTIzZi8yNDFlZGRkMS1kMjI0LTQ5ZGYtOGJjZi03Y2ZhYjg0OTE5ZTQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2288,7 +2077,7 @@
    "tags": [
     "체험단"
    ],
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFiYmU0ZWNlLTRlOGUtNGVhMi1iN2M5LTg5ZTliMzVjZDMxZC85ZGY4NjdiZi1mYjE5LTRkMGEtODQ4ZS1kYzI1YjU0N2JmOTYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2304,7 +2093,7 @@
    "tags": [
     "체험단"
    ],
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzRjMWYwMzE4LTQ5ZjctNDkzNS04NGJkLWE4NmM1ZDZjOGY3Zi9lZmE0NTNkZS1lNTEwLTQ0M2YtYWRhMS0yMmVmYTI0ZTcwZjEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "first_seen": "2026-12-15T18:40:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2323,7 +2112,7 @@
     "남성",
     "한정기간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/21/07/2330721/thumbnail?1797328148",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2342,7 +2131,7 @@
     "의상",
     "48시간 무료"
    ],
-   "image": "",
+   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/45/97/2329745/thumbnail?1797323432",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2361,7 +2150,7 @@
     "페어틀",
     "무료배포"
    ],
-   "image": "",
+   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/15/03/29/71e3133590800052893900116.jpg?w=1000&h=500&q=65",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
@@ -2377,7 +2166,7 @@
    "tags": [
     "체험단"
    ],
-   "image": "",
+   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2ZmMGJlMjc0LWEzNDktNDRlOS04OTY2LWFiYTQyZThiNDA1My9kOWMyMzkzOC1iZGM1LTRkODQtYjRlYi02MzJlYWJjNjI1OGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
    "first_seen": "2026-12-16T18:45:00+09:00",
    "last_seen": "2026-12-16T18:45:00+09:00",
    "notified": false
