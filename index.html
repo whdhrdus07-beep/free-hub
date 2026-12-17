@@ -43,38 +43,25 @@
   .notice { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--yellow); background: var(--surface); font-size: 13px; }
 
   /* 섹션 제목 */
-  .urgent { margin: 16px 0 0; }
-  .urgent h2 { display: flex; align-items: baseline; gap: 7px; margin: 0 0 6px; font: 400 16px var(--display); letter-spacing: 0; }
   .count { color: var(--muted); font: 600 12px var(--body); }
 
-  /* 오늘의 데일리 기프트: 작은 썸네일 + 한 줄 제목의 미니 칩 */
-  .daily { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
-  .daily > li { max-width: 100%; }
-  .dcard { display: flex; align-items: center; gap: 7px; max-width: 260px; padding: 4px 10px 4px 4px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
-  .dcard:hover { border-color: var(--ink); }
-  .dcard .thumb { flex: none; display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; overflow: hidden; background: var(--line); border-radius: 50%; }
-  .dcard .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .dcard .thumb .noimg { font: 400 12px var(--display); color: var(--muted); }
-  .dcard .t { min-width: 0; overflow: hidden; font-size: 12px; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; }
-  .dcard .b { flex: none; padding: 1px 6px; color: var(--muted); font: 600 10px var(--body); background: var(--bg); border-radius: 999px; }
-
-  /* 곧 끝나요: 큼직한 디데이 배지 + 작은 썸네일 + 카테고리 배지 + 제목 */
-  .due { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
-  .duecard { display: flex; align-items: center; gap: 9px; height: 100%; padding: 7px 10px 7px 7px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; }
-  .duecard:hover { border-color: var(--ink); }
-  .duecard .dthumb { flex: none; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; overflow: hidden; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
-  .duecard .dthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .duecard .dthumb .dnone { padding: 0 2px; font: 400 11px var(--display); color: var(--muted); text-align: center; line-height: 1.1; }
-  .duecard .dday { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 76px; height: 62px; padding: 2px 0 0; color: var(--on-yellow); background: var(--yellow); border: 2px solid var(--ink); border-radius: 10px; transform: rotate(-3deg); box-shadow: 0 2px 0 rgba(16, 32, 46, .16); }
-  .duecard .dday.hot { color: var(--on-red); background: var(--red); border-color: var(--red); box-shadow: 0 2px 0 rgba(208, 49, 58, .3); }
-  .duecard .dday .num { font: 400 30px/0.95 var(--display); letter-spacing: -0.04em; white-space: nowrap; }
-  .duecard .dday .num.word { font-size: 24px; letter-spacing: -0.02em; }
-  .duecard .dday .cap { margin-top: 2px; font: 600 10px var(--body); opacity: .85; }
-  .duecard .dmain { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .duecard .dtitle { font-weight: 600; font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .duecard .dmeta { color: var(--muted); font-size: 11px; word-break: keep-all; overflow-wrap: break-word; }
-  .duecard .dmeta .src { font-weight: 600; color: var(--ink); }
-  .duecard .dmeta .dcat { display: inline-block; margin-right: 5px; padding: 0 5px; font-size: 10px; font-weight: 600; line-height: 1.5; color: var(--teal); border: 1px solid var(--teal); border-radius: 4px; white-space: nowrap; vertical-align: 1px; }
+  /* 퀵 바: 오늘 챙길 것만 한 줄로 알려 주고, 카드 대신 바로 실행(일괄 열기·필터)만 해요.
+     2026-12-17 사용자 요청 — 아래 본문 카드와 똑같은 목록을 위에 또 그려서 손이 안 갔기 때문에,
+     위 영역에는 같은 내용을 다시 그리지 않고 숫자 요약과 원클릭 동작만 남겼어요. */
+  .quick { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 10px; margin: 14px 0 0; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .quick[hidden] { display: none; }
+  .quick .qsum { flex: 1 1 100%; font-size: 12.5px; color: var(--muted); }
+  .quick .qsum b { color: var(--ink); font-weight: 700; }
+  .quick .qsum .hot { color: var(--red); font-weight: 700; }
+  .quick .qacts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .quick .qbtn { padding: 7px 12px; font: 600 13px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  .quick .qbtn:hover:not(:disabled) { border-color: var(--ink); }
+  .quick .qbtn.hot { color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
+  .quick .qbtn:disabled { opacity: .45; cursor: not-allowed; }
+  .quick .qbtn b { font-weight: 700; }
+  .quick .qonly { padding: 6px 11px; font: 600 12px var(--body); color: var(--ink); background: transparent; border: 1px dashed var(--line); border-radius: 999px; cursor: pointer; }
+  .quick .qonly[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-style: solid; border-color: var(--ink); }
+  @media (max-width: 560px) { .quick { padding: 9px 10px; } .quick .qbtn { flex: 1 1 100%; } }
 
   /* 도장 */
   .stamp { flex: none; display: inline-block; min-width: 60px; padding: 6px 4px; text-align: center; font: 400 19px/1.1 var(--display); border: 2px solid var(--line); border-radius: 6px; color: var(--muted); }
@@ -131,6 +118,9 @@
   main { margin-top: 4px; }
   .group { margin-top: 22px; }
   .group h2 { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 0 0 10px; font: 400 21px var(--display); }
+  /* 마감임박순에서 1일 이내 마감을 한 덩어리로 묶는 머리 */
+  .group.d1 { margin-top: 18px; padding: 10px 10px 4px; background: rgba(208, 49, 58, .06); border: 1px solid rgba(208, 49, 58, .28); border-radius: 12px; }
+  .group.d1 h2 { color: var(--red); }
   .gacts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-left: auto; }
   .gbtn { padding: 3px 9px; font: 600 12px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
   .gbtn:hover:not(:disabled) { border-color: var(--ink); }
@@ -156,6 +146,7 @@
   .csub { display: flex; flex-wrap: wrap; gap: 3px 6px; color: var(--muted); font-size: 11px; }
   .tag { padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; }
   .tag.site { font-weight: 600; color: var(--teal); border-color: var(--teal); }
+  .tag.grp { font-weight: 600; color: var(--on-yellow); background: var(--yellow); border-color: var(--yellow); }
   .cacts { margin-top: auto; padding: 6px 8px 8px; display: flex; gap: 6px; }
   .cacts button { flex: 1; padding: 5px 4px; font: 600 11px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
   .cacts .star[aria-pressed="true"] { color: var(--on-yellow); background: var(--yellow); border-color: var(--yellow); }
@@ -218,7 +209,6 @@
     .gallery { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
     .group h2 { font-size: 19px; }
     .gacts { margin-left: 0; }
-    .due { grid-template-columns: 1fr; }
     .list-one .card { gap: 6px; padding: 6px 8px; }
     .list-one .ph { width: 46px; height: 34px; }
     .list-one .obadge { padding: 2px 6px; font-size: 10.5px; }
@@ -226,11 +216,6 @@
     .list-one .csub { display: none; }
     .list-one .cacts button { padding: 4px 6px; font-size: 10.5px; }
     .seg { padding: 6px 10px; font-size: 13px; }
-    .daily > li { flex: 1 1 calc(50% - 3px); min-width: 0; }
-    .dcard { max-width: 100%; padding-right: 8px; }
-    .dcard .t { flex: 1; }
-    .dcard .b { display: none; }
-    .duecard .dday { width: 72px; }
   }
 </style>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27><rect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27#4dabf7%27/><text x=%2750%25%27 y=%2754%25%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27 font-size=%2738%27>🎁</text></svg>">
@@ -258,14 +243,13 @@
     <p id="notice" class="notice" hidden></p>
   </header>
 
-  <section id="pinned" class="urgent" aria-labelledby="pinned-h" hidden>
-    <h2 id="pinned-h">오늘의 데일리 기프트 <span id="pinned-n" class="count"></span></h2>
-    <ul id="pinned-list" class="daily"></ul>
-  </section>
-
-  <section id="soon" class="urgent" aria-labelledby="soon-h" hidden>
-    <h2 id="soon-h">곧 끝나요 <span id="soon-n" class="count"></span></h2>
-    <ul id="soon-list" class="due"></ul>
+  <section id="quick" class="quick" aria-label="오늘 챙길 것" hidden>
+    <p class="qsum" id="qsum"></p>
+    <div class="qacts">
+      <button id="qDueOpen" class="qbtn hot" type="button">⏰ 오늘·D-1 마감 <b id="qDueN">0</b>개 한 번에 열기</button>
+      <button id="qDailyOpen" class="qbtn" type="button">🎁 데일리 기프트 <b id="qDailyN">0</b>개 열기</button>
+      <button id="qDueOnly" class="qonly" type="button" aria-pressed="false">오늘·D-1만 보기</button>
+    </div>
   </section>
 
   <div class="bar">
@@ -281,6 +265,7 @@
       <select id="sort" aria-label="정렬">
         <option value="deadline">마감 임박순</option>
         <option value="new">새로 올라온 순</option>
+        <option value="site">사이트별로 묶기</option>
       </select>
       <label><input type="checkbox" id="onlyStar"> 저장한 것만</label>
     </div>
@@ -304,6 +289,7 @@
       <a href="https://whdhrdus07-beep.github.io/cut-atelier/">컷 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/ai-atelier/">AI 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/beauty-atelier/">뷰티 아틀리에</a>
+      <a href="https://whdhrdus07-beep.github.io/font-atelier/">폰트 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/kkoma-promptkit/">꼬마 프롬프트 제조기</a>
       <a href="https://hwani-portfolio.vercel.app">포트폴리오</a>
       <a href="https://blog.naver.com/whdhrdus07" target="_blank" rel="noopener noreferrer">블로그</a>
@@ -361,7 +347,7 @@
     for (const [k, v] of Object.entries(SITE_HOST)) if (host === k || host.endsWith("." + k)) return v;
     return src || host || "링크";
   };
-  const PINNED_SOURCES = ["Creative Fabrica", "디자인번들"]; // 상단에 항상 고정으로 보여줄 출처
+  // 퀵 바 '데일리 기프트'에 모을 출처는 dailyItems() 안에 있어요 (2026-12-17 이전의 상단 고정 섹션과 같은 셈).
   // 탬퍼몽키 스크립트가 보낸 항목(Creative Fabrica·디자인번들·Creative Market)을 읽어올 Apps Script 웹 앱 주소 (…/exec). 비워두면 안 읽어요.
   const HUB_URL = "https://script.google.com/macros/s/AKfycbwjvfWSvjrNo6O3ULle4ijdKCkF4JdM1TuOLRVExvo3B5IkZgXopjs9wd2zMKbf0ryK/exec";
   const K_STAR = "fih.star", K_DONE = "fih.done"; // 예전 화면과 같은 키를 써서 확인 상태를 그대로 이어받아요
@@ -385,7 +371,7 @@
   };
   const state = {
     items: [], updated: null,
-    tab: "todo", cat: "all", q: "", sort: "deadline", onlyStar: false,
+    tab: "todo", cat: "all", q: "", sort: "deadline", onlyStar: false, quick: null,
     star: new Set(store.get(K_STAR, [])), done: new Set(store.get(K_DONE, [])),
     pick: new Set(),
   };
@@ -476,13 +462,6 @@
     if (n === 0) return h("span", { class: "stamp today" }, "오늘");
     return h("span", { class: "stamp" + (n <= 3 ? " soon" : "") }, "D-" + n);
   }
-  const WEEK = "일월화수목금토";
-  function whenText(iso) {
-    const d = new Date(iso);
-    if (isNaN(d)) return "";
-    const hh = String(d.getHours()).padStart(2, "0"), mm = String(d.getMinutes()).padStart(2, "0");
-    return `${d.getMonth() + 1}/${d.getDate()}(${WEEK[d.getDay()]}) ${hh}:${mm}`;
-  }
 
   // 2026-12-06 사용자 요청으로 크리에이티브 마켓을 다시 보여줘요. 다시 빼려면 아래 두 목록에
   // "creative market" 과 "creativemarket.com" 을 넣으면 돼요.
@@ -505,11 +484,17 @@
     return state.items.filter((it) => {
       if (expired(it)) return false; // 2026-12-12 사용자 요청: 마감 지난 항목은 세 탭 어디에도 안 보이게
       if (!tabOf(it)) return false;
+      if (state.quick === "due" && !isDue1(it)) return false; // 퀵 바의 '오늘·D-1만 보기'
       if (state.cat !== "all" && catOf(it) !== state.cat) return false;
       if (state.onlyStar && !state.star.has(it.id)) return false;
       if (q && !`${it.title} ${it.source} ${(it.tags || []).join(" ")}`.toLowerCase().includes(q)) return false;
       return true;
     });
+  }
+  // 1일 이내(오늘·내일) 마감인가 — 마감임박순 상단 묶음과 퀵 바가 같이 써요.
+  function isDue1(it) {
+    const n = dday(it.deadline);
+    return n !== null && n <= 1;
   }
   function cmp(a, b) {
     if (state.sort === "new") return (b.first_seen || "").localeCompare(a.first_seen || "");
@@ -528,9 +513,16 @@
   function photo(it, attrs = {}, ...extra) {
     const img = safeUrl(it.image);
     return h("button", { type: "button", class: "ph", ...attrs },
-      img ? h("img", { src: img, alt: "", loading: "lazy", referrerpolicy: "no-referrer" })
-          : h("span", { class: "noimg" }, it.title.slice(0, 24)),
+      img ? thumbImg(img, it.title) : h("span", { class: "noimg" }, it.title.slice(0, 24)),
       ...extra);
+  }
+  // 2026-12-17: 외부 이미지가 막히거나 깨져도 브라우저 기본 '깨진 이미지' 대신 제목 첫 글자를 보여줘요.
+  function thumbImg(src, title, cls) {
+    const img = h("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+    img.addEventListener("error", () => {
+      img.replaceWith(h("span", { class: cls || "noimg" }, (title || "?").trim().slice(0, 24) || "?"));
+    }, { once: true });
+    return img;
   }
 
   function toggleStar(id) {
@@ -539,19 +531,7 @@
     render();
   }
 
-  // 체크는 다시 그리지 않고 그 카드만 바꿔서 스크롤이 튀지 않게 해요
-  function setPick(id, on) {
-    on ? state.pick.add(id) : state.pick.delete(id);
-    const li = document.querySelector('.card[data-id="' + CSS.escape(id) + '"]');
-    if (li) {
-      li.classList.toggle("picked", on);
-      const cb = li.querySelector(".pickwrap input");
-      if (cb) cb.checked = on;
-      const pbtn = li.querySelector(".ph");
-      if (pbtn) pbtn.setAttribute("aria-pressed", String(on));
-    }
-    updateBulk();
-  }
+  // 체크는 다시 그리지 않고 그 카드만 바꿔서 스크롤이 튀지 않게 해요 (묶음 선택도 이 함수 하나로)
   function setPickMany(ids, on) {
     for (const id of ids) on ? state.pick.add(id) : state.pick.delete(id);
     for (const li of document.querySelectorAll(".card[data-id]")) {
@@ -565,23 +545,40 @@
     updateBulk();
   }
 
+  // Creative Fabrica 데일리 기프트처럼 한 페이지에 3개가 한 묶음인 항목은
+  // 하나만 골라도 묶음 전체가 함께 선택·해제돼요 (2026-12-17 사용자 요청).
+  function groupIds(it) {
+    if (!it || !it.group) return [it.id];
+    const ids = state.items.filter((x) => x.group === it.group && !expired(x)).map((x) => x.id);
+    return ids.length ? ids : [it.id];
+  }
+  function groupSize(it) {
+    return it && it.group ? groupIds(it).length : 0;
+  }
+  function setPickGrouped(it, on) {
+    const ids = groupIds(it);
+    setPickMany(ids, on);
+    if (on && ids.length > 1) toast("같은 묶음 " + ids.length + "개를 함께 선택했어요");
+  }
+
   function card(it) {
     const n = dday(it.deadline);
     const url = safeUrl(it.url);
-    const isNew = it.first_seen && Date.now() - new Date(it.first_seen) < 864e5;
+    const isNew = it.first_seen && Date.now() - new Date(it.first_seen).getTime() < 864e5;
     const starred = state.star.has(it.id), done = state.done.has(it.id), picked = state.pick.has(it.id);
     const one = LIST_ONE_SOURCES.includes(it.source); // 한 줄 목록은 썸네일 옆에 상시 배지를 따로 세워요
+    const gsize = groupSize(it);
     // 카드의 빈 여백을 눌러도 선택이 토글돼요. 링크·버튼·체크박스는 원래 역할대로 동작해요.
     return h("li", { class: "card" + (done ? " done" : "") + (picked ? " picked" : ""), "data-id": it.id,
       onclick: (e) => {
         if (e.target.closest("a,button,input,label,summary,details")) return;
-        setPick(it.id, !state.pick.has(it.id));
+        setPickGrouped(it, !state.pick.has(it.id));
       } },
-      h("label", { class: "pickwrap", title: "선택" },
+      h("label", { class: "pickwrap", title: gsize > 1 ? "선택 (같은 묶음 " + gsize + "개 함께)" : "선택" },
         h("input", { class: "pick", type: "checkbox", checked: picked, "aria-label": "선택: " + it.title,
-          onchange: (e) => setPick(it.id, e.target.checked) })),
+          onchange: (e) => setPickGrouped(it, e.target.checked) })),
       photo(it, { "aria-pressed": String(picked), "aria-label": "선택 토글: " + it.title,
-        onclick: () => setPick(it.id, !state.pick.has(it.id)) },
+        onclick: () => setPickGrouped(it, !state.pick.has(it.id)) },
         one ? null : stamp(n, it.badge),
         done ? h("span", { class: "flag done" }, "확인") : isNew ? h("span", { class: "flag new" }, "신규") : null),
       h("div", { class: "body" },
@@ -590,42 +587,11 @@
             : h("span", { class: "ctitle" }, it.title),
         h("span", { class: "csub" },
           h("span", { class: "tag site", title: "사이트: " + (it.source || siteName(it)) }, siteName(it)),
+          gsize > 1 ? h("span", { class: "tag grp", title: "하나를 고르면 " + gsize + "개가 함께 선택돼요" }, gsize + "개 묶음") : null,
           (it.tags || []).filter(Boolean).slice(0, 2).map((t) => h("span", { class: "tag" }, t)))),
       h("div", { class: "cacts" },
         h("button", { class: "star", "aria-pressed": String(starred), "aria-label": starred ? "저장 해제" : "저장", onclick: () => toggleStar(it.id) }, starred ? "★ 저장됨" : "☆ 저장"),
         h("button", { onclick: () => applyDone([it.id], !done) }, done ? "되돌리기" : "확인함")));
-  }
-
-  // 오늘의 데일리: 작은 썸네일 + 한 줄 제목 칩
-  function mini(it) {
-    const img = safeUrl(it.image);
-    return h("li", {},
-      h("a", { class: "dcard", href: safeUrl(it.url) || false, target: "_blank", rel: "noopener noreferrer", title: it.title },
-        h("span", { class: "thumb" }, img ? h("img", { src: img, alt: "", loading: "lazy", referrerpolicy: "no-referrer" }) : h("span", { class: "noimg" }, it.title.slice(0, 1))),
-        h("span", { class: "t" }, it.title),
-        it.badge ? h("span", { class: "b" }, it.badge) : null));
-  }
-
-  // 곧 끝나요: 큼직한 디데이 배지 + 작은 썸네일 + 카테고리·사이트 배지
-  function dueCard(it) {
-    const n = dday(it.deadline);
-    const hot = n !== null && n <= 1;
-    const num = n === 0 ? "오늘" : "D-" + n;
-    const cap = n === 0 ? "오늘 마감" : n === 1 ? "내일 마감" : n + "일 남음";
-    const img = safeUrl(it.image);
-    return h("li", {},
-      h("a", { class: "duecard", href: safeUrl(it.url) || false, target: "_blank", rel: "noopener noreferrer", title: it.title + " · " + siteName(it) },
-        h("span", { class: "dday" + (hot ? " hot" : "") },
-          h("span", { class: "num" + (n === 0 ? " word" : "") }, num),
-          h("span", { class: "cap" }, cap)),
-        h("span", { class: "dthumb" },
-          img ? h("img", { src: img, alt: "", loading: "lazy", referrerpolicy: "no-referrer" })
-              : h("span", { class: "dnone" }, (it.title || "?").trim().slice(0, 2))),
-        h("span", { class: "dmain" },
-          h("span", { class: "dtitle" }, it.title),
-          h("span", { class: "dmeta" },
-            h("span", { class: "dcat" }, CAT_NAME[catOf(it)] || "기타"),
-            h("span", { class: "src" }, siteName(it)), " · ", whenText(it.deadline), " 마감"))));
   }
 
   // ─── 사이트 순서 편집: ≡ 핸들을 잡아 위아래로 끌거나 ▲▼ 로 한 칸씩 옮겨요 ───
@@ -775,20 +741,37 @@
     $("#siteOrderBtn").focus();
   }
 
-  function renderPinned() {
-    const items = active().filter((i) => PINNED_SOURCES.includes(i.source) && !state.done.has(i.id));
-    $("#pinned").hidden = !items.length;
-    $("#pinned-n").textContent = items.length ? items.length + "개" : "";
-    $("#pinned-list").replaceChildren(...items.map(mini));
+  // ─── 퀵 바: 오늘 챙길 것만 한 줄로 알려 주고, 카드 대신 바로 실행만 해요 ───
+  // 2026-12-17 사용자 요청: "오늘의 데일리기프트랑 곧 끝나요 탭 … 밑에 내용이랑 중복돼서 손이 안 가".
+  // 위 영역에 본문과 같은 카드를 또 그리지 않고, 숫자 요약 + 원클릭(일괄 열기·필터)만 남겼어요.
+  function dueSoon() {
+    return active().filter((i) => !state.done.has(i.id) && isDue1(i));
   }
-
-  function renderSoon() {
-    const soon = active()
-      .filter((i) => i.source !== "GamePower" && !state.done.has(i.id) && !expired(i) && dday(i.deadline) !== null && dday(i.deadline) >= 0 && dday(i.deadline) <= 3)
-      .sort((a, b) => +new Date(a.deadline) - +new Date(b.deadline)).slice(0, 12);
-    $("#soon").hidden = !soon.length;
-    $("#soon-n").textContent = soon.length ? soon.length + "개" : "";
-    $("#soon-list").replaceChildren(...soon.map(dueCard));
+  function dailyItems() {
+    return active().filter((i) => !state.done.has(i.id) && (
+      (i.source === "Creative Fabrica" && (i.tags || []).includes("데일리 기프트")) || i.source === "디자인번들"));
+  }
+  function renderQuick() {
+    const due = dueSoon(), daily = dailyItems();
+    const todo = active().filter((i) => !state.done.has(i.id));
+    const today = todo.filter((i) => dday(i.deadline) === 0).length;
+    const tomorrow = todo.filter((i) => dday(i.deadline) === 1).length;
+    const week = todo.filter((i) => { const n = dday(i.deadline); return n !== null && n <= 7; }).length;
+    const show = state.tab !== "archive" && (due.length > 0 || daily.length > 0);
+    $("#quick").hidden = !show;
+    if (!show) return;
+    $("#qsum").replaceChildren(
+      "오늘 마감 ", h("b", { class: today ? "hot" : "" }, String(today)),
+      " · 내일 마감 ", h("b", { class: tomorrow ? "hot" : "" }, String(tomorrow)),
+      " · 이번 주 마감 ", h("b", {}, String(week)),
+      " · 미확인 ", h("b", {}, String(todo.length)), "건");
+    $("#qDueN").textContent = String(due.length);
+    $("#qDailyN").textContent = String(daily.length);
+    $("#qDueOpen").disabled = !due.length;
+    $("#qDailyOpen").disabled = !daily.length;
+    const only = state.quick === "due";
+    $("#qDueOnly").setAttribute("aria-pressed", String(only));
+    $("#qDueOnly").textContent = only ? "오늘·D-1만 보는 중 ✕" : "오늘·D-1만 보기";
   }
 
   function renderChips() {
@@ -826,17 +809,33 @@
     }
   }
 
-  function render() {
-    const list = visible().sort(cmp);
+  // 섹션 머리 + 사이트/묶음 단위 일괄 동작
+  function gacts(g, label) {
+    return h("span", { class: "gacts" },
+      h("button", { class: "gbtn primary", type: "button", "aria-label": (label || "") + " 일괄 열기", onclick: () => openMany(g) }, "일괄 열기 (" + g.length + ")"),
+      state.tab === "archive" ? null
+        : h("button", { class: "gbtn", type: "button", "aria-label": (label || "") + " 일괄 확인", onclick: () => applyDone(g.map((i) => i.id), true) }, "일괄 확인 (" + g.length + ")"));
+  }
+
+  // 마감임박순·새 항목순은 사이트 구분 없이 한 줄기로 보고, 1일 이내 마감은 맨 위에 따로 묶어요.
+  function renderFlat(list) {
     const main = $("#list");
-    main.replaceChildren();
-    if (!list.length) {
-      const empty = state.tab === "todo" ? ["미확인 항목이 없어요", "모두 확인했어요. 새 항목이 올라오면 여기에 쌓여요."]
-        : state.tab === "archive" ? ["아직 아카이브가 비어 있어요", "확인함을 누른 항목이 이 탭에 모여요."]
-        : ["조건에 맞는 항목이 없어요", "검색어나 카테고리를 바꿔보세요."];
-      main.append(h("p", { class: "empty" }, h("b", {}, empty[0]), empty[1]));
+    const section = (title, g, cls) => h("section", { class: "group" + (cls ? " " + cls : "") },
+      h("h2", {}, title, h("span", { class: "count" }, g.length + "건"), gacts(g, title)),
+      h("ul", { class: "gallery" }, g.map(card)));
+    if (state.sort === "new") {
+      main.append(section("새로 올라온 순", list, ""));
+      return;
     }
-    // 사이트(출처) 섹션 순서는 ≡ 사이트 순서 시트에서 정한 순서를 따라요.
+    const due = list.filter(isDue1);
+    const rest = list.filter((i) => !isDue1(i));
+    if (due.length) main.append(section("⏰ D-1 마감 임박", due, "d1"));
+    if (rest.length) main.append(section(due.length ? "그 밖의 마감 순" : "마감 순", rest, ""));
+  }
+
+  // 사이트별로 묶기: ≡ 사이트 순서 시트에서 정한 순서대로 사이트 섹션을 놓아요.
+  function renderSites(list) {
+    const main = $("#list");
     const order = siteOrderNow();
     const rank = new Map(order.map((s, idx) => [s, idx]));
     const sources = [...new Set(list.map((i) => i.source))].sort((a, b) => {
@@ -848,13 +847,24 @@
       const g = list.filter((i) => i.source === src);
       if (!g.length) continue;
       main.append(h("section", { class: "group" },
-        h("h2", {}, src, h("span", { class: "count" }, g.length + "건"),
-          h("span", { class: "gacts" },
-            h("button", { class: "gbtn primary", type: "button", "aria-label": src + " 일괄 열기", onclick: () => openMany(g) }, "일괄 열기 (" + g.length + ")"),
-            state.tab === "archive" ? null
-              : h("button", { class: "gbtn", type: "button", "aria-label": src + " 일괄 확인", onclick: () => applyDone(g.map((i) => i.id), true) }, "일괄 확인 (" + g.length + ")")
-          )),
+        h("h2", {}, src, h("span", { class: "count" }, g.length + "건"), gacts(g, src)),
         h("ul", { class: "gallery" + (LIST_ONE_SOURCES.includes(src) ? " list-one" : "") }, g.map(card))));
+    }
+  }
+
+  function render() {
+    const list = visible().sort(cmp);
+    const main = $("#list");
+    main.replaceChildren();
+    if (!list.length) {
+      const empty = state.tab === "todo" ? ["미확인 항목이 없어요", "모두 확인했어요. 새 항목이 올라오면 여기에 쌓여요."]
+        : state.tab === "archive" ? ["아직 아카이브가 비어 있어요", "확인함을 누른 항목이 이 탭에 모여요."]
+        : ["조건에 맞는 항목이 없어요", "검색어나 카테고리를 바꿔보세요."];
+      main.append(h("p", { class: "empty" }, h("b", {}, empty[0]), empty[1]));
+    } else if (state.sort === "site") {
+      renderSites(list);
+    } else {
+      renderFlat(list);
     }
 
     const items = active(); // 탭 숫자·상단 문구도 마감 지난 항목을 빼고 세요
@@ -867,8 +877,7 @@
     const when = state.updated ? new Date(state.updated).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" }) : "-";
     $("#meta").textContent = `마지막 수집 ${when} · 미확인 ${todo}건 · 아카이브 ${items.length - todo}건 · 전체 ${items.length}건`;
 
-    renderPinned();
-    renderSoon();
+    renderQuick();
     renderChips();
     updateBulk();
   }
@@ -1015,6 +1024,15 @@
   $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
   $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
   $("#onlyStar").addEventListener("change", (e) => { state.onlyStar = e.target.checked; render(); });
+  // 퀵 바: 카드 대신 바로 실행해요
+  $("#qDueOpen").addEventListener("click", () => openMany(dueSoon()));
+  $("#qDailyOpen").addEventListener("click", () => openMany(dailyItems()));
+  $("#qDueOnly").addEventListener("click", () => {
+    state.quick = state.quick === "due" ? null : "due";
+    state.pick.clear();
+    render();
+    toast(state.quick === "due" ? "오늘·D-1 마감만 보여줄게요" : "전체를 다시 보여줄게요");
+  });
 
   $("#openSel").addEventListener("click", () => openMany(target()));
   $("#markSel").addEventListener("click", () => {
