@@ -982,6 +982,9 @@
     ];
   }
 
+  // 마감 지난 항목·거르는 출처는 어느 데이터에서 왔든 화면에서 빼요.
+  const keepItem = (it) => !isBanned(it) && !expired(it);
+
   async function load() {
     let items = [], updated = null, ok = false;
     try {
@@ -993,25 +996,9 @@
       ok = true;
     } catch {}
 
-    if (HUB_URL) {   // 탬퍼몽키가 보낸 항목은 없는 것만 더함 (data/items.json 쪽이 매일 갱신되는 원본)
-      try {
-        const r = await fetch(HUB_URL, { cache: "no-store" });
-        if (!r.ok) throw new Error(r.status);
-        const d = await r.json();
-        const byId = new Map(items.map((i) => [i.id, i]));
-        for (const it of d.items || []) if (!byId.has(it.id)) byId.set(it.id, it);
-        items = [...byId.values()];
-        if (d.updated && (!updated || d.updated > updated)) updated = d.updated;
-        ok = true;
-      } catch (e) { console.warn("허브 데이터를 못 읽었어요", e); }
-    }
-
-    // 거르는 출처 목록에 있는 항목은 어느 쪽 데이터에서 왔든 화면에서 빼요.
-    items = items.filter((it) => !isBanned(it));
-
     // 2026-12-12 사용자 요청: 마감이 지난 항목은 목록에서도 빼요(확인한 항목이라도 아카이브에 남기지 않아요).
     // 기준은 화면의 expired() 와 같아요 — 저장된 ★·확인 상태 값은 건드리지 않아요.
-    items = items.filter((it) => !expired(it));
+    items = items.filter(keepItem);
 
     if (ok) {
       state.items = items;
@@ -1023,7 +1010,33 @@
       n.hidden = false;
       n.textContent = "data/items.json을 불러오지 못해 샘플을 보여주는 중이에요. 크롤러를 한 번 실행하면 실제 항목으로 바뀝니다.";
     }
+    // 2026-12-17: 탭 피드(Apps Script)를 기다리느라 화면이 비어 있던 문제 → 로컬 데이터로 먼저 그리고,
+    // 피드는 뒤에 도착하는 대로 더해요(8초 넘게 응답이 없으면 그냥 넘어감).
     render();
+    if (HUB_URL && ok) mergeHubFeed();
+  }
+
+  async function mergeHubFeed() {
+    // 탬퍼몽키가 보낸 항목은 없는 것만 더함 (data/items.json 쪽이 매일 갱신되는 원본)
+    try {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 8000);
+      const r = await fetch(HUB_URL, { cache: "no-store", signal: ctl.signal });
+      clearTimeout(timer);
+      if (!r.ok) throw new Error(r.status);
+      const d = await r.json();
+      const byId = new Map(state.items.map((i) => [i.id, i]));
+      let added = 0;
+      for (const it of d.items || []) {
+        if (byId.has(it.id) || !keepItem(it)) continue;
+        byId.set(it.id, it);
+        added += 1;
+      }
+      if (!added) return;
+      state.items = [...byId.values()];
+      if (d.updated && (!state.updated || d.updated > state.updated)) state.updated = d.updated;
+      render();
+    } catch (e) { console.warn("허브 데이터를 못 읽었어요", e); }
   }
 
   document.querySelectorAll(".seg").forEach((b) => b.addEventListener("click", () => {
