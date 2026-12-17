@@ -547,13 +547,23 @@
 
   // Creative Fabrica 데일리 기프트처럼 한 페이지에 3개가 한 묶음인 항목은
   // 하나만 골라도 묶음 전체가 함께 선택·해제돼요 (2026-12-17 사용자 요청).
+  // items.json 의 group 값을 쓰고, group 이 없는 예전 항목은 같은 날짜 데일리 기프트끼리 묶어요.
+  function groupKey(it) {
+    if (!it) return "";
+    if (it.group) return it.group;
+    if (it.source === "Creative Fabrica" && (it.tags || []).includes("데일리 기프트") && it.deadline) {
+      return "cf-daily-" + String(it.deadline).slice(0, 10);
+    }
+    return "";
+  }
   function groupIds(it) {
-    if (!it || !it.group) return [it.id];
-    const ids = state.items.filter((x) => x.group === it.group && !expired(x)).map((x) => x.id);
+    const key = groupKey(it);
+    if (!key) return [it.id];
+    const ids = state.items.filter((x) => groupKey(x) === key && !expired(x)).map((x) => x.id);
     return ids.length ? ids : [it.id];
   }
   function groupSize(it) {
-    return it && it.group ? groupIds(it).length : 0;
+    return groupKey(it) ? groupIds(it).length : 0;
   }
   function setPickGrouped(it, on) {
     const ids = groupIds(it);
