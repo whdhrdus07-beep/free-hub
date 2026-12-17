@@ -41,8 +41,8 @@ def clean(s):
     return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
 
 
-def make_item(cat, title, url, source, deadline=None, summary="", image="", tags=None):
-    return {
+def make_item(cat, title, url, source, deadline=None, summary="", image="", tags=None, group=None):
+    item = {
         "id": hashlib.sha1(url.encode()).hexdigest()[:12],
         "category": cat,  # game | design | photo | gov | trial
         "title": clean(title),
@@ -53,6 +53,9 @@ def make_item(cat, title, url, source, deadline=None, summary="", image="", tags
         "image": image or "",
         "tags": [t for t in (tags or []) if t],
     }
+    if group:  # 한 페이지에서 같이 받는 묶음(예: Creative Fabrica 데일리 기프트 3개)
+        item["group"] = group
+    return item
 
 
 def parse_deadline(text):
@@ -124,20 +127,97 @@ def epic():
     return out
 
 
+# ── 게임파워 큐레이션 규칙 (2026-12-17 사용자 요청) ──────────────────────
+# "좀 재밋어 보이는거 언어없이 할수잇는거 위주로 띄워줘 재미없어 보이는건 수집x (스토브는 수집)
+#  (게임파워안에 에픽게임즈 스토어는 한국지원x) 공포,레이싱,도트"
+# 게임파워 API 에는 장르 항목이 없어서 제목·플랫폼·설명에 있는 낱말로 판단해요.
+GP_EPIC = ("epic games store", "epic games")   # 에픽게임즈 스토어(모바일 앱 포함)는 한국 미지원 → 제외
+GP_JUNK = (
+    "dlc", "expansion", "season pass", "battle pass", "in-game item", "in game item",
+    "ingame", "coupon", "discount code", "currency", "coin pack", "gem pack", "loot box",
+    "booster", "skin pack", "starter pack", "playtest", "closed beta", "beta key",
+    "soundtrack", "artbook", "wallpaper pack", "free weekend", "demo",
+)  # 게임이 아니라 인게임 아이템·쿠폰·음원이나 알파·베타 모집 같은 것
+GP_LANG = (
+    "visual novel", "text adventure", "text-based", "interactive fiction",
+    "word game", "quiz", "trivia", "typing", "language learning",
+)  # 언어를 읽어야 즐길 수 있는 장르
+GP_GENRES = [
+    ("도트", ("pixel", "pixel-art", "8-bit", "16-bit", "retro", "dot art")),
+    ("레이싱", ("racing", "race", "racer", "drift", "rally", "kart")),
+    ("공포", ("horror", "survival", "scary", "zombie", "ghost", "haunted", "nightmare",
+              "evil", "witch", "creepy", "dark")),
+    ("플랫포머", ("platformer", "platform game", "side-scrolling", "sidescroller", "metroidvania")),
+    ("액션", ("action", "brawler", "beat 'em up", "shooter", "shmup", "bullet hell",
+              "fighting", "hack and slash", "twin-stick")),
+    ("리듬", ("rhythm", "music game")),
+    ("퍼즐", ("puzzle",)),
+    ("아케이드", ("arcade", "roguelike", "rogue-like", "tower defense", "party game", "2d")),
+]
+GP_STOVE = ("stove",)  # 스토브는 장르와 상관없이 수집해요
+
+
+def gp_has(text, words):
+    """낱말이 단어로 들어 있는지만 봐요('race' 가 'trace' 에 걸리지 않게)."""
+    for w in words:
+        if re.search(r"(?<![0-9a-z])" + re.escape(w) + r"(?![0-9a-z])", text):
+            return True
+    return False
+
+
+def gp_verdict(title, platforms, desc, url=""):
+    """게임파워 항목 하나를 수집할지 정해요 → (남길까, 장르 태그, 이유).
+
+    예전 items.json 에 남아 있는 항목도 같은 규칙으로 정리할 때 함께 써요.
+    """
+    text = " ".join(str(x or "") for x in (title, platforms, desc, url)).lower()
+    plat = str(platforms or "").lower()
+    if gp_has(text, GP_EPIC):
+        return False, [], "에픽게임즈 스토어(한국 미지원)"
+    if gp_has(text, GP_JUNK):
+        return False, [], "인게임 아이템·쿠폰·행사성"
+    if gp_has(text, GP_LANG):
+        return False, [], "언어 부담 큰 장르"
+    if re.search(r"requires?\s+\d+\s*(arp|points?|tokens?)", text):
+        return False, [], "포인트를 모아야 받는 키"
+    stove = gp_has(text, GP_STOVE)
+    # VR 기기에서만 돌아가는 항목은 휴대폰·PC 로 못 하니 빼요.
+    if not stove and "pc" not in plat and re.search(r"(?<![0-9a-z])vr(?![0-9a-z])", plat):
+        return False, [], "VR 기기 전용"
+    genres = [ko for ko, words in GP_GENRES if gp_has(text, words)]
+    if not (stove or genres):
+        return False, [], "재밌어 보이는 장르 신호 없음"
+    tags = (["스토브"] if stove else []) + genres[:2]
+    return True, tags, "OK"
+
+
 def gamerpower():
-    """GamePower 무료 배포 게임 (Steam, GOG, Ubisoft 등)"""
+    """게임파워 무료 배포 게임 — 2026-12-17 사용자 요청으로 큐레이션해서 모아요.
+
+    "게임파워는 좀 재밋어 보이는거 언어없이 할수잇는거 위주로 띄워줘 재미없어 보이는건 수집x
+     (스토브는 수집) (게임파워안에 에픽게임즈 스토어는 한국지원x) 공포,레이싱,도트"
+    → 남길지 버릴지는 아래 gp_verdict() 가 정해요.
+    """
     r = S.get("https://www.gamerpower.com/api/giveaways", params={"type": "game"}, timeout=20)
     r.raise_for_status()
     out = []
     for g in r.json():
         if g.get("status") != "Active":
             continue
+        keep, genre_tags, why = gp_verdict(
+            g.get("title", ""), g.get("platforms", ""), g.get("description", ""),
+            g.get("open_giveaway_url", ""),
+        )
+        if not keep:
+            print(f"  · 게임파워 제외: {g.get('title', '')[:60]} ({why})")
+            continue
         end = g.get("end_date")
         dl = None
         if end and end != "N/A":
             dl = datetime.strptime(end, "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
         worth = g.get("worth")
-        tags = [p.strip() for p in (g.get("platforms") or "").split(",")][:2]
+        tags = [p.strip() for p in (g.get("platforms") or "").split(",") if p.strip()][:2]
+        tags += genre_tags
         if worth and worth != "N/A":
             tags.append(f"정가 {worth}")
         out.append(
@@ -218,6 +298,35 @@ def crawl_html(src):
     return out
 
 
+def creativefabrica_deadline():
+    """데일리 기프트는 매일 15:00(KST)에 새로 바뀌어요 → 지금 묶음의 마감 시각."""
+    n = now()
+    due = n.replace(hour=15, minute=0, second=0, microsecond=0)
+    if due <= n:
+        due += timedelta(days=1)
+    return due
+
+
+def cf_og_image(product_url):
+    """크리에이티브 패브리카는 서버 요청을 403 으로 막아서, 상품 사진은 공개 메타 수집 서비스로 가져와요.
+
+    실패하면 빈 글자를 돌려주고, 화면은 제목 첫 글자 카드로 대신 보여줘요.
+    """
+    try:
+        from urllib.parse import quote
+        api = ("https://api.microlink.io/?url=" + quote(product_url, safe="")
+               + "&data.image.selector=" + quote('meta[property="og:image"]', safe="")
+               + "&data.image.attr=content")
+        r = S.get(api, timeout=45)
+        r.raise_for_status()
+        img = ((r.json().get("data") or {}).get("image") or {})
+        url = img.get("url") if isinstance(img, dict) else img
+        return url if isinstance(url, str) and url.startswith("http") else ""
+    except Exception as e:
+        print(f"  (CF 상품 사진 못 가져옴: {product_url} — {e})")
+        return ""
+
+
 def creativefabrica_daily():
     """Creative Fabrica 데일리 기프트(폰트/그래픽/크래프트 3개).
 
@@ -234,13 +343,18 @@ def creativefabrica_daily():
     slugs = re.findall(r'"slug\\?":\\?"(.*?)\\?"', html)
     imgs = re.findall(r'"(?:thumbnail|image|imageUrl)\\?":\\?"(https:[^"\\]+)', html)
     # 3그룹(폰트/그래픽/크래프트) x [받을 선물, 추천1, 추천2] 순서라 0,3,6번째가 실제 선물
+    due = creativefabrica_deadline()
+    group = "cf-daily-" + due.strftime("%Y-%m-%d")
     out = []
     for i in (0, 3, 6):
         if i >= len(names) or not names[i]:
             continue
         url = f"https://www.creativefabrica.com/product/{slugs[i]}/" if i < len(slugs) else "https://www.creativefabrica.com/daily-gifts"
         img = imgs[i] if i < len(imgs) else ""
-        out.append(make_item("design", names[i], url, "Creative Fabrica", None, "", img, ["데일리 기프트"]))
+        if not img.startswith("http"):
+            img = cf_og_image(url)  # 페이지에서 못 뽑았으면 상품 사진을 따로 찾아요
+        out.append(make_item("design", names[i], url, "Creative Fabrica", due, "", img,
+                             ["데일리 기프트"], group=group))
     return out
 
 
@@ -682,6 +796,12 @@ def merge(old, fresh, t):
     for it in old.values():
         if is_banned(it):
             continue  # 거르는 출처로 정한 항목은 예전 목록에 남아 있어도 걷어내요
+        # 2026-12-17: 게임파워 큐레이션 규칙(에픽 제외·잡화 제외·장르 위주)에 안 맞는 예전 항목도 걷어내요.
+        if str(it.get("source", "")).strip() == "GamePower":
+            keep_ok, _, _ = gp_verdict(it.get("title", ""), " ".join(it.get("tags") or []),
+                                       it.get("summary", ""), it.get("url", ""))
+            if not keep_ok:
+                continue
         dl = datetime.fromisoformat(it["deadline"]) if it.get("deadline") else None
         if it.get("pinned"):
             # 2026-12-12 사용자 요청: 마감이 있는 pinned 항목은 마감되면 정리해요(상시 항목은 deadline 이 없어요).
