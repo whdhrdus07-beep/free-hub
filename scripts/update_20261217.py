@@ -28,10 +28,8 @@ for it in items:
         continue
     worth = [t for t in (it.get("tags") or []) if str(t).startswith("정가")]
     base = [t for t in (it.get("tags") or []) if not str(t).startswith("정가")]
-    for g in genre_tags:
-        if g not in base:
-            base.append(g)
-    it["tags"] = base + worth
+    # 장르 태그를 앞에 놓아 카드에서 바로 보이게 해요.
+    it["tags"] = genre_tags + [t for t in base if t not in genre_tags] + worth
     kept.append(it)
 
 # Creative Fabrica 데일리 기프트는 하루 3개가 한 묶음

@@ -216,8 +216,8 @@ def gamerpower():
         if end and end != "N/A":
             dl = datetime.strptime(end, "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
         worth = g.get("worth")
-        tags = [p.strip() for p in (g.get("platforms") or "").split(",") if p.strip()][:2]
-        tags += genre_tags
+        # 카드에는 앞의 두 태그만 보여서, 장르(공포·레이싱·도트)를 먼저 놓고 플랫폼을 뒤에 둬요.
+        tags = genre_tags + [p.strip() for p in (g.get("platforms") or "").split(",") if p.strip()][:2]
         if worth and worth != "N/A":
             tags.append(f"정가 {worth}")
         out.append(
