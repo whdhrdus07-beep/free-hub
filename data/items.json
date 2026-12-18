@@ -1,2425 +1,2663 @@
 {
- "updated": "2026-12-18T12:49:19.318325+09:00",
- "items": [
-  {
-   "id": "bc264f819b0f",
-   "category": "game",
-   "title": "Strange Antiquities",
-   "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
-   "source": "Epic Games",
-   "deadline": "2026-12-11T01:00:00+09:00",
-   "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to",
-   "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2b4b12177b6d",
-   "category": "design",
-   "title": "Christy - Winter Font",
-   "url": "https://fontbundles.net/free-font-of-the-week",
-   "source": "디자인번들",
-   "deadline": "2026-12-12T00:00:00+09:00",
-   "summary": "겨울 무드 스크립트 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/1-78927f4a106446368ff035a0c0b9af93c3e7ddd0b595160bc7224c90ad7f7b02.jpg",
-   "tags": [
-    "이번 주 무료",
-    "폰트"
-   ],
-   "first_seen": "2026-12-05T18:25:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "248e65e012bd",
-   "category": "game",
-   "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
-   "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-   "source": "GamePower",
-   "deadline": "2026-12-12T08:59:00+09:00",
-   "summary": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-   "image": "https://www.gamerpower.com/offers/1/61b24798b4c85.jpg",
-   "tags": [
-    "액션",
-    "아케이드",
-    "PC",
-    "Steam",
-    "정가 $14.99"
-   ],
-   "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "Good Star",
-   "url": "https://www.creativefabrica.com/product/good-star/",
-   "summary": "12/11 데일리 기프트(폰트) — Creative Fabrica Fonts의 폰트. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/28/Good-Star-Fonts-54974138-1-1-312x208.png",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "id": "09ff4b5d54b3",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-12"
-  },
-  {
-   "category": "design",
-   "title": "Made with Christmas Magic",
-   "url": "https://www.creativefabrica.com/product/made-with-christmas-magic/",
-   "summary": "12/11 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 그래픽. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/18/Made-With-Magic-Graphics-135735773-1-312x208.png",
-   "tags": [
-    "그래픽",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "id": "1ccbfd415ff6",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-12"
-  },
-  {
-   "category": "design",
-   "title": "Merry Christmas with Coastal Decor",
-   "url": "https://www.creativefabrica.com/product/merry-christmas-with-coastal-decor/",
-   "summary": "12/11 데일리 기프트(크래프트) — Creative Fabrica Crafts의 코스탈 크리스마스 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2021/11/01/1635799738/Merry-Christmas-with-coastal-decor-312x208.jpg",
-   "tags": [
-    "크래프트",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "id": "1e33247d700f",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-12T15:00:00+09:00",
-   "first_seen": "2026-12-11T18:20:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-12"
-  },
-  {
-   "id": "5584feebe00b",
-   "category": "design",
-   "title": "Toast Bread",
-   "url": "https://www.creativefabrica.com/product/toast-bread/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-13T15:00:00+09:00",
-   "summary": "12/12 데일리 기프트(폰트) — Creative Fabrica Fonts의 동글동글 토스트 감성 디스플레이 폰트. 상업용 라이선스 포함, 12/13 15:00까지 24시간 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2024/05/16/Toast-Bread-Fonts-97742046-1-312x208.png",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-13"
-  },
-  {
-   "id": "cd36a9f9aa80",
-   "category": "design",
-   "title": "Christmas Lights Dog",
-   "url": "https://www.creativefabrica.com/product/christmas-lights-dog/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-13T15:00:00+09:00",
-   "summary": "12/12 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 전구를 뒤집어쓴 강아지 일러스트. 상업용 라이선스 포함, 12/13 15:00까지 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/17/Christmas-Lights-Dog-Graphics-135689032-1-312x208.png",
-   "tags": [
-    "그래픽",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-13"
-  },
-  {
-   "id": "6072e83eef5b",
-   "category": "design",
-   "title": "The Magic of Christmas is Not in the Presents but in His Presence",
-   "url": "https://www.creativefabrica.com/product/the-magic-of-christmas-is-not-in-the-presents-but-in-his-presence-2/",
-   "source": "Creative Fabrica",
-   "deadline": "2026-12-13T15:00:00+09:00",
-   "summary": "12/12 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 문구 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/13 15:00까지 무료.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2020/11/09/1604957286/The-magic-of-christmas-is-not-in-the-presents-but-312x208.jpg",
-   "tags": [
-    "크래프트",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-13"
-  },
-  {
-   "id": "5f2c7ce17f7f",
-   "category": "design",
-   "title": "Pro Authentication – Secure User Auth API",
-   "url": "https://www.codester.com/items/59105/pro-authentication-secure-user-auth-api",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/059/59105/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "9947aa2a98b7",
-   "category": "design",
-   "title": "Gas Delivery Boy – WordPress Plugin",
-   "url": "https://www.codester.com/items/58495/gas-delivery-boy-wordpress-plugin",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58495/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "34c313fa1e6c",
-   "category": "design",
-   "title": "Email Follow-up Automation - Sales Sequences",
-   "url": "https://www.codester.com/items/58423/email-follow-up-automation-sales-sequences",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58423/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "287a4793d02b",
-   "category": "design",
-   "title": "SheetMate – Excel Automation Tool Python",
-   "url": "https://www.codester.com/items/57601/sheetmate-excel-automation-tool-python",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/057/57601/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "Yay It's Sunday",
-   "url": "https://www.creativefabrica.com/product/yay-its-sunday/",
-   "summary": "12/13 데일리 기프트(폰트) — Creative Fabrica Fonts의 꽃·잎 장식이 들어간 장식용 폰트. 상업용 라이선스 포함, 12/14 15:00까지 24시간 무료.",
-   "image": "https://cdn.creativefabrica.com/2022/05/06/Yay-Its-Sunday-Fonts-30131087-1-1.png",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "deadline": "2026-12-14T15:00:00+09:00",
-   "id": "b88d3ff94d67",
-   "source": "Creative Fabrica",
-   "first_seen": "2026-12-13T18:15:30+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-14"
-  },
-  {
-   "category": "design",
-   "title": "Heart Safe Note",
-   "url": "https://www.creativefabrica.com/product/heart-safe-note/",
-   "summary": "12/13 데일리 기프트(그래픽) — Everglyph Designs의 하트 메모 그래픽. 상업용 라이선스 포함, 12/14 15:00까지 무료.",
-   "image": "https://cdn.creativefabrica.com/2025/07/18/Heart-Safe-Note-Graphics-126434835-1.png",
-   "tags": [
-    "그래픽",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "deadline": "2026-12-14T15:00:00+09:00",
-   "id": "de75ebec0389",
-   "source": "Creative Fabrica",
-   "first_seen": "2026-12-13T18:15:30+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-14"
-  },
-  {
-   "category": "design",
-   "title": "Christmas Glass Can Wrap 16 Oz",
-   "url": "https://www.creativefabrica.com/product/christmas-glass-can-wrap-16-oz/",
-   "summary": "12/13 데일리 기프트(크래프트) — Creative Fabrica Crafts의 16oz 유리컵 랩 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/14 15:00까지 무료.",
-   "image": "https://cdn.creativefabrica.com/2022/07/24/Christmas-Glass-Can-Wrap-16-oz-Graphics-34742945-1.jpg",
-   "tags": [
-    "크래프트",
-    "크리스마스",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "deadline": "2026-12-14T15:00:00+09:00",
-   "id": "05b761c87a60",
-   "source": "Creative Fabrica",
-   "first_seen": "2026-12-13T18:15:30+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-14"
-  },
-  {
-   "id": "c4d1ac71e09c",
-   "category": "design",
-   "title": "Eyesome - Modern Font Duo (Only Fonts)",
-   "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). 모던 세리프·스크립트 폰트 듀오. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/mwT8JKKPwDTBQJJnGD4LTLFMtwwTwKo8mIgant6IDkE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzUvNC1vLnBuZw?1651480708",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "7c301a6f90ee",
-   "category": "design",
-   "title": "Workbook Creator CANVA (creathrivestudio)",
-   "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). Canva용 워크북 제작 템플릿. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "fcc041b4ae8f",
-   "category": "design",
-   "title": "Après-Ski Clipart (Teresa Art Store)",
-   "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). 겨울 스키장 테마 클립아트. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/M2tnsG5sVwDxQ_zJEQ-RUz7Rt-DPzcLQr31_KW9Gce4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjYvcHJldmlld18wMS1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "7cd7dfa63c4e",
-   "category": "design",
-   "title": "Retro Groovy Merry Christmas (semenova.sense)",
-   "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). 레트로 그루비 스타일 크리스마스 그래픽. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/hgVOSi-N5LdkGr5cCsNWhr7NUQOrmsz6BIO9A2se1VE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjUvNTE2NTIvNTE2NTI4NDQvcHJlc2VudC0wMS1vLnBuZyMxNzI3MTU1NjI5?1727155629",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2354807ba437",
-   "category": "3d",
-   "title": "Toy Maker's Workshop Environment",
-   "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "Switchboard Studios · 3D 모델",
-   "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/b3f7ed36-0e62-4c30-a2f1-e926c1ad50ae.jpg",
-   "tags": [
-    "기간한정 무료",
-    "3D 모델",
-    "원래 $11.99"
-   ],
-   "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f5b8e6f0ada8",
-   "category": "3d",
-   "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
-   "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "BitProtectStudio · 툴·플러그인",
-   "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/8ce26935-bc18-4cfa-b6ab-64419723ed46.jpg",
-   "tags": [
-    "기간한정 무료",
-    "툴·플러그인",
-    "원래 $21.24"
-   ],
-   "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "836ff2225ee5",
-   "category": "3d",
-   "title": "Modular Subway Tunnels",
-   "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "Abandoned World · 3D 모델",
-   "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/98930884-0aed-485f-99e3-974a34ee57a1.jpg",
-   "tags": [
-    "기간한정 무료",
-    "3D 모델",
-    "원래 $17.99"
-   ],
-   "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "ace8c38dfbd3",
-   "category": "3d",
-   "title": "크리스마스 홈파티 상차림 (돈드로우 · 스케치업)",
-   "url": "https://dontdraw.com/itemDetail.html?pdIdx=2634",
-   "source": "돈드로우",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "2026-12-01~12-15 기간한정 무료배포(오늘 마감). 크리스마스 테이블보·스프·빵·샴페인·케이크·눈사람 디저트 SKP 소품 2개(137.72MB). 개인·상업 웹툰/출판/일러스트 사용 가능, 변형 공유·재배포·재판매 금지. 돈드로우 무료 회원 로그인 후 0원 다운로드.",
-   "image": "https://dontdraw.com/_upload_file/20250314141120_Zq4.png",
-   "tags": [
-    "스케치업",
-    "3D 소품",
-    "크리스마스",
-    "오늘 마감"
-   ],
-   "first_seen": "2026-12-15T19:05:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "6511028643b0",
-   "category": "game",
-   "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
-   "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-16T08:59:00+09:00",
-   "summary": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
-   "image": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
-   "tags": [
-    "아케이드",
-    "PC",
-    "Steam",
-    "정가 $6.99"
-   ],
-   "first_seen": "2026-12-15T22:40:58.953465+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "bdd4f57f275f",
-   "url": "https://www.creativefabrica.com/product/funny-star/",
-   "title": "Funny Star",
-   "source": "Creative Fabrica",
-   "category": "design",
-   "deadline": "2026-12-16T15:00:00+09:00",
-   "summary": "12/15 데일리 기프트(폰트) — Creative Fabrica Fonts의 별 장식이 들어간 장식용 폰트. 상업용 라이선스 포함, 12/16 15:00까지 24시간 무료.",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "image": "https://cdn.creativefabrica.com/2024/05/14/Funny-Star-Fonts-97606342-1.png",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-16"
-  },
-  {
-   "id": "baec037ed031",
-   "url": "https://www.creativefabrica.com/product/try-again-tomorrow-radiant-mantra/",
-   "title": "Try Again Tomorrow, Radiant Mantra",
-   "source": "Creative Fabrica",
-   "category": "design",
-   "deadline": "2026-12-16T15:00:00+09:00",
-   "summary": "12/15 데일리 기프트(그래픽) — Everglyph Designs의 문구·포스터형 그래픽. 상업용 라이선스 포함, 12/16 15:00까지 24시간 무료. (상품 URL은 슬러그 기준, 페이지 제목 미확인)",
-   "tags": [
-    "그래픽",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "image": "https://cdn.creativefabrica.com/2026/02/06/Try-Again-Tomorrow-Radiant-Mantra-Graphics-141854368-1.png",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-16"
-  },
-  {
-   "id": "56481c3e8066",
-   "url": "https://www.creativefabrica.com/product/christmas-sloth-kawaii/",
-   "title": "Christmas Sloth Kawaii",
-   "source": "Creative Fabrica",
-   "category": "design",
-   "deadline": "2026-12-16T15:00:00+09:00",
-   "summary": "12/15 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 나무늘보 SVG·PNG·DXF·EPS 커팅 파일. 상업용 라이선스 포함, 12/16 15:00까지 24시간 무료. (상품 URL은 슬러그 기준, 페이지 제목 미확인)",
-   "tags": [
-    "크래프트",
-    "데일리 기프트",
-    "24시간",
-    "SVG"
-   ],
-   "image": "",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-16"
-  },
-  {
-   "id": "a97e6a11c64f",
-   "category": "3d",
-   "title": "농구공 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-100",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "a92699e3c193",
-   "category": "3d",
-   "title": "축구공 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-99",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/4dea3ee3-6351-40d9-a76e-89a5173dca4a-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "d6b5981c9f1f",
-   "category": "3d",
-   "title": "야구공·야구배트 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-98",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/9402cb9c-59a2-49a1-8467-4fb442cf8caa-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "32b6e05a6269",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330817",
-   "title": "【한정 기간 무료 제공】효과음 모음집4 (공격력센주인님)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": "2026-12-17T00:00:00+09:00",
-   "summary": "2026-12-15 공개, 12/17 자정 유료 전환 예정인 한정 기간 무료. 웹툰·만화용 효과음(의성어) 모음집, 수정하기 쉽게 벡터 레이어로 작성. 획을 겹쳐 쓴 효과음은 확대·축소 시 래스터화 권장. 클튜 소재집.",
-   "tags": [
-    "클립스튜디오",
-    "효과음",
-    "웹툰 소재",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/17/08/2330817/thumbnail?1797325904",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "1e1bc82a4fc9",
-   "url": "https://www.creativefabrica.com/product/stay-fair/",
-   "title": "Stay Fair",
-   "source": "Creative Fabrica",
-   "category": "design",
-   "deadline": "2026-12-17T15:00:00+09:00",
-   "summary": "12/16 데일리 기프트(폰트) — Creative Fabrica Fonts의 모던 세리프 폰트. 상업용 라이선스 포함, 12/17 15:00까지 24시간 무료.",
-   "tags": [
-    "폰트",
-    "데일리 기프트",
-    "24시간"
-   ],
-   "image": "https://cdn.creativefabrica.com/2025/10/03/Stay-Fair-Fonts-132229997-1.png",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-17"
-  },
-  {
-   "id": "aa934aba297a",
-   "url": "https://www.creativefabrica.com/product/holiday-mischief-christmas-elf/",
-   "title": "Holiday Mischief Christmas Elf",
-   "source": "Creative Fabrica",
-   "category": "design",
-   "deadline": "2026-12-17T15:00:00+09:00",
-   "summary": "12/16 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 엘프 카와이 그래픽(PNG·SVG). 상업용 라이선스 포함, 12/17 15:00까지 24시간 무료.",
-   "tags": [
-    "그래픽",
-    "데일리 기프트",
-    "24시간",
-    "SVG"
-   ],
-   "image": "https://cdn.creativefabrica.com/2025/11/12/Holiday-Mischief-Elf-Graphics-135317447-1.png",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-17"
-  },
-  {
-   "id": "aa31bd2a58e8",
-   "url": "https://www.creativefabrica.com/product/christmas-post-card-vintage-ephemera-santa-claus-2/",
-   "title": "Christmas Post Card, Vintage Ephemera - Santa Claus",
-   "source": "Creative Fabrica",
-   "category": "design",
-   "deadline": "2026-12-17T15:00:00+09:00",
-   "summary": "12/16 데일리 기프트(크래프트) — Creative Fabrica Crafts의 빈티지 산타 크리스마스 엽서 커팅 파일(SVG·투명 PNG·DXF·EPS). 상업용 라이선스 포함, 12/17 15:00까지 24시간 무료. (12/8 데일리 기프트와 같은 상품이 다시 올라옴)",
-   "tags": [
-    "크래프트",
-    "데일리 기프트",
-    "24시간",
-    "SVG"
-   ],
-   "image": "https://cdn.creativefabrica.com/2022/12/26/1672088453/Christmas-Post-Card-Vintage-Ephemera-Santa-Claus.jpg",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "group": "cf-daily-2026-12-17"
-  },
-  {
-   "id": "0795358541e4",
-   "category": "trial",
-   "title": "[팬콜/누적1억] 다시만나는 가을 숲향기 (누아블랑)",
-   "url": "https://tumblbug.com/8202",
-   "source": "텀블벅 체험단",
-   "deadline": "2026-12-17T23:59:00+09:00",
-   "summary": "누아블랑 향기 라인 프리오더(~12/17). 같은 브랜드의 새 프로젝트 '봄숲속 향기'(8203)도 알림신청 중.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzc3OGI1MTZjLTdhMDEtNGY3Ny04YWFjLTkzZDY4YWY4MTU2MC9iNjU0NzcwZC1iZmJjLTQ4YzctODBmMy01ZjJjYzM4MDIxNDguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NDY1LCJoZWlnaHQiOjQ2NSwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOm51bGx9LCJyb3VuZENyb3AiOmZhbHNlLCJyb3RhdGUiOm51bGx9fQ==",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f78acb31a2c3",
-   "category": "game",
-   "title": "Skull and Bones Deluxe Edition",
-   "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
-   "source": "Epic Games",
-   "deadline": "2026-12-18T01:00:00+09:00",
-   "summary": "Skull and Bones Deluxe Edition",
-   "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-17T21:18:27.273875+09:00",
-   "notified": false
-  },
-  {
-   "id": "39696e1e5ede",
-   "category": "design",
-   "title": "The Christmas Joy Plus Bundle - Pack of 25 Exciting Designs",
-   "url": "https://designbundles.net/free-design-of-the-week",
-   "source": "디자인번들",
-   "deadline": "2026-12-19T00:00:00+09:00",
-   "summary": "이번 주 무료 디자인(12/12 교체) — 크리스마스 디자인 25종 묶음, SVG. 프리미엄 라이선스(상업·개인용).",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
-   "tags": [
-    "이번 주 무료",
-    "SVG",
-    "크리스마스"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "421385e81f8c",
-   "category": "design",
-   "title": "Elfie - Free Font Of The Week",
-   "url": "https://fontbundles.net/free-font-of-the-week",
-   "source": "디자인번들",
-   "deadline": "2026-12-19T00:00:00+09:00",
-   "summary": "이번 주 무료 폰트(12/12 교체) — 엘프 감성 장식 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/95df11aa1466d4369831d8f4dc141c4f735989833fcc1ebdca821c075930775c.jpg",
-   "tags": [
-    "이번 주 무료",
-    "폰트",
-    "크리스마스"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "33365d700077",
-   "category": "game",
-   "title": "My Time at Sandrock",
-   "url": "https://store.epicgames.com/ko/p/my-time-at-sandrock",
-   "source": "Epic Games",
-   "deadline": "2026-12-19T01:00:00+09:00",
-   "summary": "My Time at Sandrock",
-   "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-18T06:45:11.171279+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "a9bcc2b71d3b",
-   "category": "design",
-   "title": "400 Standard User Interface Icons",
-   "url": "https://www.codester.com/items/51496/400-standard-user-interface-icons",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/051/51496/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "d2ba1c79c297",
-   "category": "design",
-   "title": "Restaurant Signboard Mockup PSD",
-   "url": "https://www.codester.com/items/48648/restaurant-signboard-mockup-psd",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/048/48648/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "15ffa232c9ca",
-   "category": "design",
-   "title": "White Frame And Laptop on Warm Interior - Mockup",
-   "url": "https://www.codester.com/items/47859/white-frame-and-laptop-on-warm-interior-mockup",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/047/47859/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "94ef73c84484",
-   "category": "design",
-   "title": "500 Mobile App Vector icons",
-   "url": "https://www.codester.com/items/40442/500-mobile-app-vector-icons",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/040/40442/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "b8d1ff71b968",
-   "category": "game",
-   "title": "MOLOKAUST (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-21T08:59:00+09:00",
-   "summary": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-   "image": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
-   "tags": [
-    "공포",
-    "PC",
-    "Itch.io",
-    "정가 $10.00"
-   ],
-   "first_seen": "2026-12-17T05:44:52.599814+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "e468b8a98975",
-   "url": "https://creativemarket.com/ThaismotaCreativeCo/291940100-Watercolor-Christmas-Botanicals",
-   "title": "Watercolor Christmas Botanicals",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/k-hvyoqF-aV4PrmhSePvQSWsndc6pGh-sCSDvyFJf1k/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjYvNTQ2NjUvNTQ2NjU3NTcvMS1vLnBuZyMxNzYyNjQ5MjY1?1762649265",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "6df969b94e6c",
-   "url": "https://creativemarket.com/LorenSchmidtStudio/5336069-Carter-An-All-Caps-Serif-Font",
-   "title": "Carter - An All Caps Serif Font",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/GbJRqTCB4BkSEpRHpFnT_IG6f_WjzUlK8WXyHouLMQQ/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzExMDkvMTEwOTAvMTEwOTAyOTAvY3JlYXRpdmUtbWFya2V0LWxpc3RpbmdzLTMuMjgtby5wbmc?1633458834",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "2281c1f4f3c9",
-   "url": "https://creativemarket.com/Mahesans.Co/291930089-Sherlock-%E2%80%93-Elegant-Classic-Serif",
-   "title": "Sherlock – Elegant Classic Serif",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/dL74mg4Xv_uB7HcWysR_sb1exTaaMBfT2Zis8y9JnWA/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjMvNTQ2MzIvNTQ2MzI3ODcvNC1vLmpwZyMxNzYyMTc4NTA4?1762178508",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "383624f0c6f0",
-   "url": "https://creativemarket.com/J.Studio/42226670-Glass-Displacer-for-Photoshop",
-   "title": "Glass Displacer for Photoshop",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/am-UdpwApJMd4sRWqj9mzHOACtw_mQR5npDWkeHrm58/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzQ4OTAvNDg5MDUvNDg5MDUwMTUvMS1vLmpwZw?1694524121",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "72329f2aee7f",
-   "category": "game",
-   "title": "TTPK (Stove) Giveaway",
-   "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-23T08:59:00+09:00",
-   "summary": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
-   "image": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
-   "tags": [
-    "스토브",
-    "도트",
-    "액션",
-    "PC",
-    "정가 $2.99"
-   ],
-   "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "cbf0504e201b",
-   "category": "trial",
-   "title": "눈떠보니 수인 미녀들이 나를 기다린다 (쪼물락 스튜디오)",
-   "url": "https://tumblbug.com/sumina",
-   "source": "텀블벅 체험단",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "summary": "쪼물락 스튜디오 땅따먹기 퍼즐, 191%·955,500원·16일 남음(12/24 마감).",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzhmZTY1ODI1LTJkMTgtNDM4Yi1iZmY5LTYzODAzOWU0MjYzNi9hYTI2YjU2YS00YzI2LTQ1NDktYTE2YS02YjI3YmEyMWNlYzEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "a98d77b23500",
-   "category": "design",
-   "title": "후광부터 문양까지 〈헤일로소재〉 무료 소재 (패턴브러쉬 40종)",
-   "url": "https://tumblbug.com/halo_1",
-   "source": "텀블벅",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "summary": "웹툰배경제작소 펀딩(692% 달성) 기념 무료 공개분 — 패턴브러쉬 자개 20종 + 라인 20종(.sut), 프로젝트 소개의 Pattern Brush40 다운로드에서 받기. 후원 여부와 무관하게 무료, 상업·비상업 사용 가능(재배포·양도 금지).",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzRkMGE0YTY3LTJjZjYtNDUxZi1hNTI3LTg1Y2FkNmRlOWEwZS9hODcxMmMxNy00ODYwLTRlN2ItYjJjYy01ZTM3YmNhYjE5NGYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "클립스튜디오",
-    "패턴브러쉬",
-    "웹툰 소재",
-    "무료 배포"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "4355ecec7030",
-   "category": "etc",
-   "title": "DearOrbit — 일정·가계부·메모 통합 관리 프로그램 (12/25까지 무료)",
-   "url": "https://www.postype.com/@whit5water/post/23848026",
-   "source": "포스타입",
-   "deadline": "2026-12-25T00:00:00+09:00",
-   "summary": "2026-12-12 공개, 12/25 자정까지 무료(이후 배포 미정). 일정·가계부·달력·메모·갤러리·테마 꾸미기·유튜브 노래재생·항목별 스티커를 한 프로그램에 담았고 안 쓰는 메뉴는 끌 수 있음. Windows x64 실행 파일 78.7MB.",
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/08/36/8e1fd816604900448004847676.gif?w=1000&h=500&q=65",
-   "tags": [
-    "자작 프로그램",
-    "일정관리",
-    "Windows",
-    "기간한정 무료"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "cac283a464ac",
-   "category": "3d",
-   "title": "Inspection System Pro by Moonville",
-   "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-29T23:59:00+09:00",
-   "summary": "Moonville Entertainment · game-system",
-   "image": "https://media.fab.com/image_previews/gallery_images/b5b38a1e-ab77-461c-8699-dc6dcd470e10/433ebab0-acd2-4a4a-a985-5796f3629b54.jpg",
-   "tags": [
-    "기간한정 무료",
-    "game-system",
-    "원래 $19.99"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "8cdf1207a769",
-   "category": "3d",
-   "title": "Frostscape",
-   "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-29T23:59:00+09:00",
-   "summary": "CropCraft Studios · 3D 모델",
-   "image": "https://media.fab.com/image_previews/gallery_images/30422cd7-ce88-424d-975c-5f33ad3eb0e0/7a476adb-47d6-4d3c-ab57-da1d14494f97.jpg",
-   "tags": [
-    "기간한정 무료",
-    "3D 모델",
-    "원래 $17.49"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "9837d4b5f255",
-   "category": "3d",
-   "title": "VLGS 2D Sidescroller Framework",
-   "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-29T23:59:00+09:00",
-   "summary": "Vanlife Game Studio · 게임 템플릿",
-   "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/6c7b5952-c135-4bad-84aa-5c38d374d89f.jpg",
-   "tags": [
-    "기간한정 무료",
-    "게임 템플릿",
-    "원래 $9.99"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "12970da4e94a",
-   "category": "trial",
-   "title": "내 작은 물건을 꼬옥 안아주는 동물 오브제 (알리오)",
-   "url": "https://tumblbug.com/alio",
-   "source": "텀블벅 체험단",
-   "deadline": "2026-12-31T23:59:00+09:00",
-   "summary": "제로웨이스트 지향 라이프스타일 브랜드 알리오의 동물 오브제. 110% 달성, 25일 남음.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzU3ZTdkMGIyLTUwNWMtNGY5My1iNjBjLTU4ZGViZTQxODRmOS9jZmMxNGRjNy0xYzQ2LTRmMDgtYjhhNi1lMjIzZTRhNzAxMjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "3421be950fbc",
-   "category": "game",
-   "title": "Rulebound (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-   "source": "GamePower",
-   "deadline": "2027-01-01T08:59:00+09:00",
-   "summary": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-   "image": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
-   "tags": [
-    "공포",
-    "PC",
-    "Itch.io",
-    "정가 $6.99"
-   ],
-   "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "2f5a50d3148f",
-   "category": "game",
-   "title": "Will Glow the Wisp (itchio) Giveaway",
-   "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
-   "source": "GamePower",
-   "deadline": "2027-01-06T08:59:59+09:00",
-   "summary": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-   "image": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
-   "tags": [
-    "플랫포머",
-    "PC",
-    "Itch.io",
-    "정가 $2.99"
-   ],
-   "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "8c25d8100267",
-   "category": "photo",
-   "title": "아이클릭아트 무료콘텐츠 (월 100컷 · 주간 무료 30컷)",
-   "url": "https://www.iclickart.co.kr/free/freeimage",
-   "source": "아이클릭아트",
-   "deadline": null,
-   "summary": "무료회원 가입 + 마케팅 정보 수신 동의(이메일·SMS·유선상담) 후 매월 100컷 다운로드(같은 이미지 재다운로드도 컷 차감). 주간무료이미지 30컷은 매주 새 콘텐츠로 업데이트되고, 월페이퍼(/free/wallpaper)·한국관광공사(/free/tour) 무료 이미지도 함께 제공. 회원 유지 기간에만 사용 가능하고 재배포·유료판매·공모전/전시 출품·로고/CI/BI 등록·AI 학습/NFT 사용은 금지.",
-   "image": "https://thumb14.iclickart.co.kr/Thumb14/17220000/17212335.jpg",
-   "tags": [
-    "월 100컷 무료",
-    "주간 무료 30컷",
-    "한국관광공사"
-   ],
-   "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "65100a82dfb4",
-   "category": "design",
-   "title": "아이클릭아트 무료 PPT 템플릿 (JPG + PPT 원본)",
-   "url": "https://www.iclickart.co.kr/free/pptfree",
-   "source": "아이클릭아트",
-   "deadline": null,
-   "summary": "발표·보고서·수업 자료용 무료 PPT 템플릿을 웹용 JPG와 PPT 원본 파일로 제공. 무료회원(마케팅 정보 수신 동의) 기준 월 100컷 다운로드이고, PPT에 쓴 글꼴은 유료회원 폰트라 없으면 텍스트 박스가 썸네일과 다르게 보일 수 있어요.",
-   "image": "https://thumb14.iclickart.co.kr/Thumb14/15640000/15636529.jpg",
-   "tags": [
-    "무료 PPT",
-    "PPT 원본",
-    "월 100컷 무료"
-   ],
-   "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "e2741058297d",
-   "category": "design",
-   "title": "아이클릭아트 무료폰트 (TTF · OTF)",
-   "url": "https://www.iclickart.co.kr/free/fontfree",
-   "source": "아이클릭아트",
-   "deadline": null,
-   "summary": "회원 편의로 제공하는 무료폰트(TTF·OTF) 모음. 폰트 저작권은 각 폰트 저작권자에게 있어 사용 전 공식 홈페이지의 사용범위를 확인해야 하고, 폰트 파일 자체의 유료판매·양도·변형은 금지.",
-   "image": "https://thumb14.iclickart.co.kr/Thumb14/17020000/17015769.jpg",
-   "tags": [
-    "무료폰트",
-    "TTF",
-    "OTF"
-   ],
-   "first_seen": "2026-12-11T02:15:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "5191454a5b62",
-   "category": "design",
-   "title": "Pngtree 목업 (패키지 · 디바이스 · 인쇄)",
-   "url": "https://kor.pngtree.com/so/목업",
-   "source": "Pngtree",
-   "deadline": null,
-   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 스마트폰·노트북·티셔츠·패키지·인쇄물 목업 PNG/PSD 모음(이미지 1만 5천+ · 템플릿 2,400+). 상세 페이지에서 바로 내려받아 합성에 쓰면 돼요.",
-   "image": "assets/thumbs/pngtree-mockup.svg",
-   "tags": [
-    "회원권",
-    "목업"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "c66dc1727191",
-   "category": "design",
-   "title": "Pngtree 이펙트 (텍스트 효과 · 빛 · 파티클)",
-   "url": "https://kor.pngtree.com/so/이펙트",
-   "source": "Pngtree",
-   "deadline": null,
-   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 텍스트 효과·빛·파티클·반짝임 등 이펙트 PNG/PSD 소스 모음. 썸네일·포스터 마감용으로 쓰기 좋아요.",
-   "image": "assets/thumbs/pngtree-effect.svg",
-   "tags": [
-    "회원권",
-    "이펙트"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "a701a27ca782",
-   "category": "design",
-   "title": "Pngtree 템플릿 (포스터 · 배너 · SNS)",
-   "url": "https://kor.pngtree.com/so/템플릿",
-   "source": "Pngtree",
-   "deadline": null,
-   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 포스터·배너·SNS·PPT 템플릿(PSD/AI) 모음. 카드뉴스·상세페이지 초안 잡을 때 꺼내 쓰면 돼요.",
-   "image": "assets/thumbs/pngtree-template.svg",
-   "tags": [
-    "회원권",
-    "템플릿"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "6f9f4b124889",
-   "category": "design",
-   "title": "Pngtree 텍스처 (재질 · 패턴 · 표면)",
-   "url": "https://kor.pngtree.com/so/텍스처",
-   "source": "Pngtree",
-   "deadline": null,
-   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 종이·금속·패브릭·그라데이션 등 재질·패턴·표면 텍스처 모음. 배경·합성 질감 올릴 때 써요.",
-   "image": "assets/thumbs/pngtree-texture.svg",
-   "tags": [
-    "회원권",
-    "텍스처"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "e00ca807f1eb",
-   "category": "photo",
-   "title": "Pngtree 투명 PNG · 배경 (누끼 · 일러스트)",
-   "url": "https://kor.pngtree.com/so/배경",
-   "source": "Pngtree",
-   "deadline": null,
-   "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 누끼 딴 투명 PNG와 배경 이미지 모음. 일러스트·합성 소스로 바로 쓰면 돼요.",
-   "image": "assets/thumbs/pngtree-transparent.svg",
-   "tags": [
-    "회원권",
-    "PNG · 배경"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "695b9a322c4a",
-   "category": "photo",
-   "title": "셀수스 협동조합 사진 (저작권 프리 무상공유)",
-   "url": "https://www.celsus.org/photo",
-   "source": "셀수스 협동조합",
-   "deadline": null,
-   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 저작권 프리 사진 자료 모음. 출처 표기·사용 조건은 상세 페이지에서 한 번 확인해요.",
-   "image": "assets/thumbs/celsus-photo.svg",
-   "tags": [
-    "무상공유",
-    "사진"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "eae12fe58b61",
-   "category": "etc",
-   "title": "셀수스 협동조합 오디오 (사운드 · 음악 무상공유)",
-   "url": "https://www.celsus.org/25",
-   "source": "셀수스 협동조합",
-   "deadline": null,
-   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 사운드·음악 오디오 자료 모음. 영상 배경음·효과음 소스로 쓰면 돼요.",
-   "image": "assets/thumbs/celsus-audio.svg",
-   "tags": [
-    "무상공유",
-    "오디오"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "167269a44a4b",
-   "category": "etc",
-   "title": "셀수스 협동조합 동영상 (영상 소스 무상공유)",
-   "url": "https://www.celsus.org/26",
-   "source": "셀수스 협동조합",
-   "deadline": null,
-   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 영상 소스 모음. 릴스·쇼츠 컷 사이에 끼울 소재로 쓰면 돼요.",
-   "image": "assets/thumbs/celsus-video.svg",
-   "tags": [
-    "무상공유",
-    "동영상"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "d4701c665e44",
-   "category": "etc",
-   "title": "셀수스 협동조합 대본 · 시나리오 (텍스트 · 원고 모음)",
-   "url": "https://www.celsus.org/1558586000",
-   "source": "셀수스 협동조합",
-   "deadline": null,
-   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 대본·시나리오 등 텍스트·원고 모음. 영상 기획·연출 참고용으로 봐요.",
-   "image": "assets/thumbs/celsus-script.svg",
-   "tags": [
-    "무상공유",
-    "대본·시나리오"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "b8224d74e93e",
-   "category": "etc",
-   "title": "셀수스 협동조합 금주의 베스트 (인기 무상공유 자료)",
-   "url": "https://www.celsus.org/21",
-   "source": "셀수스 협동조합",
-   "deadline": null,
-   "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 그 주에 인기 있는 무상공유 자료를 모아 둔 목록. 뭘 받을지 고를 때 먼저 보면 돼요.",
-   "image": "assets/thumbs/celsus-best.svg",
-   "tags": [
-    "무상공유",
-    "베스트"
-   ],
-   "first_seen": "2026-12-13T02:21:08+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "0fc2052ab60d",
-   "category": "game",
-   "title": "Last Room (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
-   "image": "https://www.gamerpower.com/offers/1/68f91bd81c328.jpg",
-   "tags": [
-    "퍼즐",
-    "PC",
-    "DRM-Free",
-    "정가 $29.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "6361b02fca18",
-   "category": "game",
-   "title": "Battle Ram (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
-   "image": "https://www.gamerpower.com/offers/1/68efabd65f913.jpg",
-   "tags": [
-    "액션",
-    "아케이드",
-    "PC",
-    "DRM-Free",
-    "정가 $29.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "c7120a4df0f6",
-   "category": "game",
-   "title": "Leaper (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
-   "image": "https://www.gamerpower.com/offers/1/68e6513c31514.jpg",
-   "tags": [
-    "도트",
-    "플랫포머",
-    "PC",
-    "DRM-Free",
-    "정가 $4.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "636f3ca7798e",
-   "category": "game",
-   "title": "GigaBash (Stove) Giveaway",
-   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
-   "image": "https://www.gamerpower.com/offers/1/69567c4ee0fa3.jpg",
-   "tags": [
-    "스토브",
-    "액션",
-    "PC",
-    "정가 $24.99"
-   ],
-   "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "dea42b98e100",
-   "category": "game",
-   "title": "ANCIENT EVIL (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
-   "image": "https://www.gamerpower.com/offers/1/69024dade7c16.jpg",
-   "tags": [
-    "공포",
-    "퍼즐",
-    "PC",
-    "DRM-Free",
-    "정가 $4.99"
-   ],
-   "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "e8a25cd38433",
-   "category": "game",
-   "title": "My Darkest Witch (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
-   "image": "https://www.gamerpower.com/offers/1/69061997da81d.jpg",
-   "tags": [
-    "공포",
-    "아케이드",
-    "PC",
-    "DRM-Free",
-    "정가 $4.99"
-   ],
-   "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "783eb460ce44",
-   "category": "game",
-   "title": "Mysterious House (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
-   "image": "https://www.gamerpower.com/offers/1/68fcca241e9d0.jpg",
-   "tags": [
-    "플랫포머",
-    "아케이드",
-    "PC",
-    "DRM-Free",
-    "정가 $0.99"
-   ],
-   "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-18T12:49:19.318325+09:00",
-   "notified": false
-  },
-  {
-   "id": "d3362fc4d768",
-   "category": "trial",
-   "title": "초록을 머금은, 싱그러운 생장미의 향기 (아미엘 AMIEL)",
-   "url": "https://tumblbug.com/amiel_dearrose",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "그린 노트·블랙베리 계열 생장미 향기. 알림신청 135명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzUzNzE5NWViLWQwNjMtNDRjZC04MjhiLWExYjE1OWEyMDY0Yi8zNzlkNTA1Ni03MTRlLTRhNDItYWU3Mi1hNzE2M2U0YzQ5NzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "6bea0540ebdd",
-   "category": "trial",
-   "title": "국문+영문 만년형 일정+습관+투두 플래너 (데일리 스튜디오)",
-   "url": "https://tumblbug.com/deily-habit-planner",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "베스트셀러 만년형 플래너의 해외 진출 프로젝트(국문+영문). 38% 달성·191,900원·26일 남음.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2VhZWZhMTNkLWM2OTktNDAzYS04YTA2LTEyMTYxOGExYTZhNy9kZDUwYTQxYS03NWFjLTQ1MTktOTM2OC1iZjcxNDUyZDRiNjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-02T18:07:35.711055+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "fa9d39986abb",
-   "category": "photo",
-   "title": "유토이미지 무료콘텐츠 (일 10컷 · 월 100컷 무료)",
-   "url": "https://www.utoimage.com/?m=goods.free",
-   "source": "유토이미지",
-   "deadline": null,
-   "summary": "마케팅 정보 수신 동의 후 사진·일러스트·아이콘·그래픽·PPT를 하루 10컷, 한 달 100컷 무료 다운로드(표준 라이선스). 무료콘텐츠 > 한국관광공사는 하루 20컷·한 달 600컷(공공누리 제1유형, 출처 표기 필수).",
-   "image": "",
-   "tags": [
-    "월 100컷 무료",
-    "일 10컷",
-    "표준라이선스"
-   ],
-   "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "250fb5fe4c3c",
-   "category": "design",
-   "title": "Creative Fabrica Freebies · 무료 번들 (상업용 포함)",
-   "url": "https://www.creativefabrica.com/freebies/",
-   "source": "Creative Fabrica",
-   "deadline": null,
-   "summary": "데일리 기프트와 상시 무료 번들을 한 페이지에서. 상업용 라이선스 포함, 일부는 기간 한정이라 서둘러 받아야 해요.",
-   "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/07/Clarice-Wishes-Fonts-50844510-1-1-312x208.png",
-   "tags": [
-    "무료 번들",
-    "상업용 라이선스",
-    "상시"
-   ],
-   "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "66ca9245bab4",
-   "category": "design",
-   "title": "Design Bundles 무료 디자인 리소스 · 주간 무료 (상업용 포함)",
-   "url": "https://designbundles.net/free-design-resources",
-   "source": "디자인번들",
-   "deadline": null,
-   "summary": "SVG·PNG·폰트·템플릿 등 100% 무료 리소스 모음. 대부분 프리미엄(상업용) 라이선스 포함이고, 이번 주 무료 4종도 이 페이지에서 확인할 수 있어요.",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
-   "tags": [
-    "무료 리소스",
-    "상업용 라이선스",
-    "주간 무료"
-   ],
-   "first_seen": "2026-12-03T13:32:39+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "e2d19853b33e",
-   "category": "game",
-   "title": "Die Young (IndieGala) Giveaway",
-   "url": "https://www.gamerpower.com/open/die-young",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-   "image": "https://www.gamerpower.com/offers/1/61aa6ac241369.jpg",
-   "tags": [
-    "공포",
-    "액션",
-    "PC",
-    "DRM-Free",
-    "정가 $19.99"
-   ],
-   "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "7fbbdd1c0472",
-   "category": "trial",
-   "title": "올해의 나, 한 권으로 박제 완료 (말결)",
-   "url": "https://tumblbug.com/malg",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "친구가 묻고 나는 답하는 에세이 제작 키트. 알림신청 76명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzU4OWNhOTUxLTcyYzQtNDdjNC05MzM2LTkwMTc1YmMyOWRlZS81ZDg2MTFhZi1kMTZjLTRhMTQtYjNhZC0zYmZhOTA1NGNjNTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-04T18:10:27+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "70f6799b97a0",
-   "category": "trial",
-   "title": "스포츠브라 없이, 레깅스 대신 입는 요가복 (EEHNUS 이엔어스)",
-   "url": "https://tumblbug.com/eehnus",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "브라패드 내장 탑·볼륨 팬츠 요가복. 알림신청 252명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFlM2QxOWNmLTgwMTctNGQzNC04NzVhLWVkN2FlZDM4NTRhOS82ZjI2MTc5NS1hN2NlLTRlNzEtYmZlMC05MjIzM2I2ZGY5OWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-04T18:10:27+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "ca82e10f962d",
-   "category": "trial",
-   "title": "지하철 전광판 글자 그대로, 전광판체 폰트 (Leafory)",
-   "url": "https://tumblbug.com/jeongwangpan_font",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "지하철 LED 도트 폰트, 한글 11,172자. 알림신청 37명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzgyOTgwY2ZiLTVhMDYtNGU3NC1iNjUzLWU4Yjg0ZjhkNGI4ZC9mMjllMGM0Yy1hYjk0LTQyMTQtOTlmYi1kMjUzYzExNzE4NWYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단",
-    "폰트"
-   ],
-   "first_seen": "2026-12-04T18:10:27+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "43e7be12341e",
-   "category": "trial",
-   "title": "평생 여는 사주·자미두수, 현월 아카이브 (현월 아카이브)",
-   "url": "https://tumblbug.com/hyeonwol-saju-v2",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "오프라인 사주·자미두수 프로그램 + 81p 해설 도감. 알림신청 35명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzIyODg3NmQ0LWUxNmItNGQ4Mi1iMDY5LTk3YWMzZTA0ZmQ4YS84N2QyMGNlZC03NjIwLTQ5YmItYjQwNi1jMWNiMzQ0MjFiZTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-05T18:25:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "471ac7fd6a13",
-   "category": "trial",
-   "title": "2126년 언어수집가의 정원에서 온 오브제 (워킹비 스튜디오)",
-   "url": "https://tumblbug.com/garden-of-language-collector",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "두 디자이너의 2126년 언어수집가의 정원 오브제. 알림신청 27명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzI0MDZhZWJkLWVmOGQtNDE5Zi1hNGM3LTViMjE1NzE3MmFlZi8zNTQ3YzNkMy1jYjVhLTRhMTktYjVmYi1kZmMyYTIzMTU0ZDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-05T18:25:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2becc315b73e",
-   "category": "trial",
-   "title": "끌어안고 집에 안보내주는 미친 살냄새 2 (72솝)",
-   "url": "https://tumblbug.com/joseon72",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "7중 딥머스크의 농밀함. 알림신청 131명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2IxNTM4YjljLTdjYTQtNDE3OC1hNzFjLTU2YzYwZWZmZTg1OC84OTg2OTIwOS1kODQzLTRiNDctYTY5Mi02MWRhY2VjYzU5ZjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "96b1a17012e8",
-   "category": "trial",
-   "title": "「나두 작가 원고지」 정식판 만들기 (민짱)",
-   "url": "https://tumblbug.com/min-chan",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "원고지 규칙이 저절로 맞춰지는 PC 원고지 프로그램, 빨간 펜 첨삭·원고지 PDF 출력. 알림신청 70명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2NjNGVhYzg1LThkYTctNGFhYS05YmExLTU1ZTYyMTQxOWNhMS8xODI3OWJlMi0zOWNkLTQ3ZDYtOTVlMS1lMWJhZmY5ZDJmMjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "4e2315ae32ec",
-   "category": "trial",
-   "title": "책상 위 작은 제본소, 미니북 책갈피 키트 (묘시 스튜디오)",
-   "url": "https://tumblbug.com/book_atelier",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "직접 만드는 미니북 책갈피 키트. 알림신청 125명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2Y4MTVhNzIyLTA5NzktNDMxMS04YWY2LTZhZmIxYjQ0NTg3ZS81NDY0MWM4MS04ZDI5LTQ1YzktODdjZi1mMTNkNGYxMjIxZDMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "05b4de6330f0",
-   "category": "trial",
-   "title": "[팬콜/누적1억] 다시만나는 봄숲속 향기 (누아블랑)",
-   "url": "https://tumblbug.com/8203",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "[팬콜/누적1억] 다시만나는 봄숲속 향기. 알림신청 98명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2YzNzVmMzE4LWQ4YzQtNGNmZS05MGVhLWY4NTBhZjYwYjEwMC84OTM1ZmE1ZC0wZjJjLTRlODQtODkwYi0yMmQzNDliMDdkMTMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTI0MCwiaGVpZ2h0IjoxMjQwLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f82a4b3bd432",
-   "category": "trial",
-   "title": "[소장각] 테트베슈 양면 소설 <접힌 선> (도서출판 결)",
-   "url": "https://tumblbug.com/folded-line",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "앞뒤를 뒤집어 읽는 양면 제본, 같은 날 두 신문과 두 시선을 담은 3부작 제1권. 알림신청 10명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2I3N2Q4NGUyLWVkYWQtNDViNy05NzkyLWNlZTBjZDAzMmE2NS9mM2JhZDczOS05M2ZmLTQ5MjEtYjhjOC00NzAwN2E1ZTUxMWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-09T18:20:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "1f14fe8ff895",
-   "category": "trial",
-   "title": "[7.5CM] 티 안 나는 키높이 스니커즈 (헨지)",
-   "url": "https://tumblbug.com/henji",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "7.5cm 키높이 스니커즈. 알림신청 708명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2I1MjE4MzhjLWY0NjItNGIzNi04MmMzLTk4NjY5YmFhOThkMi9iZDA0OWRmMi0zNTcwLTRkYWEtOTgwZS0zNTY0MjIyMDE3OTIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-09T18:20:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "9e73e3052e65",
-   "category": "design",
-   "title": "애니짱(일러스트야) 무료 일러스트 1,000컷 · 테마별 PNG",
-   "url": "https://anizzang.co.kr/category",
-   "source": "애니짱",
-   "deadline": null,
-   "summary": "투명배경 PNG 무료 일러스트 1,000컷을 50여 테마(가전·가족·요리·결혼·크리스마스 등)로 모아 둔 곳. 개인·상업 이용 가능, 크레딧 불필요, 수정·편집 가능 / 재배포·소재 자체 판매는 금지. 일부 AI 생성 포함. 최신 게시 2026-06-04 이후 신규 없음(12/11 확인).",
-   "image": "https://igvmhtcnrmsbvzdcgboq.supabase.co/storage/v1/object/public/images/original/illustration-yxjn27a9zya.png?format=webp&quality=85",
-   "tags": [
-    "무료 일러스트",
-    "투명 PNG",
-    "상업 이용 가능",
-    "1,000컷",
-    "최신 2026-06-04"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "ebfd5c0c0f3e",
-   "category": "3d",
-   "title": "천준스토어 무료 3D 소품 · 외곽선 리더기 (무료 카탈로그 18종)",
-   "url": "https://cheonjun.com/?catalog=free",
-   "source": "천준스토어",
-   "deadline": null,
-   "summary": "무료 탭 18건(2페이지)·전환 개수 17개. 농구공·축구공·야구공은 12/16 17:15 유료로 전환돼 목록에서 빠짐. 무료 상품은 정해진 무료 다운로드 횟수에 도달하면 유료 전환. 로그인 없이 바로 다운로드, 링크 공유만 가능·파일 재배포 금지.",
-   "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
-   "tags": [
-    "3D 소품",
-    "클립스튜디오",
-    "스케치업",
-    "바로 다운로드",
-    "무료 21종"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "f24361954598",
-   "category": "trial",
-   "title": "한지에 스며드는 사색의 향, 묵향 (센트유니크 탐향)",
-   "url": "https://tumblbug.com/perfume_muk",
-   "source": "텀블벅 체험단",
-   "deadline": null,
-   "summary": "사색을 담은 묵향 향기. 알림신청 70명.",
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzdhYTVhYTUzLTUxNWYtNDYzMi04M2U4LTU1ZjkxMjQzNDBjOC9lMThkNWE0MC00NzJiLTQwMWUtYWExNi04MjAzYzkwZTYxNzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "tags": [
-    "체험단"
-   ],
-   "first_seen": "2026-12-10T18:15:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2f7107d056e3",
-   "category": "3d",
-   "title": "침엽수 3D 소재 세트 5종 (잎 없음)",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329627",
-   "source": "클립스튜디오",
-   "deadline": null,
-   "summary": "2026-12-11 공개, 기간 한정 무료. 일본 산림의 침엽수 5종(삼나무·사이프러스·레드소나무·전나무·낙송) 3D 소재. 클튜 4.2.0 이상 PRO/EX, 스튜디오 모드 이용.",
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/27/96/2329627/thumbnail?1796984228",
-   "tags": [
-    "클립스튜디오",
-    "3D",
-    "소재집",
-    "한정기간 무료"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2ed8a7901f38",
-   "category": "3d",
-   "title": "3D 눈송이 귀걸이",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329623",
-   "source": "클립스튜디오",
-   "deadline": null,
-   "summary": "2026-12-11 공개, 한정기간 무료(이후 100CP 전환). 크리스마스용 3D 눈송이 귀걸이 오브젝트, 클튜 4.2.0 이상 PRO/EX·DEBUT.",
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/23/96/2329623/thumbnail?1796984286",
-   "tags": [
-    "클립스튜디오",
-    "3D 오브젝트",
-    "크리스마스",
-    "한정기간 무료"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "【한정 기간 무료 제공】반짝이는 브러시 (nise)",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329930",
-   "summary": "2026-12-12 공개, 며칠 내 유료 전환 예정인 한정 기간 무료 소재. 겹치면 달라붙는 효과 브러시 세트(반짝임·트로추어 타입, 스탬프·연속·산란). 클튜 PRO/EX·DEBUT, 그리기 색으로 색 변경.",
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/30/99/2329930/thumbnail?1797298510",
-   "tags": [
-    "클립스튜디오",
-    "브러시",
-    "이펙트",
-    "한정기간 무료"
-   ],
-   "deadline": null,
-   "id": "89c2611b11b4",
-   "source": "클립스튜디오",
-   "first_seen": "2026-12-13T18:15:30+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "3d",
-   "title": "【한정 기간 무료 제공】뼈로 3D 구부림 타이 유니폼 (ふたばそざい)",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330151",
-   "summary": "2026-12-12 자료 추가(한정 기간 무료). 뼈대가 들어 있어 끝과 각 부위를 잡아 자유롭게 구부리는 교복 넥타이 3D 오브젝트, 색상 7종. 클튜 PRO/EX·DEBUT·MODELER.",
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/51/01/2330151/thumbnail?1797130941",
-   "tags": [
-    "클립스튜디오",
-    "3D 오브젝트",
-    "교복",
-    "한정기간 무료"
-   ],
-   "deadline": null,
-   "id": "50807acb9bef",
-   "source": "클립스튜디오",
-   "first_seen": "2026-12-13T18:15:30+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "category": "design",
-   "title": "[우드 아네모네 원경] png · 브러쉬 (창작을 위한 브러쉬&소재함)",
-   "url": "https://www.postype.com/@resource-library/post/23849587",
-   "summary": "2026-12-12 공개, 영구 무료배포. 우드 아네모네 원경 버전 PNG + 클튜 브러시(2329856). 상업 이용 가능·출처 표기 불필요, 원본·가공본 재배포 금지.",
-   "image": "https://d2ufj6gm1gtdrc.cloudfront.net/2026/12/12/16/50/a0a30817795504260020024113.jpg?w=1000&q=90",
-   "tags": [
-    "포스타입",
-    "브러시",
-    "PNG",
-    "영구 무료"
-   ],
-   "deadline": null,
-   "id": "0e01b9ced6ac",
-   "source": "포스타입",
-   "first_seen": "2026-12-13T18:15:30+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "3c5ca357ebe4",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329929",
-   "title": "【한정 기간 무료 제공】행잉 스타 3D 오브젝트 (nise)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 며칠 내 유료 전환 예정인 한정 기간 무료. 금속 질감 매달린 장식 3D 오브젝트, 자유 배치·회전, 반짝임 강화 동작 포함. 클튜 4.2.0 이상 PRO/EX.",
-   "tags": [
-    "클립스튜디오",
-    "3D 오브젝트",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/29/99/2329929/thumbnail?1797380648",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "7560a75c7d4e",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330204",
-   "title": "[한정 기간 무료 제공] 배틀, 바위가 부서지는 순간 [3D 재질 3종] (ああかあ)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 한정 기간 무료. 크게 부서지는 바위·한 방향 파편·방사형 폭발 바위 3종 3D 재질. 전투·폭발·충격 묘사용. 클튜 4.2.0 이상 PRO/EX.",
-   "tags": [
-    "클립스튜디오",
-    "3D 재질",
-    "배경",
-    "파괴",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/04/02/2330204/thumbnail?1797159755",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "8cb7d1e193fc",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330348",
-   "title": "【한정 기간 무료 제공】실험실 / 학생실【3D】 (さわらめsawarame)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 한정 기간 무료. 대학·학교 실험실/학생방 내부 3D 배경. 일부 문 개폐 가능, 롤스크린 차분 레이아웃 등록, 오브젝트 분리 이동 가능. 클튜 스튜디오 모드.",
-   "tags": [
-    "클립스튜디오",
-    "3D 배경",
-    "실내",
-    "학교",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/48/03/2330348/thumbnail?1797347175",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "12c33303ff1e",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330465",
-   "title": "【한정 기간 무료 제공】베이커리 3D (うさこusako)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 한정 기간 무료. 빵집 내부 3D 배경. 오브젝트가 분리돼 있어 상품만 바꾸면 과자점·잡화점으로도 사용 가능. 클튜 스튜디오 모드.",
-   "tags": [
-    "클립스튜디오",
-    "3D 배경",
-    "실내",
-    "상점",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/65/04/2330465/thumbnail?1797348004",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "a36423abcebd",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329693",
-   "title": "[한정 기간 무료 제공] 바위 3D 머티리 세트 [총 4종류] (ああかあ)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-13 공개, 한정 기간 무료. 둥근·각진·거대한·층 쌓인 바위 4종(컬러·그레이). 산림·바위 지대 자연 배경용. 클튜 4.2.0 이상 PRO/EX.",
-   "tags": [
-    "클립스튜디오",
-    "3D 재질",
-    "배경",
-    "바위",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/93/96/2329693/thumbnail?1797142978",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "099309dbe620",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330311",
-   "title": "[Limited-time free] male head (meow0w0)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-13 공개, 한정 기간 무료. 남성 3D 두상(.cs3o). 클튜 5.2.0 이상, 스튜디오 모드.",
-   "tags": [
-    "클립스튜디오",
-    "3D 두상",
-    "남성",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/11/03/2330311/thumbnail?1797147857",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "b96f1ffbc3a7",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330530",
-   "title": "【한정 기간 무료 제공】간단한 눈송이 브러시 9종 (yumenicorn)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 한정 기간 무료. 눈송이 브러시 9종(결정 A~F·미니 등). 그리기 색으로 변경 가능, 겨울·크리스마스 일러스트용. 클튜 소재집.",
-   "tags": [
-    "클립스튜디오",
-    "브러시",
-    "겨울",
-    "크리스마스",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/30/05/2330530/thumbnail?1797232729",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "252fc97ed7bf",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330532",
-   "title": "【한정 기간 무료 제공】사실적인 포인세티아 브러시 15종 (yumenicorn)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 한정 기간 무료. 포인세티아(크리스마스 꽃) 스탬프 브러시 15종. 그리기 색으로 변경 가능. 클튜 소재집.",
-   "tags": [
-    "클립스튜디오",
-    "브러시",
-    "겨울",
-    "크리스마스",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/32/05/2330532/thumbnail?1797232724",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "1c3ed0522d19",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330531",
-   "title": "【한정 기간 무료 제공】간단한 포인세티아 브러시 9종 (yumenicorn)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 한정 기간 무료. 포인세티아 데포르메·팝 스타일 브러시 9종. 그리기 색으로 변경 가능. 클튜 소재집.",
-   "tags": [
-    "클립스튜디오",
-    "브러시",
-    "겨울",
-    "크리스마스",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/31/05/2330531/thumbnail?1797232727",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "c6264b5fd1c6",
-   "url": "https://tumblbug.com/pigmenta-studio",
-   "title": "[그림 프로그램] 구독 없이 평생, Pigmenta (스튜디오 포유)",
-   "source": "텀블벅 체험단",
-   "category": "trial",
-   "deadline": null,
-   "summary": "그림·사진·로고를 하나로 합치는 평생 사용 그림 프로그램. 75% 달성·751,000원·13일 남음. 29,000원부터(50개 한정).",
-   "tags": [
-    "체험단"
-   ],
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6InBvc3QvMjdlMGUwNTgtMThlYi00MGFmLTkyY2MtZGE5NDJjYWFiNmY5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTAwMCwiaGVpZ2h0IjoxMDAwLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "ec25d0692d16",
-   "url": "https://tumblbug.com/unggu-diary",
-   "title": "운세처방전 사주다이어리 (운구기일)",
-   "source": "텀블벅 체험단",
-   "category": "trial",
-   "deadline": null,
-   "summary": "내 성격 풀이와 2027 처방이 든 사주 다이어리, 태블릿·휴대폰·인쇄 겸용. 41% 달성·207,700원·6일 남음.",
-   "tags": [
-    "체험단"
-   ],
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzc4YzNiYTY5LTJhM2UtNDNjYy04MTUwLWM3ZDYwMjdiYTIzZi8yNDFlZGRkMS1kMjI0LTQ5ZGYtOGJjZi03Y2ZhYjg0OTE5ZTQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "e666c1d6f49e",
-   "url": "https://tumblbug.com/oeo",
-   "title": "수많은 소원이 빚어낸 빛, 자개 소원팔찌 (오에오)",
-   "source": "텀블벅 체험단",
-   "category": "trial",
-   "deadline": null,
-   "summary": "자개로 빚은 소원팔찌. 49% 달성·346,600원·8일 남음.",
-   "tags": [
-    "체험단"
-   ],
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFiYmU0ZWNlLTRlOGUtNGVhMi1iN2M5LTg5ZTliMzVjZDMxZC85ZGY4NjdiZi1mYjE5LTRkMGEtODQ4ZS1kYzI1YjU0N2JmOTYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "c77f5a66a528",
-   "url": "https://tumblbug.com/hoho_whistle",
-   "title": "[새해선물] 호(랑이)·호(신용)·호루라기 (봄페니 Bomapny)",
-   "source": "텀블벅 체험단",
-   "category": "trial",
-   "deadline": null,
-   "summary": "호랑이 기운을 담은 새해선물 — 호루라기·거치대·피젯 3in1 키링. 알림신청 113명.",
-   "tags": [
-    "체험단"
-   ],
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzRjMWYwMzE4LTQ5ZjctNDkzNS04NGJkLWE4NmM1ZDZjOGY3Zi9lZmE0NTNkZS1lNTEwLTQ0M2YtYWRhMS0yMmVmYTI0ZTcwZjEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "00838a243b7f",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330721",
-   "title": "[한정 시간 무료] S 남성 헤드 01 (sononaka)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-15 공개, 한정 시간 무료(이후 20CP 전환 예정). 고개를 숙이거나 비스듬히 돌린 각도에서도 이목구비가 또렷하게 따라오는 남성 3D 두상(.cs3o). 머리 두글 기능 사용, 캔버스에 가져올 땐 광원 끄기. 클튜 5.2.0 이상.",
-   "tags": [
-    "클립스튜디오",
-    "3D 두상",
-    "남성",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/21/07/2330721/thumbnail?1797328148",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "fa9f30eda784",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329745",
-   "title": "(48시간 무료) 3D 셔츠교차끈 (내가만든소재너를위해구웠지)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-15 공개, 48시간 한정 무료. 셔츠 앞섶에 엇갈려 달린 끈 3D 오브젝트(.cs3o). 끈 그리기가 번거로울 때 붙여 쓰는 용도. 클튜 스튜디오 모드.",
-   "tags": [
-    "클립스튜디오",
-    "3D 오브젝트",
-    "의상",
-    "48시간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/45/97/2329745/thumbnail?1797323432",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f6fd86961092",
-   "url": "https://www.postype.com/@higgea/post/23875895",
-   "title": "[무료배포] 자료용 페어틀 (히깨)",
-   "source": "포스타입",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-15 공개, 무료 배포. 나나곰 바게트 페어 정리 틀 PSD(11.44MB). 상식선의 사용·개조 가능(출처 삭제, 1인·다인 수정, 재배치 OK) / 재배포·도용 금지.",
-   "tags": [
-    "포스타입",
-    "PSD",
-    "페어틀",
-    "무료배포"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/15/03/29/71e3133590800052893900116.jpg?w=1000&h=500&q=65",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-16T18:45:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "3207f53fc698",
-   "url": "https://tumblbug.com/logly",
-   "title": "[Logly] 녹화 없이 작업을 기억해요 (nickmoong)",
-   "source": "텀블벅 체험단",
-   "category": "trial",
-   "deadline": null,
-   "summary": "켜두기만 하면 자동 기록·몰입률 분석까지, 회원가입 없이 내 PC에만 저장되는 작업 트래커. 알림신청 26명.",
-   "tags": [
-    "체험단"
-   ],
-   "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2ZmMGJlMjc0LWEzNDktNDRlOS04OTY2LWFiYTQyZThiNDA1My9kOWMyMzkzOC1iZGM1LTRkODQtYjRlYi02MzJlYWJjNjI1OGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
-   "first_seen": "2026-12-16T18:45:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f15673858135",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329152",
-   "title": "【한정 기간 무료 제공】1주일 붓 (nishina_hiiragi)",
-   "source": "클립스튜디오",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-16 공개, 기간 표기 없이 한정 무료(설명에 '원하면 20CP 지불' — 종료 후 20CP 전환 예정). 표준 순무 펜으로 만든 브러시, 안티앨리어싱을 긁어도 작은 캔버스에서 부러지지 않게 조정. 클튜 PRO/EX·DEBUT.",
-   "tags": [
-    "클립스튜디오",
-    "브러시",
-    "펜",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/52/91/2329152/thumbnail?1797411065",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "5bae4b75f139",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2331368",
-   "title": "【800명 기념 무료 제공】3D 길드 카드 2세트 (Sianap)",
-   "source": "클립스튜디오",
-   "category": "3d",
-   "deadline": null,
-   "summary": "2026-12-17 공개. 작가 팔로워 800명 기념 무료 3D 소재집 — 무지 디자인·장식 디자인 길드 카드 3D 2종(정점 438·8,224). 신분증·ID 카드 연출용, 스튜디오 모드.",
-   "tags": [
-    "클립스튜디오",
-    "3D",
-    "길드카드",
-    "무료 제공"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/68/13/2331368/thumbnail?1797491597",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "69411b9d98ea",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330573",
-   "title": "[한정 기간 무료] 평면에 그리면 통이 되는 3D (かっこ@3D素材)",
-   "source": "클립스튜디오",
-   "category": "3d",
-   "deadline": null,
-   "summary": "2026-12-15 공개, 한정 기간 무료. 평면 3D에 그린 그림이 실시간으로 원통 3D에 반영 — 캔 라벨·포스터·벽보를 통 모양으로 만들거나 아타리로 사용. 평면·설명문 숨기기 레이아웃 2종.",
-   "tags": [
-    "클립스튜디오",
-    "3D",
-    "원통",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/73/05/2330573/thumbnail?1797247485",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "0b04ed1938df",
-   "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329398",
-   "title": "《기간 한정 무료》여성 데포르메 헤드 (다리미)",
-   "source": "클립스튜디오",
-   "category": "3d",
-   "deadline": null,
-   "summary": "2026-12-10 공개(지난 회차에 기록되지 않았던 무료분, 12/17 현재도 무료). 클튜 5.2.0 이상 3D 두상 — 사용 전 광원 효과 끄기, 원근·두상 모델 값 조정 권장.",
-   "tags": [
-    "클립스튜디오",
-    "3D",
-    "두상",
-    "한정기간 무료"
-   ],
-   "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/98/93/2329398/thumbnail?1796880338",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "6a1163e94133",
-   "url": "https://www.postype.com/@gunopp01/post/23871171",
-   "title": "[무료 배포] 스마트폰 알림 아이콘 6종 (gunopp)",
-   "source": "포스타입",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 무료 배포. 현대물 창작용 스마트폰 알림 아이콘 6종(전화·문자·메신저 프로필·위치 추적·보안 경고·알람). 개인·상업 이용 가능, 색·형태 수정 가능, 출처 표기 자유 / 소재 자체 재배포·재판매 금지. 결제창 아래에 금융·데이팅·GPS 아이콘 5종 추가.",
-   "tags": [
-    "포스타입",
-    "아이콘",
-    "PNG",
-    "웹툰 소재",
-    "상업 가능"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/14/19/48/3bf73916989009971927055579.png?w=1000&h=500&q=65",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f58cda1f4950",
-   "url": "https://www.postype.com/@gcaf3d/post/23889567",
-   "title": "3D 웹툰 배경 무료 배포 — 창원 마산 야구 경기장과 주변 상권 (경남문화예술진흥원)",
-   "source": "포스타입",
-   "category": "3d",
-   "deadline": null,
-   "summary": "2026-12-16 공개. 「2026 3D 웹툰 배경 제작·배포 사업」으로 만든 창원·김해·진주 3D 웹툰 배경 8종 중 한 편 — 야구장 내부(관중석·그라운드·더그아웃)와 주변 상권. 전국 웹툰 창작자 누구나 무료 다운로드, SKP·PNG. 상업 이용 조건은 페이지에 별도 표기 없음.",
-   "tags": [
-    "포스타입",
-    "3D 배경",
-    "스케치업",
-    "SKP",
-    "웹툰 배경",
-    "무료 배포"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/16/13/19/4cf93f4825883925245725213.jpg?w=1000&h=500&q=65",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "3b393b94b7bb",
-   "url": "https://www.postype.com/@pingpingstudio/post/23856083",
-   "title": "[무료 나눔] 비숑 핑핑이 투명 PNG 스티커 6종 + 4K 배경 2종 (핑핑이스튜디오)",
-   "source": "포스타입",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 무료 체험팩. 화이트 칼선 투명 PNG 스티커 6종(700×700) + 4K UHD 스튜디오 배경 2종(3840×2160). 블로그·유튜브 썸네일·다꾸·상세페이지 배경용, 상업 콘텐츠 사용 가능 / 원본 재배포·재판매 금지. 생성형 AI 제작.",
-   "tags": [
-    "포스타입",
-    "PNG",
-    "스티커",
-    "배경",
-    "상업 가능"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/14/11/41/f1c72c454355620580905356.jpg?w=1000&h=500&q=65",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "ccc1e82e0a92",
-   "url": "https://www.postype.com/@freelance-studio/post/23872324",
-   "title": "FREELANCE STUDIO — 커미션·외주 관리 무료 웹 프로그램",
-   "source": "포스타입",
-   "category": "etc",
-   "deadline": null,
-   "summary": "2026-12-14 공개, 무료 자작 프로그램(브라우저에서 바로 사용, 설치 없음). 커미션·외주 작업의 입금 여부·가격 책정·수수료 제외 실수령액 관리. 일러스트레이터·커미션 작업자용.",
-   "tags": [
-    "포스타입",
-    "자작 프로그램",
-    "AI 제작",
-    "커미션 관리",
-    "무료"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/14/21/14/7c42684845614453216358655.png?w=1000&h=500&q=65",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "461adf3f8d84",
-   "url": "https://www.postype.com/@meryline-atelier/post/23898848",
-   "title": "[프로그램 배포] 윈도우용 캡처 프로그램 (메릴라인의 창작소)",
-   "source": "포스타입",
-   "category": "etc",
-   "deadline": null,
-   "summary": "2026-12-17 공개, 무료 배포. 단축키·간단 편집 지원, 광고 없는 Windows 캡처 프로그램. 자유롭게 다운로드.",
-   "tags": [
-    "포스타입",
-    "자작 프로그램",
-    "캡처",
-    "Windows",
-    "무료"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/10/05/3b783d13146065067736650035.png?w=1000&h=500&q=65",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "532efafc104d",
-   "url": "https://www.postype.com/@print-five-studio/post/23898547",
-   "title": "[무료] 인쇄 계산기·판형 미리보기 2종 (판형실 Print Five)",
-   "source": "포스타입",
-   "category": "etc",
-   "deadline": null,
-   "summary": "2026-12-17 공개, 무료 HTML 도구 2종(ZIP). PrintSize.html — 그림 픽셀수를 넣으면 용지 6종의 예상 ppi와 잘림 면적 비교, PrintFive-Free.html — JPG·PNG·WebP 한 장으로 다섯 판형 슬라이더 미리보기. 설치 불필요, 이미지가 외부 서버로 전송되지 않음(PC Edge에서 열기).",
-   "tags": [
-    "포스타입",
-    "자작 프로그램",
-    "인쇄",
-    "판형",
-    "무료"
-   ],
-   "image": "",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "5442a38e2338",
-   "url": "https://www.postype.com/@bogo-studio/post/23898234",
-   "title": "[무료배포] 2027 굿노트 스터디 플래너 맛보기 속지 2p (bogo-studio)",
-   "source": "포스타입",
-   "category": "design",
-   "deadline": null,
-   "summary": "2026-12-17 공개, 무료 PDF 맛보기. A4 세로 2페이지(2027 표지 + 시간대별 데일리 기록) — 굿노트·노타빌리티·삼성노트에서 바로 필기. 본편 12페이지는 3,900P.",
-   "tags": [
-    "포스타입",
-    "PDF",
-    "플래너",
-    "굿노트",
-    "무료"
-   ],
-   "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/08/12/e0f35c12559809097360452640.png?w=1000&h=500&q=65",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "d81c096df85d",
-   "url": "https://tumblbug.com/haetgwan-tarot-78",
-   "title": "『타로 78장, 사랑이 혐관이 되는 순간』 (마미Lee)",
-   "source": "텀블벅 체험단",
-   "category": "trial",
-   "deadline": null,
-   "summary": "카드 세 장으로 겉가면·숨은 욕망·혐관 트리거를 읽는 타로 사전(정·역 156패턴). 알림신청 5명.",
-   "tags": [
-    "체험단"
-   ],
-   "image": "",
-   "first_seen": "2026-12-17T18:35:00+09:00",
-   "last_seen": "2026-12-17T18:35:00+09:00",
-   "notified": false
-  }
- ]
+  "updated": "2026-12-18T18:50:00+09:00",
+  "items": [
+    {
+      "id": "bc264f819b0f",
+      "category": "game",
+      "title": "Strange Antiquities",
+      "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
+      "source": "Epic Games",
+      "deadline": "2026-12-11T01:00:00+09:00",
+      "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to",
+      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+      "tags": [
+        "Epic",
+        "지금 무료"
+      ],
+      "first_seen": "2026-12-04T04:17:52.301576+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2b4b12177b6d",
+      "category": "design",
+      "title": "Christy - Winter Font",
+      "url": "https://fontbundles.net/free-font-of-the-week",
+      "source": "디자인번들",
+      "deadline": "2026-12-12T00:00:00+09:00",
+      "summary": "겨울 무드 스크립트 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
+      "image": "https://i.fbcd.co/products/resized/resized-750-500/1-78927f4a106446368ff035a0c0b9af93c3e7ddd0b595160bc7224c90ad7f7b02.jpg",
+      "tags": [
+        "이번 주 무료",
+        "폰트"
+      ],
+      "first_seen": "2026-12-05T18:25:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "248e65e012bd",
+      "category": "game",
+      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+      "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+      "source": "GamePower",
+      "deadline": "2026-12-12T08:59:00+09:00",
+      "summary": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "image": "https://www.gamerpower.com/offers/1/61b24798b4c85.jpg",
+      "tags": [
+        "액션",
+        "아케이드",
+        "PC",
+        "Steam",
+        "정가 $14.99"
+      ],
+      "first_seen": "2026-12-10T11:19:33.130099+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "category": "design",
+      "title": "Good Star",
+      "url": "https://www.creativefabrica.com/product/good-star/",
+      "summary": "12/11 데일리 기프트(폰트) — Creative Fabrica Fonts의 폰트. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/28/Good-Star-Fonts-54974138-1-1-312x208.png",
+      "tags": [
+        "폰트",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "id": "09ff4b5d54b3",
+      "source": "Creative Fabrica",
+      "deadline": "2026-12-12T15:00:00+09:00",
+      "first_seen": "2026-12-11T18:20:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-12"
+    },
+    {
+      "category": "design",
+      "title": "Made with Christmas Magic",
+      "url": "https://www.creativefabrica.com/product/made-with-christmas-magic/",
+      "summary": "12/11 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 그래픽. 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/18/Made-With-Magic-Graphics-135735773-1-312x208.png",
+      "tags": [
+        "그래픽",
+        "크리스마스",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "id": "1ccbfd415ff6",
+      "source": "Creative Fabrica",
+      "deadline": "2026-12-12T15:00:00+09:00",
+      "first_seen": "2026-12-11T18:20:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-12"
+    },
+    {
+      "category": "design",
+      "title": "Merry Christmas with Coastal Decor",
+      "url": "https://www.creativefabrica.com/product/merry-christmas-with-coastal-decor/",
+      "summary": "12/11 데일리 기프트(크래프트) — Creative Fabrica Crafts의 코스탈 크리스마스 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/12 15:00까지 24시간 무료.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2021/11/01/1635799738/Merry-Christmas-with-coastal-decor-312x208.jpg",
+      "tags": [
+        "크래프트",
+        "크리스마스",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "id": "1e33247d700f",
+      "source": "Creative Fabrica",
+      "deadline": "2026-12-12T15:00:00+09:00",
+      "first_seen": "2026-12-11T18:20:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-12"
+    },
+    {
+      "id": "5584feebe00b",
+      "category": "design",
+      "title": "Toast Bread",
+      "url": "https://www.creativefabrica.com/product/toast-bread/",
+      "source": "Creative Fabrica",
+      "deadline": "2026-12-13T15:00:00+09:00",
+      "summary": "12/12 데일리 기프트(폰트) — Creative Fabrica Fonts의 동글동글 토스트 감성 디스플레이 폰트. 상업용 라이선스 포함, 12/13 15:00까지 24시간 무료.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2024/05/16/Toast-Bread-Fonts-97742046-1-312x208.png",
+      "tags": [
+        "폰트",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-13"
+    },
+    {
+      "id": "cd36a9f9aa80",
+      "category": "design",
+      "title": "Christmas Lights Dog",
+      "url": "https://www.creativefabrica.com/product/christmas-lights-dog/",
+      "source": "Creative Fabrica",
+      "deadline": "2026-12-13T15:00:00+09:00",
+      "summary": "12/12 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 전구를 뒤집어쓴 강아지 일러스트. 상업용 라이선스 포함, 12/13 15:00까지 무료.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/17/Christmas-Lights-Dog-Graphics-135689032-1-312x208.png",
+      "tags": [
+        "그래픽",
+        "크리스마스",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-13"
+    },
+    {
+      "id": "6072e83eef5b",
+      "category": "design",
+      "title": "The Magic of Christmas is Not in the Presents but in His Presence",
+      "url": "https://www.creativefabrica.com/product/the-magic-of-christmas-is-not-in-the-presents-but-in-his-presence-2/",
+      "source": "Creative Fabrica",
+      "deadline": "2026-12-13T15:00:00+09:00",
+      "summary": "12/12 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 문구 컷 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/13 15:00까지 무료.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2020/11/09/1604957286/The-magic-of-christmas-is-not-in-the-presents-but-312x208.jpg",
+      "tags": [
+        "크래프트",
+        "크리스마스",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-13"
+    },
+    {
+      "id": "5f2c7ce17f7f",
+      "category": "design",
+      "title": "Pro Authentication – Secure User Auth API",
+      "url": "https://www.codester.com/items/59105/pro-authentication-secure-user-auth-api",
+      "source": "Codester",
+      "deadline": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/059/59105/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-07T08:52:41.231312+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "9947aa2a98b7",
+      "category": "design",
+      "title": "Gas Delivery Boy – WordPress Plugin",
+      "url": "https://www.codester.com/items/58495/gas-delivery-boy-wordpress-plugin",
+      "source": "Codester",
+      "deadline": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/058/58495/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-07T08:52:41.231312+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "34c313fa1e6c",
+      "category": "design",
+      "title": "Email Follow-up Automation - Sales Sequences",
+      "url": "https://www.codester.com/items/58423/email-follow-up-automation-sales-sequences",
+      "source": "Codester",
+      "deadline": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/058/58423/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-07T08:52:41.231312+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "287a4793d02b",
+      "category": "design",
+      "title": "SheetMate – Excel Automation Tool Python",
+      "url": "https://www.codester.com/items/57601/sheetmate-excel-automation-tool-python",
+      "source": "Codester",
+      "deadline": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/057/57601/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-07T08:52:41.231312+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "category": "design",
+      "title": "Yay It's Sunday",
+      "url": "https://www.creativefabrica.com/product/yay-its-sunday/",
+      "summary": "12/13 데일리 기프트(폰트) — Creative Fabrica Fonts의 꽃·잎 장식이 들어간 장식용 폰트. 상업용 라이선스 포함, 12/14 15:00까지 24시간 무료.",
+      "image": "https://cdn.creativefabrica.com/2022/05/06/Yay-Its-Sunday-Fonts-30131087-1-1.png",
+      "tags": [
+        "폰트",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "deadline": "2026-12-14T15:00:00+09:00",
+      "id": "b88d3ff94d67",
+      "source": "Creative Fabrica",
+      "first_seen": "2026-12-13T18:15:30+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-14"
+    },
+    {
+      "category": "design",
+      "title": "Heart Safe Note",
+      "url": "https://www.creativefabrica.com/product/heart-safe-note/",
+      "summary": "12/13 데일리 기프트(그래픽) — Everglyph Designs의 하트 메모 그래픽. 상업용 라이선스 포함, 12/14 15:00까지 무료.",
+      "image": "https://cdn.creativefabrica.com/2025/07/18/Heart-Safe-Note-Graphics-126434835-1.png",
+      "tags": [
+        "그래픽",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "deadline": "2026-12-14T15:00:00+09:00",
+      "id": "de75ebec0389",
+      "source": "Creative Fabrica",
+      "first_seen": "2026-12-13T18:15:30+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-14"
+    },
+    {
+      "category": "design",
+      "title": "Christmas Glass Can Wrap 16 Oz",
+      "url": "https://www.creativefabrica.com/product/christmas-glass-can-wrap-16-oz/",
+      "summary": "12/13 데일리 기프트(크래프트) — Creative Fabrica Crafts의 16oz 유리컵 랩 디자인(SVG·PNG·DXF·EPS). 상업용 라이선스 포함, 12/14 15:00까지 무료.",
+      "image": "https://cdn.creativefabrica.com/2022/07/24/Christmas-Glass-Can-Wrap-16-oz-Graphics-34742945-1.jpg",
+      "tags": [
+        "크래프트",
+        "크리스마스",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "deadline": "2026-12-14T15:00:00+09:00",
+      "id": "05b761c87a60",
+      "source": "Creative Fabrica",
+      "first_seen": "2026-12-13T18:15:30+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-14"
+    },
+    {
+      "id": "c4d1ac71e09c",
+      "category": "design",
+      "title": "Eyesome - Modern Font Duo (Only Fonts)",
+      "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
+      "source": "Creative Market",
+      "deadline": "2026-12-15T14:59:59+09:00",
+      "summary": "이번 주 Free Goods(12/8 교체). 모던 세리프·스크립트 폰트 듀오. Creative Market 무료 계정, 개인용 라이선스.",
+      "image": "https://tint.creativemarket.com/mwT8JKKPwDTBQJJnGD4LTLFMtwwTwKo8mIgant6IDkE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzUvNC1vLnBuZw?1651480708",
+      "tags": [
+        "무료",
+        "주간무료"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "7c301a6f90ee",
+      "category": "design",
+      "title": "Workbook Creator CANVA (creathrivestudio)",
+      "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
+      "source": "Creative Market",
+      "deadline": "2026-12-15T14:59:59+09:00",
+      "summary": "이번 주 Free Goods(12/8 교체). Canva용 워크북 제작 템플릿. Creative Market 무료 계정, 개인용 라이선스.",
+      "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
+      "tags": [
+        "무료",
+        "주간무료"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "fcc041b4ae8f",
+      "category": "design",
+      "title": "Après-Ski Clipart (Teresa Art Store)",
+      "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
+      "source": "Creative Market",
+      "deadline": "2026-12-15T14:59:59+09:00",
+      "summary": "이번 주 Free Goods(12/8 교체). 겨울 스키장 테마 클립아트. Creative Market 무료 계정, 개인용 라이선스.",
+      "image": "https://tint.creativemarket.com/M2tnsG5sVwDxQ_zJEQ-RUz7Rt-DPzcLQr31_KW9Gce4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjYvcHJldmlld18wMS1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
+      "tags": [
+        "무료",
+        "주간무료"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "7cd7dfa63c4e",
+      "category": "design",
+      "title": "Retro Groovy Merry Christmas (semenova.sense)",
+      "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
+      "source": "Creative Market",
+      "deadline": "2026-12-15T14:59:59+09:00",
+      "summary": "이번 주 Free Goods(12/8 교체). 레트로 그루비 스타일 크리스마스 그래픽. Creative Market 무료 계정, 개인용 라이선스.",
+      "image": "https://tint.creativemarket.com/hgVOSi-N5LdkGr5cCsNWhr7NUQOrmsz6BIO9A2se1VE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjUvNTE2NTIvNTE2NTI4NDQvcHJlc2VudC0wMS1vLnBuZyMxNzI3MTU1NjI5?1727155629",
+      "tags": [
+        "무료",
+        "주간무료"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2354807ba437",
+      "category": "3d",
+      "title": "Toy Maker's Workshop Environment",
+      "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
+      "source": "Fab (Epic Games)",
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "summary": "Switchboard Studios · 3D 모델",
+      "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/b3f7ed36-0e62-4c30-a2f1-e926c1ad50ae.jpg",
+      "tags": [
+        "기간한정 무료",
+        "3D 모델",
+        "원래 $11.99"
+      ],
+      "first_seen": "2026-12-07T13:51:22.079475+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "f5b8e6f0ada8",
+      "category": "3d",
+      "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
+      "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
+      "source": "Fab (Epic Games)",
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "summary": "BitProtectStudio · 툴·플러그인",
+      "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/8ce26935-bc18-4cfa-b6ab-64419723ed46.jpg",
+      "tags": [
+        "기간한정 무료",
+        "툴·플러그인",
+        "원래 $21.24"
+      ],
+      "first_seen": "2026-12-07T13:51:22.079475+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "836ff2225ee5",
+      "category": "3d",
+      "title": "Modular Subway Tunnels",
+      "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
+      "source": "Fab (Epic Games)",
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "summary": "Abandoned World · 3D 모델",
+      "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/98930884-0aed-485f-99e3-974a34ee57a1.jpg",
+      "tags": [
+        "기간한정 무료",
+        "3D 모델",
+        "원래 $17.99"
+      ],
+      "first_seen": "2026-12-07T13:51:22.079475+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "ace8c38dfbd3",
+      "category": "3d",
+      "title": "크리스마스 홈파티 상차림 (돈드로우 · 스케치업)",
+      "url": "https://dontdraw.com/itemDetail.html?pdIdx=2634",
+      "source": "돈드로우",
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "summary": "2026-12-01~12-15 기간한정 무료배포(오늘 마감). 크리스마스 테이블보·스프·빵·샴페인·케이크·눈사람 디저트 SKP 소품 2개(137.72MB). 개인·상업 웹툰/출판/일러스트 사용 가능, 변형 공유·재배포·재판매 금지. 돈드로우 무료 회원 로그인 후 0원 다운로드.",
+      "image": "https://dontdraw.com/_upload_file/20250314141120_Zq4.png",
+      "tags": [
+        "스케치업",
+        "3D 소품",
+        "크리스마스",
+        "오늘 마감"
+      ],
+      "first_seen": "2026-12-15T19:05:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "6511028643b0",
+      "category": "game",
+      "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+      "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "source": "GamePower",
+      "deadline": "2026-12-16T08:59:00+09:00",
+      "summary": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+      "image": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
+      "tags": [
+        "아케이드",
+        "PC",
+        "Steam",
+        "정가 $6.99"
+      ],
+      "first_seen": "2026-12-15T22:40:58.953465+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "bdd4f57f275f",
+      "url": "https://www.creativefabrica.com/product/funny-star/",
+      "title": "Funny Star",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-16T15:00:00+09:00",
+      "summary": "12/15 데일리 기프트(폰트) — Creative Fabrica Fonts의 별 장식이 들어간 장식용 폰트. 상업용 라이선스 포함, 12/16 15:00까지 24시간 무료.",
+      "tags": [
+        "폰트",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "image": "https://cdn.creativefabrica.com/2024/05/14/Funny-Star-Fonts-97606342-1.png",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-16"
+    },
+    {
+      "id": "baec037ed031",
+      "url": "https://www.creativefabrica.com/product/try-again-tomorrow-radiant-mantra/",
+      "title": "Try Again Tomorrow, Radiant Mantra",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-16T15:00:00+09:00",
+      "summary": "12/15 데일리 기프트(그래픽) — Everglyph Designs의 문구·포스터형 그래픽. 상업용 라이선스 포함, 12/16 15:00까지 24시간 무료. (상품 URL은 슬러그 기준, 페이지 제목 미확인)",
+      "tags": [
+        "그래픽",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "image": "https://cdn.creativefabrica.com/2026/02/06/Try-Again-Tomorrow-Radiant-Mantra-Graphics-141854368-1.png",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-16"
+    },
+    {
+      "id": "56481c3e8066",
+      "url": "https://www.creativefabrica.com/product/christmas-sloth-kawaii/",
+      "title": "Christmas Sloth Kawaii",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-16T15:00:00+09:00",
+      "summary": "12/15 데일리 기프트(크래프트) — Creative Fabrica Crafts의 크리스마스 나무늘보 SVG·PNG·DXF·EPS 커팅 파일. 상업용 라이선스 포함, 12/16 15:00까지 24시간 무료. (상품 URL은 슬러그 기준, 페이지 제목 미확인)",
+      "tags": [
+        "크래프트",
+        "데일리 기프트",
+        "24시간",
+        "SVG"
+      ],
+      "image": "",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-16"
+    },
+    {
+      "id": "a97e6a11c64f",
+      "category": "3d",
+      "title": "농구공 (Cheonjun Outline · 클립스튜디오)",
+      "url": "https://cheonjun.com/products/cheonjun-store-100",
+      "source": "천준스토어",
+      "deadline": "2026-12-16T17:15:00+09:00",
+      "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
+      "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
+      "tags": [
+        "클립스튜디오",
+        "3D 소품",
+        "무료→유료 전환"
+      ],
+      "first_seen": "2026-12-09T19:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "a92699e3c193",
+      "category": "3d",
+      "title": "축구공 (Cheonjun Outline · 클립스튜디오)",
+      "url": "https://cheonjun.com/products/cheonjun-store-99",
+      "source": "천준스토어",
+      "deadline": "2026-12-16T17:15:00+09:00",
+      "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
+      "image": "https://cheonjun.com/api/product-images/4dea3ee3-6351-40d9-a76e-89a5173dca4a-image.jpg",
+      "tags": [
+        "클립스튜디오",
+        "3D 소품",
+        "무료→유료 전환"
+      ],
+      "first_seen": "2026-12-09T19:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "d6b5981c9f1f",
+      "category": "3d",
+      "title": "야구공·야구배트 (Cheonjun Outline · 클립스튜디오)",
+      "url": "https://cheonjun.com/products/cheonjun-store-98",
+      "source": "천준스토어",
+      "deadline": "2026-12-16T17:15:00+09:00",
+      "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
+      "image": "https://cheonjun.com/api/product-images/9402cb9c-59a2-49a1-8467-4fb442cf8caa-image.jpg",
+      "tags": [
+        "클립스튜디오",
+        "3D 소품",
+        "무료→유료 전환"
+      ],
+      "first_seen": "2026-12-09T19:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "32b6e05a6269",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330817",
+      "title": "【한정 기간 무료 제공】효과음 모음집4 (공격력센주인님)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": "2026-12-17T00:00:00+09:00",
+      "summary": "2026-12-15 공개, 12/17 자정 유료 전환 예정인 한정 기간 무료. 웹툰·만화용 효과음(의성어) 모음집, 수정하기 쉽게 벡터 레이어로 작성. 획을 겹쳐 쓴 효과음은 확대·축소 시 래스터화 권장. 클튜 소재집.",
+      "tags": [
+        "클립스튜디오",
+        "효과음",
+        "웹툰 소재",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/17/08/2330817/thumbnail?1797325904",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "1e1bc82a4fc9",
+      "url": "https://www.creativefabrica.com/product/stay-fair/",
+      "title": "Stay Fair",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-17T15:00:00+09:00",
+      "summary": "12/16 데일리 기프트(폰트) — Creative Fabrica Fonts의 모던 세리프 폰트. 상업용 라이선스 포함, 12/17 15:00까지 24시간 무료.",
+      "tags": [
+        "폰트",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "image": "https://cdn.creativefabrica.com/2025/10/03/Stay-Fair-Fonts-132229997-1.png",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-17"
+    },
+    {
+      "id": "aa934aba297a",
+      "url": "https://www.creativefabrica.com/product/holiday-mischief-christmas-elf/",
+      "title": "Holiday Mischief Christmas Elf",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-17T15:00:00+09:00",
+      "summary": "12/16 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 엘프 카와이 그래픽(PNG·SVG). 상업용 라이선스 포함, 12/17 15:00까지 24시간 무료.",
+      "tags": [
+        "그래픽",
+        "데일리 기프트",
+        "24시간",
+        "SVG"
+      ],
+      "image": "https://cdn.creativefabrica.com/2025/11/12/Holiday-Mischief-Elf-Graphics-135317447-1.png",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-17"
+    },
+    {
+      "id": "aa31bd2a58e8",
+      "url": "https://www.creativefabrica.com/product/christmas-post-card-vintage-ephemera-santa-claus-2/",
+      "title": "Christmas Post Card, Vintage Ephemera - Santa Claus",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-17T15:00:00+09:00",
+      "summary": "12/16 데일리 기프트(크래프트) — Creative Fabrica Crafts의 빈티지 산타 크리스마스 엽서 커팅 파일(SVG·투명 PNG·DXF·EPS). 상업용 라이선스 포함, 12/17 15:00까지 24시간 무료. (12/8 데일리 기프트와 같은 상품이 다시 올라옴)",
+      "tags": [
+        "크래프트",
+        "데일리 기프트",
+        "24시간",
+        "SVG"
+      ],
+      "image": "https://cdn.creativefabrica.com/2022/12/26/1672088453/Christmas-Post-Card-Vintage-Ephemera-Santa-Claus.jpg",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "group": "cf-daily-2026-12-17"
+    },
+    {
+      "id": "0795358541e4",
+      "category": "trial",
+      "title": "[팬콜/누적1억] 다시만나는 가을 숲향기 (누아블랑)",
+      "url": "https://tumblbug.com/8202",
+      "source": "텀블벅 체험단",
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "summary": "누아블랑 향기 라인 프리오더(~12/17). 같은 브랜드의 새 프로젝트 '봄숲속 향기'(8203)도 알림신청 중.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzc3OGI1MTZjLTdhMDEtNGY3Ny04YWFjLTkzZDY4YWY4MTU2MC9iNjU0NzcwZC1iZmJjLTQ4YzctODBmMy01ZjJjYzM4MDIxNDguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NDY1LCJoZWlnaHQiOjQ2NSwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOm51bGx9LCJyb3VuZENyb3AiOmZhbHNlLCJyb3RhdGUiOm51bGx9fQ==",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-02T18:07:35.711055+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "f78acb31a2c3",
+      "category": "game",
+      "title": "Skull and Bones Deluxe Edition",
+      "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
+      "source": "Epic Games",
+      "deadline": "2026-12-18T01:00:00+09:00",
+      "summary": "Skull and Bones Deluxe Edition",
+      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "tags": [
+        "Epic",
+        "지금 무료"
+      ],
+      "first_seen": "2026-12-11T06:55:43.302743+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "39696e1e5ede",
+      "category": "design",
+      "title": "The Christmas Joy Plus Bundle - Pack of 25 Exciting Designs",
+      "url": "https://designbundles.net/free-design-of-the-week",
+      "source": "디자인번들",
+      "deadline": "2026-12-19T00:00:00+09:00",
+      "summary": "이번 주 무료 디자인(12/12 교체) — 크리스마스 디자인 25종 묶음, SVG. 프리미엄 라이선스(상업·개인용).",
+      "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
+      "tags": [
+        "이번 주 무료",
+        "SVG",
+        "크리스마스"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "421385e81f8c",
+      "category": "design",
+      "title": "Elfie - Free Font Of The Week",
+      "url": "https://fontbundles.net/free-font-of-the-week",
+      "source": "디자인번들",
+      "deadline": "2026-12-19T00:00:00+09:00",
+      "summary": "이번 주 무료 폰트(12/12 교체) — 엘프 감성 장식 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
+      "image": "https://i.fbcd.co/products/resized/resized-750-500/95df11aa1466d4369831d8f4dc141c4f735989833fcc1ebdca821c075930775c.jpg",
+      "tags": [
+        "이번 주 무료",
+        "폰트",
+        "크리스마스"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "33365d700077",
+      "category": "game",
+      "title": "My Time at Sandrock",
+      "url": "https://store.epicgames.com/ko/p/my-time-at-sandrock",
+      "source": "Epic Games",
+      "deadline": "2026-12-19T01:00:00+09:00",
+      "summary": "My Time at Sandrock",
+      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "tags": [
+        "Epic",
+        "지금 무료"
+      ],
+      "first_seen": "2026-12-18T06:45:11.171279+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "a9bcc2b71d3b",
+      "category": "design",
+      "title": "400 Standard User Interface Icons",
+      "url": "https://www.codester.com/items/51496/400-standard-user-interface-icons",
+      "source": "Codester",
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/051/51496/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-14T21:15:56.955712+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "d2ba1c79c297",
+      "category": "design",
+      "title": "Restaurant Signboard Mockup PSD",
+      "url": "https://www.codester.com/items/48648/restaurant-signboard-mockup-psd",
+      "source": "Codester",
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/048/48648/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-14T21:15:56.955712+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "15ffa232c9ca",
+      "category": "design",
+      "title": "White Frame And Laptop on Warm Interior - Mockup",
+      "url": "https://www.codester.com/items/47859/white-frame-and-laptop-on-warm-interior-mockup",
+      "source": "Codester",
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/047/47859/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-14T21:15:56.955712+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "94ef73c84484",
+      "category": "design",
+      "title": "500 Mobile App Vector icons",
+      "url": "https://www.codester.com/items/40442/500-mobile-app-vector-icons",
+      "source": "Codester",
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "image": "https://www.codester.com/static/uploads/items/000/040/40442/preview-small.jpg",
+      "tags": [
+        "무료"
+      ],
+      "first_seen": "2026-12-14T21:15:56.955712+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "b8d1ff71b968",
+      "category": "game",
+      "title": "MOLOKAUST (itch.io) Giveaway",
+      "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+      "source": "GamePower",
+      "deadline": "2026-12-21T08:59:00+09:00",
+      "summary": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "image": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
+      "tags": [
+        "공포",
+        "PC",
+        "Itch.io",
+        "정가 $10.00"
+      ],
+      "first_seen": "2026-12-17T05:44:52.599814+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "e468b8a98975",
+      "url": "https://creativemarket.com/ThaismotaCreativeCo/291940100-Watercolor-Christmas-Botanicals",
+      "title": "Watercolor Christmas Botanicals",
+      "source": "Creative Market",
+      "category": "design",
+      "deadline": "2026-12-22T14:59:59+09:00",
+      "summary": "",
+      "tags": [
+        "이번 주 무료"
+      ],
+      "image": "https://tint.creativemarket.com/k-hvyoqF-aV4PrmhSePvQSWsndc6pGh-sCSDvyFJf1k/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjYvNTQ2NjUvNTQ2NjU3NTcvMS1vLnBuZyMxNzYyNjQ5MjY1?1762649265",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "6df969b94e6c",
+      "url": "https://creativemarket.com/LorenSchmidtStudio/5336069-Carter-An-All-Caps-Serif-Font",
+      "title": "Carter - An All Caps Serif Font",
+      "source": "Creative Market",
+      "category": "design",
+      "deadline": "2026-12-22T14:59:59+09:00",
+      "summary": "",
+      "tags": [
+        "이번 주 무료"
+      ],
+      "image": "https://tint.creativemarket.com/GbJRqTCB4BkSEpRHpFnT_IG6f_WjzUlK8WXyHouLMQQ/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzExMDkvMTEwOTAvMTEwOTAyOTAvY3JlYXRpdmUtbWFya2V0LWxpc3RpbmdzLTMuMjgtby5wbmc?1633458834",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2281c1f4f3c9",
+      "url": "https://creativemarket.com/Mahesans.Co/291930089-Sherlock-%E2%80%93-Elegant-Classic-Serif",
+      "title": "Sherlock – Elegant Classic Serif",
+      "source": "Creative Market",
+      "category": "design",
+      "deadline": "2026-12-22T14:59:59+09:00",
+      "summary": "",
+      "tags": [
+        "이번 주 무료"
+      ],
+      "image": "https://tint.creativemarket.com/dL74mg4Xv_uB7HcWysR_sb1exTaaMBfT2Zis8y9JnWA/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjMvNTQ2MzIvNTQ2MzI3ODcvNC1vLmpwZyMxNzYyMTc4NTA4?1762178508",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "383624f0c6f0",
+      "url": "https://creativemarket.com/J.Studio/42226670-Glass-Displacer-for-Photoshop",
+      "title": "Glass Displacer for Photoshop",
+      "source": "Creative Market",
+      "category": "design",
+      "deadline": "2026-12-22T14:59:59+09:00",
+      "summary": "",
+      "tags": [
+        "이번 주 무료"
+      ],
+      "image": "https://tint.creativemarket.com/am-UdpwApJMd4sRWqj9mzHOACtw_mQR5npDWkeHrm58/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzQ4OTAvNDg5MDUvNDg5MDUwMTUvMS1vLmpwZw?1694524121",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "72329f2aee7f",
+      "category": "game",
+      "title": "TTPK (Stove) Giveaway",
+      "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+      "source": "GamePower",
+      "deadline": "2026-12-23T08:59:00+09:00",
+      "summary": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+      "image": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
+      "tags": [
+        "스토브",
+        "도트",
+        "액션",
+        "PC",
+        "정가 $2.99"
+      ],
+      "first_seen": "2026-12-11T06:55:43.302743+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "cbf0504e201b",
+      "category": "trial",
+      "title": "눈떠보니 수인 미녀들이 나를 기다린다 (쪼물락 스튜디오)",
+      "url": "https://tumblbug.com/sumina",
+      "source": "텀블벅 체험단",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "summary": "쪼물락 스튜디오 땅따먹기 퍼즐, 191%·955,500원·16일 남음(12/24 마감).",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzhmZTY1ODI1LTJkMTgtNDM4Yi1iZmY5LTYzODAzOWU0MjYzNi9hYTI2YjU2YS00YzI2LTQ1NDktYTE2YS02YjI3YmEyMWNlYzEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-02T18:07:35.711055+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "a98d77b23500",
+      "category": "design",
+      "title": "후광부터 문양까지 〈헤일로소재〉 무료 소재 (패턴브러쉬 40종)",
+      "url": "https://tumblbug.com/halo_1",
+      "source": "텀블벅",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "summary": "웹툰배경제작소 펀딩(692% 달성) 기념 무료 공개분 — 패턴브러쉬 자개 20종 + 라인 20종(.sut), 프로젝트 소개의 Pattern Brush40 다운로드에서 받기. 후원 여부와 무관하게 무료, 상업·비상업 사용 가능(재배포·양도 금지).",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzRkMGE0YTY3LTJjZjYtNDUxZi1hNTI3LTg1Y2FkNmRlOWEwZS9hODcxMmMxNy00ODYwLTRlN2ItYjJjYy01ZTM3YmNhYjE5NGYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "클립스튜디오",
+        "패턴브러쉬",
+        "웹툰 소재",
+        "무료 배포"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "4355ecec7030",
+      "category": "etc",
+      "title": "DearOrbit — 일정·가계부·메모 통합 관리 프로그램 (12/25까지 무료)",
+      "url": "https://www.postype.com/@whit5water/post/23848026",
+      "source": "포스타입",
+      "deadline": "2026-12-25T00:00:00+09:00",
+      "summary": "2026-12-12 공개, 12/25 자정까지 무료(이후 배포 미정). 일정·가계부·달력·메모·갤러리·테마 꾸미기·유튜브 노래재생·항목별 스티커를 한 프로그램에 담았고 안 쓰는 메뉴는 끌 수 있음. Windows x64 실행 파일 78.7MB.",
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/08/36/8e1fd816604900448004847676.gif?w=1000&h=500&q=65",
+      "tags": [
+        "자작 프로그램",
+        "일정관리",
+        "Windows",
+        "기간한정 무료"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "cac283a464ac",
+      "category": "3d",
+      "title": "Inspection System Pro by Moonville",
+      "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
+      "source": "Fab (Epic Games)",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "summary": "Moonville Entertainment · game-system",
+      "image": "https://media.fab.com/image_previews/gallery_images/b5b38a1e-ab77-461c-8699-dc6dcd470e10/433ebab0-acd2-4a4a-a985-5796f3629b54.jpg",
+      "tags": [
+        "기간한정 무료",
+        "game-system",
+        "원래 $19.99"
+      ],
+      "first_seen": "2026-12-16T17:21:13.180826+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "8cdf1207a769",
+      "category": "3d",
+      "title": "Frostscape",
+      "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
+      "source": "Fab (Epic Games)",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "summary": "CropCraft Studios · 3D 모델",
+      "image": "https://media.fab.com/image_previews/gallery_images/30422cd7-ce88-424d-975c-5f33ad3eb0e0/7a476adb-47d6-4d3c-ab57-da1d14494f97.jpg",
+      "tags": [
+        "기간한정 무료",
+        "3D 모델",
+        "원래 $17.49"
+      ],
+      "first_seen": "2026-12-16T17:21:13.180826+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "9837d4b5f255",
+      "category": "3d",
+      "title": "VLGS 2D Sidescroller Framework",
+      "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
+      "source": "Fab (Epic Games)",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "summary": "Vanlife Game Studio · 게임 템플릿",
+      "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/6c7b5952-c135-4bad-84aa-5c38d374d89f.jpg",
+      "tags": [
+        "기간한정 무료",
+        "게임 템플릿",
+        "원래 $9.99"
+      ],
+      "first_seen": "2026-12-16T17:21:13.180826+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "12970da4e94a",
+      "category": "trial",
+      "title": "내 작은 물건을 꼬옥 안아주는 동물 오브제 (알리오)",
+      "url": "https://tumblbug.com/alio",
+      "source": "텀블벅 체험단",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "summary": "제로웨이스트 지향 라이프스타일 브랜드 알리오의 동물 오브제. 110% 달성, 25일 남음.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzU3ZTdkMGIyLTUwNWMtNGY5My1iNjBjLTU4ZGViZTQxODRmOS9jZmMxNGRjNy0xYzQ2LTRmMDgtYjhhNi1lMjIzZTRhNzAxMjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-02T18:07:35.711055+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "3421be950fbc",
+      "category": "game",
+      "title": "Rulebound (itch.io) Giveaway",
+      "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+      "source": "GamePower",
+      "deadline": "2027-01-01T08:59:00+09:00",
+      "summary": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "image": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
+      "tags": [
+        "공포",
+        "PC",
+        "Itch.io",
+        "정가 $6.99"
+      ],
+      "first_seen": "2026-11-28T10:01:39.183151+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2f5a50d3148f",
+      "category": "game",
+      "title": "Will Glow the Wisp (itchio) Giveaway",
+      "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+      "source": "GamePower",
+      "deadline": "2027-01-06T08:59:59+09:00",
+      "summary": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+      "image": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
+      "tags": [
+        "플랫포머",
+        "PC",
+        "Itch.io",
+        "정가 $2.99"
+      ],
+      "first_seen": "2026-12-12T18:08:38.574600+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "8c25d8100267",
+      "category": "photo",
+      "title": "아이클릭아트 무료콘텐츠 (월 100컷 · 주간 무료 30컷)",
+      "url": "https://www.iclickart.co.kr/free/freeimage",
+      "source": "아이클릭아트",
+      "deadline": null,
+      "summary": "무료회원 가입 + 마케팅 정보 수신 동의(이메일·SMS·유선상담) 후 매월 100컷 다운로드(같은 이미지 재다운로드도 컷 차감). 주간무료이미지 30컷은 매주 새 콘텐츠로 업데이트되고, 월페이퍼(/free/wallpaper)·한국관광공사(/free/tour) 무료 이미지도 함께 제공. 회원 유지 기간에만 사용 가능하고 재배포·유료판매·공모전/전시 출품·로고/CI/BI 등록·AI 학습/NFT 사용은 금지.",
+      "image": "https://thumb14.iclickart.co.kr/Thumb14/17220000/17212335.jpg",
+      "tags": [
+        "월 100컷 무료",
+        "주간 무료 30컷",
+        "한국관광공사"
+      ],
+      "first_seen": "2026-12-11T02:15:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "65100a82dfb4",
+      "category": "design",
+      "title": "아이클릭아트 무료 PPT 템플릿 (JPG + PPT 원본)",
+      "url": "https://www.iclickart.co.kr/free/pptfree",
+      "source": "아이클릭아트",
+      "deadline": null,
+      "summary": "발표·보고서·수업 자료용 무료 PPT 템플릿을 웹용 JPG와 PPT 원본 파일로 제공. 무료회원(마케팅 정보 수신 동의) 기준 월 100컷 다운로드이고, PPT에 쓴 글꼴은 유료회원 폰트라 없으면 텍스트 박스가 썸네일과 다르게 보일 수 있어요.",
+      "image": "https://thumb14.iclickart.co.kr/Thumb14/15640000/15636529.jpg",
+      "tags": [
+        "무료 PPT",
+        "PPT 원본",
+        "월 100컷 무료"
+      ],
+      "first_seen": "2026-12-11T02:15:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "e2741058297d",
+      "category": "design",
+      "title": "아이클릭아트 무료폰트 (TTF · OTF)",
+      "url": "https://www.iclickart.co.kr/free/fontfree",
+      "source": "아이클릭아트",
+      "deadline": null,
+      "summary": "회원 편의로 제공하는 무료폰트(TTF·OTF) 모음. 폰트 저작권은 각 폰트 저작권자에게 있어 사용 전 공식 홈페이지의 사용범위를 확인해야 하고, 폰트 파일 자체의 유료판매·양도·변형은 금지.",
+      "image": "https://thumb14.iclickart.co.kr/Thumb14/17020000/17015769.jpg",
+      "tags": [
+        "무료폰트",
+        "TTF",
+        "OTF"
+      ],
+      "first_seen": "2026-12-11T02:15:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "5191454a5b62",
+      "category": "design",
+      "title": "Pngtree 목업 (패키지 · 디바이스 · 인쇄)",
+      "url": "https://kor.pngtree.com/so/목업",
+      "source": "Pngtree",
+      "deadline": null,
+      "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 스마트폰·노트북·티셔츠·패키지·인쇄물 목업 PNG/PSD 모음(이미지 1만 5천+ · 템플릿 2,400+). 상세 페이지에서 바로 내려받아 합성에 쓰면 돼요.",
+      "image": "assets/thumbs/pngtree-mockup.svg",
+      "tags": [
+        "회원권",
+        "목업"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "c66dc1727191",
+      "category": "design",
+      "title": "Pngtree 이펙트 (텍스트 효과 · 빛 · 파티클)",
+      "url": "https://kor.pngtree.com/so/이펙트",
+      "source": "Pngtree",
+      "deadline": null,
+      "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 텍스트 효과·빛·파티클·반짝임 등 이펙트 PNG/PSD 소스 모음. 썸네일·포스터 마감용으로 쓰기 좋아요.",
+      "image": "assets/thumbs/pngtree-effect.svg",
+      "tags": [
+        "회원권",
+        "이펙트"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "a701a27ca782",
+      "category": "design",
+      "title": "Pngtree 템플릿 (포스터 · 배너 · SNS)",
+      "url": "https://kor.pngtree.com/so/템플릿",
+      "source": "Pngtree",
+      "deadline": null,
+      "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 포스터·배너·SNS·PPT 템플릿(PSD/AI) 모음. 카드뉴스·상세페이지 초안 잡을 때 꺼내 쓰면 돼요.",
+      "image": "assets/thumbs/pngtree-template.svg",
+      "tags": [
+        "회원권",
+        "템플릿"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "6f9f4b124889",
+      "category": "design",
+      "title": "Pngtree 텍스처 (재질 · 패턴 · 표면)",
+      "url": "https://kor.pngtree.com/so/텍스처",
+      "source": "Pngtree",
+      "deadline": null,
+      "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 종이·금속·패브릭·그라데이션 등 재질·패턴·표면 텍스처 모음. 배경·합성 질감 올릴 때 써요.",
+      "image": "assets/thumbs/pngtree-texture.svg",
+      "tags": [
+        "회원권",
+        "텍스처"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "e00ca807f1eb",
+      "category": "photo",
+      "title": "Pngtree 투명 PNG · 배경 (누끼 · 일러스트)",
+      "url": "https://kor.pngtree.com/so/배경",
+      "source": "Pngtree",
+      "deadline": null,
+      "summary": "회원권(유료 멤버십) 결제 보유 · 상시 이용 가능. 누끼 딴 투명 PNG와 배경 이미지 모음. 일러스트·합성 소스로 바로 쓰면 돼요.",
+      "image": "assets/thumbs/pngtree-transparent.svg",
+      "tags": [
+        "회원권",
+        "PNG · 배경"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "695b9a322c4a",
+      "category": "photo",
+      "title": "셀수스 협동조합 사진 (저작권 프리 무상공유)",
+      "url": "https://www.celsus.org/photo",
+      "source": "셀수스 협동조합",
+      "deadline": null,
+      "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 저작권 프리 사진 자료 모음. 출처 표기·사용 조건은 상세 페이지에서 한 번 확인해요.",
+      "image": "assets/thumbs/celsus-photo.svg",
+      "tags": [
+        "무상공유",
+        "사진"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "eae12fe58b61",
+      "category": "etc",
+      "title": "셀수스 협동조합 오디오 (사운드 · 음악 무상공유)",
+      "url": "https://www.celsus.org/25",
+      "source": "셀수스 협동조합",
+      "deadline": null,
+      "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 사운드·음악 오디오 자료 모음. 영상 배경음·효과음 소스로 쓰면 돼요.",
+      "image": "assets/thumbs/celsus-audio.svg",
+      "tags": [
+        "무상공유",
+        "오디오"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "167269a44a4b",
+      "category": "etc",
+      "title": "셀수스 협동조합 동영상 (영상 소스 무상공유)",
+      "url": "https://www.celsus.org/26",
+      "source": "셀수스 협동조합",
+      "deadline": null,
+      "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 영상 소스 모음. 릴스·쇼츠 컷 사이에 끼울 소재로 쓰면 돼요.",
+      "image": "assets/thumbs/celsus-video.svg",
+      "tags": [
+        "무상공유",
+        "동영상"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "d4701c665e44",
+      "category": "etc",
+      "title": "셀수스 협동조합 대본 · 시나리오 (텍스트 · 원고 모음)",
+      "url": "https://www.celsus.org/1558586000",
+      "source": "셀수스 협동조합",
+      "deadline": null,
+      "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 대본·시나리오 등 텍스트·원고 모음. 영상 기획·연출 참고용으로 봐요.",
+      "image": "assets/thumbs/celsus-script.svg",
+      "tags": [
+        "무상공유",
+        "대본·시나리오"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "b8224d74e93e",
+      "category": "etc",
+      "title": "셀수스 협동조합 금주의 베스트 (인기 무상공유 자료)",
+      "url": "https://www.celsus.org/21",
+      "source": "셀수스 협동조합",
+      "deadline": null,
+      "summary": "저작권 프리 자료 무상공유 · 상시 이용 가능. 그 주에 인기 있는 무상공유 자료를 모아 둔 목록. 뭘 받을지 고를 때 먼저 보면 돼요.",
+      "image": "assets/thumbs/celsus-best.svg",
+      "tags": [
+        "무상공유",
+        "베스트"
+      ],
+      "first_seen": "2026-12-13T02:21:08+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "0fc2052ab60d",
+      "category": "game",
+      "title": "Last Room (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+      "image": "https://www.gamerpower.com/offers/1/68f91bd81c328.jpg",
+      "tags": [
+        "퍼즐",
+        "PC",
+        "DRM-Free",
+        "정가 $29.99"
+      ],
+      "first_seen": "2026-10-20T20:01:43.907865+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "6361b02fca18",
+      "category": "game",
+      "title": "Battle Ram (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+      "image": "https://www.gamerpower.com/offers/1/68efabd65f913.jpg",
+      "tags": [
+        "액션",
+        "아케이드",
+        "PC",
+        "DRM-Free",
+        "정가 $29.99"
+      ],
+      "first_seen": "2026-10-20T20:01:43.907865+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "c7120a4df0f6",
+      "category": "game",
+      "title": "Leaper (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
+      "image": "https://www.gamerpower.com/offers/1/68e6513c31514.jpg",
+      "tags": [
+        "도트",
+        "플랫포머",
+        "PC",
+        "DRM-Free",
+        "정가 $4.99"
+      ],
+      "first_seen": "2026-10-20T20:01:43.907865+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "636f3ca7798e",
+      "category": "game",
+      "title": "GigaBash (Stove) Giveaway",
+      "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
+      "image": "https://www.gamerpower.com/offers/1/69567c4ee0fa3.jpg",
+      "tags": [
+        "스토브",
+        "액션",
+        "PC",
+        "정가 $24.99"
+      ],
+      "first_seen": "2026-10-20T20:01:43.907865+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "dea42b98e100",
+      "category": "game",
+      "title": "ANCIENT EVIL (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+      "image": "https://www.gamerpower.com/offers/1/69024dade7c16.jpg",
+      "tags": [
+        "공포",
+        "퍼즐",
+        "PC",
+        "DRM-Free",
+        "정가 $4.99"
+      ],
+      "first_seen": "2026-10-27T07:15:10.713096+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "e8a25cd38433",
+      "category": "game",
+      "title": "My Darkest Witch (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "image": "https://www.gamerpower.com/offers/1/69061997da81d.jpg",
+      "tags": [
+        "공포",
+        "아케이드",
+        "PC",
+        "DRM-Free",
+        "정가 $4.99"
+      ],
+      "first_seen": "2026-10-31T06:54:27.269674+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "783eb460ce44",
+      "category": "game",
+      "title": "Mysterious House (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+      "image": "https://www.gamerpower.com/offers/1/68fcca241e9d0.jpg",
+      "tags": [
+        "플랫포머",
+        "아케이드",
+        "PC",
+        "DRM-Free",
+        "정가 $0.99"
+      ],
+      "first_seen": "2026-11-28T01:03:34.296025+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "d3362fc4d768",
+      "category": "trial",
+      "title": "초록을 머금은, 싱그러운 생장미의 향기 (아미엘 AMIEL)",
+      "url": "https://tumblbug.com/amiel_dearrose",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "그린 노트·블랙베리 계열 생장미 향기. 알림신청 135명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzUzNzE5NWViLWQwNjMtNDRjZC04MjhiLWExYjE1OWEyMDY0Yi8zNzlkNTA1Ni03MTRlLTRhNDItYWU3Mi1hNzE2M2U0YzQ5NzAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-02T18:07:35.711055+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "6bea0540ebdd",
+      "category": "trial",
+      "title": "국문+영문 만년형 일정+습관+투두 플래너 (데일리 스튜디오)",
+      "url": "https://tumblbug.com/deily-habit-planner",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "베스트셀러 만년형 플래너의 해외 진출 프로젝트(국문+영문). 38% 달성·193,900원·25일 남음.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2VhZWZhMTNkLWM2OTktNDAzYS04YTA2LTEyMTYxOGExYTZhNy9kZDUwYTQxYS03NWFjLTQ1MTktOTM2OC1iZjcxNDUyZDRiNjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-02T18:07:35.711055+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "fa9d39986abb",
+      "category": "photo",
+      "title": "유토이미지 무료콘텐츠 (일 10컷 · 월 100컷 무료)",
+      "url": "https://www.utoimage.com/?m=goods.free",
+      "source": "유토이미지",
+      "deadline": null,
+      "summary": "마케팅 정보 수신 동의 후 사진·일러스트·아이콘·그래픽·PPT를 하루 10컷, 한 달 100컷 무료 다운로드(표준 라이선스). 무료콘텐츠 > 한국관광공사는 하루 20컷·한 달 600컷(공공누리 제1유형, 출처 표기 필수).",
+      "image": "",
+      "tags": [
+        "월 100컷 무료",
+        "일 10컷",
+        "표준라이선스"
+      ],
+      "first_seen": "2026-12-03T13:32:39+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "250fb5fe4c3c",
+      "category": "design",
+      "title": "Creative Fabrica Freebies · 무료 번들 (상업용 포함)",
+      "url": "https://www.creativefabrica.com/freebies/",
+      "source": "Creative Fabrica",
+      "deadline": null,
+      "summary": "데일리 기프트와 상시 무료 번들을 한 페이지에서. 상업용 라이선스 포함, 일부는 기간 한정이라 서둘러 받아야 해요.",
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/07/Clarice-Wishes-Fonts-50844510-1-1-312x208.png",
+      "tags": [
+        "무료 번들",
+        "상업용 라이선스",
+        "상시"
+      ],
+      "first_seen": "2026-12-03T13:32:39+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "66ca9245bab4",
+      "category": "design",
+      "title": "Design Bundles 무료 디자인 리소스 · 주간 무료 (상업용 포함)",
+      "url": "https://designbundles.net/free-design-resources",
+      "source": "디자인번들",
+      "deadline": null,
+      "summary": "SVG·PNG·폰트·템플릿 등 100% 무료 리소스 모음. 대부분 프리미엄(상업용) 라이선스 포함이고, 이번 주 무료 4종도 이 페이지에서 확인할 수 있어요.",
+      "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
+      "tags": [
+        "무료 리소스",
+        "상업용 라이선스",
+        "주간 무료"
+      ],
+      "first_seen": "2026-12-03T13:32:39+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "e2d19853b33e",
+      "category": "game",
+      "title": "Die Young (IndieGala) Giveaway",
+      "url": "https://www.gamerpower.com/open/die-young",
+      "source": "GamePower",
+      "deadline": null,
+      "summary": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+      "image": "https://www.gamerpower.com/offers/1/61aa6ac241369.jpg",
+      "tags": [
+        "공포",
+        "액션",
+        "PC",
+        "DRM-Free",
+        "정가 $19.99"
+      ],
+      "first_seen": "2026-12-04T04:17:52.301576+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "7fbbdd1c0472",
+      "category": "trial",
+      "title": "올해의 나, 한 권으로 박제 완료 (말결)",
+      "url": "https://tumblbug.com/malg",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "친구가 묻고 나는 답하는 에세이 제작 키트. 알림신청 76명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzU4OWNhOTUxLTcyYzQtNDdjNC05MzM2LTkwMTc1YmMyOWRlZS81ZDg2MTFhZi1kMTZjLTRhMTQtYjNhZC0zYmZhOTA1NGNjNTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-04T18:10:27+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "70f6799b97a0",
+      "category": "trial",
+      "title": "스포츠브라 없이, 레깅스 대신 입는 요가복 (EEHNUS 이엔어스)",
+      "url": "https://tumblbug.com/eehnus",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "브라패드 내장 탑·볼륨 팬츠 요가복. 알림신청 252명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFlM2QxOWNmLTgwMTctNGQzNC04NzVhLWVkN2FlZDM4NTRhOS82ZjI2MTc5NS1hN2NlLTRlNzEtYmZlMC05MjIzM2I2ZGY5OWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-04T18:10:27+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "ca82e10f962d",
+      "category": "trial",
+      "title": "지하철 전광판 글자 그대로, 전광판체 폰트 (Leafory)",
+      "url": "https://tumblbug.com/jeongwangpan_font",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "지하철 LED 도트 폰트, 한글 11,172자. 알림신청 37명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzgyOTgwY2ZiLTVhMDYtNGU3NC1iNjUzLWU4Yjg0ZjhkNGI4ZC9mMjllMGM0Yy1hYjk0LTQyMTQtOTlmYi1kMjUzYzExNzE4NWYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단",
+        "폰트"
+      ],
+      "first_seen": "2026-12-04T18:10:27+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "43e7be12341e",
+      "category": "trial",
+      "title": "평생 여는 사주·자미두수, 현월 아카이브 (현월 아카이브)",
+      "url": "https://tumblbug.com/hyeonwol-saju-v2",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "오프라인 사주·자미두수 프로그램 + 81p 해설 도감. 알림신청 35명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzIyODg3NmQ0LWUxNmItNGQ4Mi1iMDY5LTk3YWMzZTA0ZmQ4YS84N2QyMGNlZC03NjIwLTQ5YmItYjQwNi1jMWNiMzQ0MjFiZTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-05T18:25:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "471ac7fd6a13",
+      "category": "trial",
+      "title": "2126년 언어수집가의 정원에서 온 오브제 (워킹비 스튜디오)",
+      "url": "https://tumblbug.com/garden-of-language-collector",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "두 디자이너의 2126년 언어수집가의 정원 오브제. 알림신청 27명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzI0MDZhZWJkLWVmOGQtNDE5Zi1hNGM3LTViMjE1NzE3MmFlZi8zNTQ3YzNkMy1jYjVhLTRhMTktYjVmYi1kZmMyYTIzMTU0ZDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NjUsImhlaWdodCI6NDY1LCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-05T18:25:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2becc315b73e",
+      "category": "trial",
+      "title": "끌어안고 집에 안보내주는 미친 살냄새 2 (72솝)",
+      "url": "https://tumblbug.com/joseon72",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "7중 딥머스크의 농밀함. 알림신청 131명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2IxNTM4YjljLTdjYTQtNDE3OC1hNzFjLTU2YzYwZWZmZTg1OC84OTg2OTIwOS1kODQzLTRiNDctYTY5Mi02MWRhY2VjYzU5ZjUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "96b1a17012e8",
+      "category": "trial",
+      "title": "「나두 작가 원고지」 정식판 만들기 (민짱)",
+      "url": "https://tumblbug.com/min-chan",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "원고지 규칙이 저절로 맞춰지는 PC 원고지 프로그램, 빨간 펜 첨삭·원고지 PDF 출력. 알림신청 70명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2NjNGVhYzg1LThkYTctNGFhYS05YmExLTU1ZTYyMTQxOWNhMS8xODI3OWJlMi0zOWNkLTQ3ZDYtOTVlMS1lMWJhZmY5ZDJmMjcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "4e2315ae32ec",
+      "category": "trial",
+      "title": "책상 위 작은 제본소, 미니북 책갈피 키트 (묘시 스튜디오)",
+      "url": "https://tumblbug.com/book_atelier",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "직접 만드는 미니북 책갈피 키트. 알림신청 125명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2Y4MTVhNzIyLTA5NzktNDMxMS04YWY2LTZhZmIxYjQ0NTg3ZS81NDY0MWM4MS04ZDI5LTQ1YzktODdjZi1mMTNkNGYxMjIxZDMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "05b4de6330f0",
+      "category": "trial",
+      "title": "[팬콜/누적1억] 다시만나는 봄숲속 향기 (누아블랑)",
+      "url": "https://tumblbug.com/8203",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "[팬콜/누적1억] 다시만나는 봄숲속 향기. 알림신청 98명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2YzNzVmMzE4LWQ4YzQtNGNmZS05MGVhLWY4NTBhZjYwYjEwMC84OTM1ZmE1ZC0wZjJjLTRlODQtODkwYi0yMmQzNDliMDdkMTMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTI0MCwiaGVpZ2h0IjoxMjQwLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-08T18:55:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "f82a4b3bd432",
+      "category": "trial",
+      "title": "[소장각] 테트베슈 양면 소설 <접힌 선> (도서출판 결)",
+      "url": "https://tumblbug.com/folded-line",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "앞뒤를 뒤집어 읽는 양면 제본, 같은 날 두 신문과 두 시선을 담은 3부작 제1권. 알림신청 10명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2I3N2Q4NGUyLWVkYWQtNDViNy05NzkyLWNlZTBjZDAzMmE2NS9mM2JhZDczOS05M2ZmLTQ5MjEtYjhjOC00NzAwN2E1ZTUxMWIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-09T18:20:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "1f14fe8ff895",
+      "category": "trial",
+      "title": "[7.5CM] 티 안 나는 키높이 스니커즈 (헨지)",
+      "url": "https://tumblbug.com/henji",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "7.5cm 키높이 스니커즈. 알림신청 708명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2I1MjE4MzhjLWY0NjItNGIzNi04MmMzLTk4NjY5YmFhOThkMi9iZDA0OWRmMi0zNTcwLTRkYWEtOTgwZS0zNTY0MjIyMDE3OTIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-09T18:20:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "9e73e3052e65",
+      "category": "design",
+      "title": "애니짱(일러스트야) 무료 일러스트 1,000컷 · 테마별 PNG",
+      "url": "https://anizzang.co.kr/category",
+      "source": "애니짱",
+      "deadline": null,
+      "summary": "투명배경 PNG 무료 일러스트 1,000컷을 50여 테마(가전·가족·요리·결혼·크리스마스 등)로 모아 둔 곳. 개인·상업 이용 가능, 크레딧 불필요, 수정·편집 가능 / 재배포·소재 자체 판매는 금지. 일부 AI 생성 포함. 최신 게시 2026-06-04 이후 신규 없음(12/11 확인).",
+      "image": "https://igvmhtcnrmsbvzdcgboq.supabase.co/storage/v1/object/public/images/original/illustration-yxjn27a9zya.png?format=webp&quality=85",
+      "tags": [
+        "무료 일러스트",
+        "투명 PNG",
+        "상업 이용 가능",
+        "1,000컷",
+        "최신 2026-06-04"
+      ],
+      "first_seen": "2026-12-09T19:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "ebfd5c0c0f3e",
+      "category": "3d",
+      "title": "천준스토어 무료 3D 소품 · 외곽선 리더기 (무료 카탈로그 18종)",
+      "url": "https://cheonjun.com/?catalog=free",
+      "source": "천준스토어",
+      "deadline": null,
+      "summary": "무료 탭 18건(2페이지)·전환 개수 17개. 농구공·축구공·야구공은 12/16 17:15 유료로 전환돼 목록에서 빠짐. 무료 상품은 정해진 무료 다운로드 횟수에 도달하면 유료 전환. 로그인 없이 바로 다운로드, 링크 공유만 가능·파일 재배포 금지.",
+      "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
+      "tags": [
+        "3D 소품",
+        "클립스튜디오",
+        "스케치업",
+        "바로 다운로드",
+        "무료 21종"
+      ],
+      "first_seen": "2026-12-09T19:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false,
+      "pinned": true
+    },
+    {
+      "id": "f24361954598",
+      "category": "trial",
+      "title": "한지에 스며드는 사색의 향, 묵향 (센트유니크 탐향)",
+      "url": "https://tumblbug.com/perfume_muk",
+      "source": "텀블벅 체험단",
+      "deadline": null,
+      "summary": "사색을 담은 묵향 향기. 알림신청 70명.",
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzdhYTVhYTUzLTUxNWYtNDYzMi04M2U4LTU1ZjkxMjQzNDBjOC9lMThkNWE0MC00NzJiLTQwMWUtYWExNi04MjAzYzkwZTYxNzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "tags": [
+        "체험단"
+      ],
+      "first_seen": "2026-12-10T18:15:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2f7107d056e3",
+      "category": "3d",
+      "title": "침엽수 3D 소재 세트 5종 (잎 없음)",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329627",
+      "source": "클립스튜디오",
+      "deadline": null,
+      "summary": "2026-12-11 공개, 기간 한정 무료. 일본 산림의 침엽수 5종(삼나무·사이프러스·레드소나무·전나무·낙송) 3D 소재. 클튜 4.2.0 이상 PRO/EX, 스튜디오 모드 이용.",
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/27/96/2329627/thumbnail?1796984228",
+      "tags": [
+        "클립스튜디오",
+        "3D",
+        "소재집",
+        "한정기간 무료"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "2ed8a7901f38",
+      "category": "3d",
+      "title": "3D 눈송이 귀걸이",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329623",
+      "source": "클립스튜디오",
+      "deadline": null,
+      "summary": "2026-12-11 공개, 한정기간 무료(이후 100CP 전환). 크리스마스용 3D 눈송이 귀걸이 오브젝트, 클튜 4.2.0 이상 PRO/EX·DEBUT.",
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/23/96/2329623/thumbnail?1796984286",
+      "tags": [
+        "클립스튜디오",
+        "3D 오브젝트",
+        "크리스마스",
+        "한정기간 무료"
+      ],
+      "first_seen": "2026-12-12T18:30:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "category": "design",
+      "title": "【한정 기간 무료 제공】반짝이는 브러시 (nise)",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329930",
+      "summary": "2026-12-12 공개, 며칠 내 유료 전환 예정인 한정 기간 무료 소재. 겹치면 달라붙는 효과 브러시 세트(반짝임·트로추어 타입, 스탬프·연속·산란). 클튜 PRO/EX·DEBUT, 그리기 색으로 색 변경.",
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/30/99/2329930/thumbnail?1797298510",
+      "tags": [
+        "클립스튜디오",
+        "브러시",
+        "이펙트",
+        "한정기간 무료"
+      ],
+      "deadline": null,
+      "id": "89c2611b11b4",
+      "source": "클립스튜디오",
+      "first_seen": "2026-12-13T18:15:30+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "category": "3d",
+      "title": "【한정 기간 무료 제공】뼈로 3D 구부림 타이 유니폼 (ふたばそざい)",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330151",
+      "summary": "2026-12-12 자료 추가(한정 기간 무료). 뼈대가 들어 있어 끝과 각 부위를 잡아 자유롭게 구부리는 교복 넥타이 3D 오브젝트, 색상 7종. 클튜 PRO/EX·DEBUT·MODELER.",
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/51/01/2330151/thumbnail?1797130941",
+      "tags": [
+        "클립스튜디오",
+        "3D 오브젝트",
+        "교복",
+        "한정기간 무료"
+      ],
+      "deadline": null,
+      "id": "50807acb9bef",
+      "source": "클립스튜디오",
+      "first_seen": "2026-12-13T18:15:30+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "category": "design",
+      "title": "[우드 아네모네 원경] png · 브러쉬 (창작을 위한 브러쉬&소재함)",
+      "url": "https://www.postype.com/@resource-library/post/23849587",
+      "summary": "2026-12-12 공개, 영구 무료배포. 우드 아네모네 원경 버전 PNG + 클튜 브러시(2329856). 상업 이용 가능·출처 표기 불필요, 원본·가공본 재배포 금지.",
+      "image": "https://d2ufj6gm1gtdrc.cloudfront.net/2026/12/12/16/50/a0a30817795504260020024113.jpg?w=1000&q=90",
+      "tags": [
+        "포스타입",
+        "브러시",
+        "PNG",
+        "영구 무료"
+      ],
+      "deadline": null,
+      "id": "0e01b9ced6ac",
+      "source": "포스타입",
+      "first_seen": "2026-12-13T18:15:30+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "3c5ca357ebe4",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329929",
+      "title": "【한정 기간 무료 제공】행잉 스타 3D 오브젝트 (nise)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 며칠 내 유료 전환 예정인 한정 기간 무료. 금속 질감 매달린 장식 3D 오브젝트, 자유 배치·회전, 반짝임 강화 동작 포함. 클튜 4.2.0 이상 PRO/EX.",
+      "tags": [
+        "클립스튜디오",
+        "3D 오브젝트",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/29/99/2329929/thumbnail?1797380648",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "7560a75c7d4e",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330204",
+      "title": "[한정 기간 무료 제공] 배틀, 바위가 부서지는 순간 [3D 재질 3종] (ああかあ)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 한정 기간 무료. 크게 부서지는 바위·한 방향 파편·방사형 폭발 바위 3종 3D 재질. 전투·폭발·충격 묘사용. 클튜 4.2.0 이상 PRO/EX.",
+      "tags": [
+        "클립스튜디오",
+        "3D 재질",
+        "배경",
+        "파괴",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/04/02/2330204/thumbnail?1797159755",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "8cb7d1e193fc",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330348",
+      "title": "【한정 기간 무료 제공】실험실 / 학생실【3D】 (さわらめsawarame)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 한정 기간 무료. 대학·학교 실험실/학생방 내부 3D 배경. 일부 문 개폐 가능, 롤스크린 차분 레이아웃 등록, 오브젝트 분리 이동 가능. 클튜 스튜디오 모드.",
+      "tags": [
+        "클립스튜디오",
+        "3D 배경",
+        "실내",
+        "학교",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/48/03/2330348/thumbnail?1797347175",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "12c33303ff1e",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330465",
+      "title": "【한정 기간 무료 제공】베이커리 3D (うさこusako)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 한정 기간 무료. 빵집 내부 3D 배경. 오브젝트가 분리돼 있어 상품만 바꾸면 과자점·잡화점으로도 사용 가능. 클튜 스튜디오 모드.",
+      "tags": [
+        "클립스튜디오",
+        "3D 배경",
+        "실내",
+        "상점",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/65/04/2330465/thumbnail?1797348004",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "a36423abcebd",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329693",
+      "title": "[한정 기간 무료 제공] 바위 3D 머티리 세트 [총 4종류] (ああかあ)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-13 공개, 한정 기간 무료. 둥근·각진·거대한·층 쌓인 바위 4종(컬러·그레이). 산림·바위 지대 자연 배경용. 클튜 4.2.0 이상 PRO/EX.",
+      "tags": [
+        "클립스튜디오",
+        "3D 재질",
+        "배경",
+        "바위",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/93/96/2329693/thumbnail?1797142978",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "099309dbe620",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330311",
+      "title": "[Limited-time free] male head (meow0w0)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-13 공개, 한정 기간 무료. 남성 3D 두상(.cs3o). 클튜 5.2.0 이상, 스튜디오 모드.",
+      "tags": [
+        "클립스튜디오",
+        "3D 두상",
+        "남성",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/11/03/2330311/thumbnail?1797147857",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "b96f1ffbc3a7",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330530",
+      "title": "【한정 기간 무료 제공】간단한 눈송이 브러시 9종 (yumenicorn)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 한정 기간 무료. 눈송이 브러시 9종(결정 A~F·미니 등). 그리기 색으로 변경 가능, 겨울·크리스마스 일러스트용. 클튜 소재집.",
+      "tags": [
+        "클립스튜디오",
+        "브러시",
+        "겨울",
+        "크리스마스",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/30/05/2330530/thumbnail?1797232729",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "252fc97ed7bf",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330532",
+      "title": "【한정 기간 무료 제공】사실적인 포인세티아 브러시 15종 (yumenicorn)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 한정 기간 무료. 포인세티아(크리스마스 꽃) 스탬프 브러시 15종. 그리기 색으로 변경 가능. 클튜 소재집.",
+      "tags": [
+        "클립스튜디오",
+        "브러시",
+        "겨울",
+        "크리스마스",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/32/05/2330532/thumbnail?1797232724",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "1c3ed0522d19",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330531",
+      "title": "【한정 기간 무료 제공】간단한 포인세티아 브러시 9종 (yumenicorn)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 한정 기간 무료. 포인세티아 데포르메·팝 스타일 브러시 9종. 그리기 색으로 변경 가능. 클튜 소재집.",
+      "tags": [
+        "클립스튜디오",
+        "브러시",
+        "겨울",
+        "크리스마스",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/31/05/2330531/thumbnail?1797232727",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "c6264b5fd1c6",
+      "url": "https://tumblbug.com/pigmenta-studio",
+      "title": "[그림 프로그램] 구독 없이 평생, Pigmenta (스튜디오 포유)",
+      "source": "텀블벅 체험단",
+      "category": "trial",
+      "deadline": null,
+      "summary": "그림·사진·로고를 하나로 합치는 평생 사용 그림 프로그램. 78% 달성·780,000원·12일 남음. 29,000원부터(50개 한정).",
+      "tags": [
+        "체험단"
+      ],
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6InBvc3QvMjdlMGUwNTgtMThlYi00MGFmLTkyY2MtZGE5NDJjYWFiNmY5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTAwMCwiaGVpZ2h0IjoxMDAwLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6bnVsbH0sInJvdW5kQ3JvcCI6ZmFsc2UsInJvdGF0ZSI6bnVsbH19",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "ec25d0692d16",
+      "url": "https://tumblbug.com/unggu-diary",
+      "title": "운세처방전 사주다이어리 (운구기일)",
+      "source": "텀블벅 체험단",
+      "category": "trial",
+      "deadline": null,
+      "summary": "내 성격 풀이와 2027 처방이 든 사주 다이어리, 태블릿·휴대폰·인쇄 겸용. 41% 달성·207,700원·5일 남음.",
+      "tags": [
+        "체험단"
+      ],
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzc4YzNiYTY5LTJhM2UtNDNjYy04MTUwLWM3ZDYwMjdiYTIzZi8yNDFlZGRkMS1kMjI0LTQ5ZGYtOGJjZi03Y2ZhYjg0OTE5ZTQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "e666c1d6f49e",
+      "url": "https://tumblbug.com/oeo",
+      "title": "수많은 소원이 빚어낸 빛, 자개 소원팔찌 (오에오)",
+      "source": "텀블벅 체험단",
+      "category": "trial",
+      "deadline": null,
+      "summary": "자개로 빚은 소원팔찌. 49% 달성·346,600원·8일 남음.",
+      "tags": [
+        "체험단"
+      ],
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzFiYmU0ZWNlLTRlOGUtNGVhMi1iN2M5LTg5ZTliMzVjZDMxZC85ZGY4NjdiZi1mYjE5LTRkMGEtODQ4ZS1kYzI1YjU0N2JmOTYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "c77f5a66a528",
+      "url": "https://tumblbug.com/hoho_whistle",
+      "title": "[새해선물] 호(랑이)·호(신용)·호루라기 (봄페니 Bomapny)",
+      "source": "텀블벅 체험단",
+      "category": "trial",
+      "deadline": null,
+      "summary": "호랑이 기운을 담은 새해선물 — 호루라기·거치대·피젯 3in1 키링. 55% 달성·825,500원·30일 남음.",
+      "tags": [
+        "체험단"
+      ],
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzRjMWYwMzE4LTQ5ZjctNDkzNS04NGJkLWE4NmM1ZDZjOGY3Zi9lZmE0NTNkZS1lNTEwLTQ0M2YtYWRhMS0yMmVmYTI0ZTcwZjEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "first_seen": "2026-12-15T18:40:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "00838a243b7f",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330721",
+      "title": "[한정 시간 무료] S 남성 헤드 01 (sononaka)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-15 공개, 한정 시간 무료(이후 20CP 전환 예정). 고개를 숙이거나 비스듬히 돌린 각도에서도 이목구비가 또렷하게 따라오는 남성 3D 두상(.cs3o). 머리 두글 기능 사용, 캔버스에 가져올 땐 광원 끄기. 클튜 5.2.0 이상.",
+      "tags": [
+        "클립스튜디오",
+        "3D 두상",
+        "남성",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/21/07/2330721/thumbnail?1797328148",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "fa9f30eda784",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329745",
+      "title": "(48시간 무료) 3D 셔츠교차끈 (내가만든소재너를위해구웠지)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-15 공개, 48시간 한정 무료. 셔츠 앞섶에 엇갈려 달린 끈 3D 오브젝트(.cs3o). 끈 그리기가 번거로울 때 붙여 쓰는 용도. 클튜 스튜디오 모드.",
+      "tags": [
+        "클립스튜디오",
+        "3D 오브젝트",
+        "의상",
+        "48시간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/45/97/2329745/thumbnail?1797323432",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "f6fd86961092",
+      "url": "https://www.postype.com/@higgea/post/23875895",
+      "title": "[무료배포] 자료용 페어틀 (히깨)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-15 공개, 무료 배포. 나나곰 바게트 페어 정리 틀 PSD(11.44MB). 상식선의 사용·개조 가능(출처 삭제, 1인·다인 수정, 재배치 OK) / 재배포·도용 금지.",
+      "tags": [
+        "포스타입",
+        "PSD",
+        "페어틀",
+        "무료배포"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/15/03/29/71e3133590800052893900116.jpg?w=1000&h=500&q=65",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "3207f53fc698",
+      "url": "https://tumblbug.com/logly",
+      "title": "[Logly] 녹화 없이 작업을 기억해요 (nickmoong)",
+      "source": "텀블벅 체험단",
+      "category": "trial",
+      "deadline": null,
+      "summary": "켜두기만 하면 자동 기록·몰입률 분석까지, 회원가입 없이 내 PC에만 저장되는 작업 트래커. 알림신청 27명.",
+      "tags": [
+        "체험단"
+      ],
+      "image": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyL2ZmMGJlMjc0LWEzNDktNDRlOS04OTY2LWFiYTQyZThiNDA1My9kOWMyMzkzOC1iZGM1LTRkODQtYjRlYi02MzJlYWJjNjI1OGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjQwLCJoZWlnaHQiOjEyNDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0=",
+      "first_seen": "2026-12-16T18:45:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "f15673858135",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329152",
+      "title": "【한정 기간 무료 제공】1주일 붓 (nishina_hiiragi)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-16 공개, 기간 표기 없이 한정 무료(설명에 '원하면 20CP 지불' — 종료 후 20CP 전환 예정). 표준 순무 펜으로 만든 브러시, 안티앨리어싱을 긁어도 작은 캔버스에서 부러지지 않게 조정. 클튜 PRO/EX·DEBUT.",
+      "tags": [
+        "클립스튜디오",
+        "브러시",
+        "펜",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/52/91/2329152/thumbnail?1797411065",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "5bae4b75f139",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2331368",
+      "title": "【800명 기념 무료 제공】3D 길드 카드 2세트 (Sianap)",
+      "source": "클립스튜디오",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-17 공개. 작가 팔로워 800명 기념 무료 3D 소재집 — 무지 디자인·장식 디자인 길드 카드 3D 2종(정점 438·8,224). 신분증·ID 카드 연출용, 스튜디오 모드.",
+      "tags": [
+        "클립스튜디오",
+        "3D",
+        "길드카드",
+        "무료 제공"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/68/13/2331368/thumbnail?1797491597",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "69411b9d98ea",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2330573",
+      "title": "[한정 기간 무료] 평면에 그리면 통이 되는 3D (かっこ@3D素材)",
+      "source": "클립스튜디오",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-15 공개, 한정 기간 무료. 평면 3D에 그린 그림이 실시간으로 원통 3D에 반영 — 캔 라벨·포스터·벽보를 통 모양으로 만들거나 아타리로 사용. 평면·설명문 숨기기 레이아웃 2종.",
+      "tags": [
+        "클립스튜디오",
+        "3D",
+        "원통",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/73/05/2330573/thumbnail?1797247485",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "0b04ed1938df",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2329398",
+      "title": "《기간 한정 무료》여성 데포르메 헤드 (다리미)",
+      "source": "클립스튜디오",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-10 공개(지난 회차에 기록되지 않았던 무료분, 12/17 현재도 무료). 클튜 5.2.0 이상 3D 두상 — 사용 전 광원 효과 끄기, 원근·두상 모델 값 조정 권장.",
+      "tags": [
+        "클립스튜디오",
+        "3D",
+        "두상",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/98/93/2329398/thumbnail?1796880338",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "6a1163e94133",
+      "url": "https://www.postype.com/@gunopp01/post/23871171",
+      "title": "[무료 배포] 스마트폰 알림 아이콘 6종 (gunopp)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 무료 배포. 현대물 창작용 스마트폰 알림 아이콘 6종(전화·문자·메신저 프로필·위치 추적·보안 경고·알람). 개인·상업 이용 가능, 색·형태 수정 가능, 출처 표기 자유 / 소재 자체 재배포·재판매 금지. 결제창 아래에 금융·데이팅·GPS 아이콘 5종 추가.",
+      "tags": [
+        "포스타입",
+        "아이콘",
+        "PNG",
+        "웹툰 소재",
+        "상업 가능"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/14/19/48/3bf73916989009971927055579.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "f58cda1f4950",
+      "url": "https://www.postype.com/@gcaf3d/post/23889567",
+      "title": "3D 웹툰 배경 무료 배포 — 창원 마산 야구 경기장과 주변 상권 (경남문화예술진흥원)",
+      "source": "포스타입",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-16 공개. 「2026 3D 웹툰 배경 제작·배포 사업」으로 만든 창원·김해·진주 3D 웹툰 배경 8종 중 한 편 — 야구장 내부(관중석·그라운드·더그아웃)와 주변 상권. 전국 웹툰 창작자 누구나 무료 다운로드, SKP·PNG. 상업 이용 조건은 페이지에 별도 표기 없음.",
+      "tags": [
+        "포스타입",
+        "3D 배경",
+        "스케치업",
+        "SKP",
+        "웹툰 배경",
+        "무료 배포"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/16/13/19/4cf93f4825883925245725213.jpg?w=1000&h=500&q=65",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "3b393b94b7bb",
+      "url": "https://www.postype.com/@pingpingstudio/post/23856083",
+      "title": "[무료 나눔] 비숑 핑핑이 투명 PNG 스티커 6종 + 4K 배경 2종 (핑핑이스튜디오)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 무료 체험팩. 화이트 칼선 투명 PNG 스티커 6종(700×700) + 4K UHD 스튜디오 배경 2종(3840×2160). 블로그·유튜브 썸네일·다꾸·상세페이지 배경용, 상업 콘텐츠 사용 가능 / 원본 재배포·재판매 금지. 생성형 AI 제작.",
+      "tags": [
+        "포스타입",
+        "PNG",
+        "스티커",
+        "배경",
+        "상업 가능"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/14/11/41/f1c72c454355620580905356.jpg?w=1000&h=500&q=65",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "ccc1e82e0a92",
+      "url": "https://www.postype.com/@freelance-studio/post/23872324",
+      "title": "FREELANCE STUDIO — 커미션·외주 관리 무료 웹 프로그램",
+      "source": "포스타입",
+      "category": "etc",
+      "deadline": null,
+      "summary": "2026-12-14 공개, 무료 자작 프로그램(브라우저에서 바로 사용, 설치 없음). 커미션·외주 작업의 입금 여부·가격 책정·수수료 제외 실수령액 관리. 일러스트레이터·커미션 작업자용.",
+      "tags": [
+        "포스타입",
+        "자작 프로그램",
+        "AI 제작",
+        "커미션 관리",
+        "무료"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/14/21/14/7c42684845614453216358655.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "461adf3f8d84",
+      "url": "https://www.postype.com/@meryline-atelier/post/23898848",
+      "title": "[프로그램 배포] 윈도우용 캡처 프로그램 (메릴라인의 창작소)",
+      "source": "포스타입",
+      "category": "etc",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 무료 배포. 단축키·간단 편집 지원, 광고 없는 Windows 캡처 프로그램. 자유롭게 다운로드.",
+      "tags": [
+        "포스타입",
+        "자작 프로그램",
+        "캡처",
+        "Windows",
+        "무료"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/10/05/3b783d13146065067736650035.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "532efafc104d",
+      "url": "https://www.postype.com/@print-five-studio/post/23898547",
+      "title": "[무료] 인쇄 계산기·판형 미리보기 2종 (판형실 Print Five)",
+      "source": "포스타입",
+      "category": "etc",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 무료 HTML 도구 2종(ZIP). PrintSize.html — 그림 픽셀수를 넣으면 용지 6종의 예상 ppi와 잘림 면적 비교, PrintFive-Free.html — JPG·PNG·WebP 한 장으로 다섯 판형 슬라이더 미리보기. 설치 불필요, 이미지가 외부 서버로 전송되지 않음(PC Edge에서 열기).",
+      "tags": [
+        "포스타입",
+        "자작 프로그램",
+        "인쇄",
+        "판형",
+        "무료"
+      ],
+      "image": "",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "5442a38e2338",
+      "url": "https://www.postype.com/@bogo-studio/post/23898234",
+      "title": "[무료배포] 2027 굿노트 스터디 플래너 맛보기 속지 2p (bogo-studio)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 무료 PDF 맛보기. A4 세로 2페이지(2027 표지 + 시간대별 데일리 기록) — 굿노트·노타빌리티·삼성노트에서 바로 필기. 본편 12페이지는 3,900P.",
+      "tags": [
+        "포스타입",
+        "PDF",
+        "플래너",
+        "굿노트",
+        "무료"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/08/12/e0f35c12559809097360452640.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "d81c096df85d",
+      "url": "https://tumblbug.com/haetgwan-tarot-78",
+      "title": "『타로 78장, 사랑이 혐관이 되는 순간』 (마미Lee)",
+      "source": "텀블벅 체험단",
+      "category": "trial",
+      "deadline": null,
+      "summary": "카드 세 장으로 겉가면·숨은 욕망·혐관 트리거를 읽는 타로 사전(정·역 156패턴). 알림신청 13명.",
+      "tags": [
+        "체험단"
+      ],
+      "image": "",
+      "first_seen": "2026-12-17T18:35:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "d678d650e352",
+      "url": "https://www.creativefabrica.com/product/silent-nights/",
+      "title": "Silent Nights (Creative Fabrica Fonts)",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-19T15:00:00+09:00",
+      "summary": "12/18 데일리 기프트(폰트) — Creative Fabrica Fonts의 폰트(상품 페이지 확인). 상업용 라이선스 포함, 12/19 15:00까지 24시간 무료.",
+      "tags": [
+        "폰트",
+        "데일리 기프트",
+        "24시간"
+      ],
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2025/09/02/Silent-Nights-Fonts-129822941-1-312x208.png",
+      "group": "cf-daily-2026-12-19",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "9df178355810",
+      "url": "https://www.creativefabrica.com/product/dear-santa-explain-cute-christmas/",
+      "title": "Dear Santa Explain, Cute Christmas (Everglyph Designs)",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-19T15:00:00+09:00",
+      "summary": "12/18 데일리 기프트(그래픽) — Everglyph Designs의 크리스마스 그래픽(정가 $2.00 → $0). 상업용 라이선스 포함, 12/19 15:00까지 24시간 무료. (상품 URL은 슬러그 기준·제목 미확인)",
+      "tags": [
+        "그래픽",
+        "데일리 기프트",
+        "24시간",
+        "크리스마스"
+      ],
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2025/11/11/Dear-Santa-Explain-Graphics-135248241-1-312x208.png",
+      "group": "cf-daily-2026-12-19",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "e0783d487ebd",
+      "url": "https://www.creativefabrica.com/product/pink-christmas-snowflakes-seamless-pattern-watercolor/",
+      "title": "Pink Christmas Snowflakes Seamless Pattern, Watercolor (Creative Fabrica Crafts)",
+      "source": "Creative Fabrica",
+      "category": "design",
+      "deadline": "2026-12-19T15:00:00+09:00",
+      "summary": "12/18 데일리 기프트(크래프트) — Creative Fabrica Crafts의 핑크 크리스마스 눈꽃 수채화 패턴(정가 $3.00 → $0). 상업용 라이선스 포함, 12/19 15:00까지 24시간 무료. (상품 URL은 슬러그 기준·제목 미확인)",
+      "tags": [
+        "크래프트",
+        "데일리 기프트",
+        "24시간",
+        "크리스마스"
+      ],
+      "image": "https://www.creativefabrica.com/wp-content/uploads/2022/12/20/1671564373/Pink-Christmas-Snowflakes-Seamless-Pattern-Watercolor-312x208.jpg",
+      "group": "cf-daily-2026-12-19",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "9c85c25bf149",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2331538",
+      "title": "【한정 기간 무료 제공】진짜 모코모코 구름 붓 (ププもち)",
+      "source": "클립스튜디오",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-18 공개, 48시간 한정 무료(이후 50CP 예정). 작가가 촬영한 구름 사진을 바탕으로 만든 사실적인 구름 브러시 2종 — 구름 모양을 그리는 '모코모코 구름 형성 붓'과 입체 질감을 얹는 '구름 텍스처 브러시'. 파란 하늘·일몰 배경용. 계정 취득 완료(화니 대리 수령).",
+      "tags": [
+        "클립스튜디오",
+        "브러시",
+        "구름",
+        "48시간 무료",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/38/15/2331538/thumbnail?1797574712",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "6e5a1c7eeb63",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2331284",
+      "title": "【기간 한정 무료】미소년 남성 헤드 (iitoya)",
+      "source": "클립스튜디오",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 한정 무료(이후 유료 전환 예정). 미형 얼굴의 형태와 명암을 익히기 위한 남성 3D 두상(.cs3o). 클튜 5.2.0 이상. 렌더링 설정 — 윤곽선 넣기(19,160,0)+조명 툰, 평행광 10.00·환경광 0.70~1.50 권장. 계정 취득 완료(화니 대리 수령).",
+      "tags": [
+        "클립스튜디오",
+        "3D 두상",
+        "남성",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/84/12/2331284/thumbnail?1797477957",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "70b87070b4d2",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2331185",
+      "title": "【한정 기간 무료 제공】컵과 냄비 제공 [개장 기념식] (火金ちゃん)",
+      "source": "클립스튜디오",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-16 출시, 개장 기념 한정 기간 무료. 도자기 질감의 컵·받침접시·냄비·뚜껑 3D 오브젝트(폴리곤 약 3,284, 재질 변형 컬러·흑백, 컵 각도·내용물 기울기 조절). 클튜 스튜디오 모드. 계정 취득 완료(화니 대리 수령).",
+      "tags": [
+        "클립스튜디오",
+        "3D 오브젝트",
+        "컵",
+        "냄비",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/85/11/2331185/thumbnail?1797414908",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "85bc898806ce",
+      "url": "https://assets.clip-studio.com/ko-kr/detail?id=2331345",
+      "title": "【한정 기간 무료 제공】머그컵 01 (四つ谷)",
+      "source": "클립스튜디오",
+      "category": "3d",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 한정 기간 무료(12/20 이후 유료 청구 예정). 12가지 색상 머그컵 3D 오브젝트(약 10.6×7.6×10cm, 폴리곤 약 8,066) — 커피 넣기·대각선 기울이기, 커피 양 조절 파츠 포함. 클튜 스튜디오 모드. 계정 취득 완료(화니 대리 수령).",
+      "tags": [
+        "클립스튜디오",
+        "3D 오브젝트",
+        "머그컵",
+        "한정기간 무료"
+      ],
+      "image": "https://celclipmaterialprod.s3-ap-northeast-1.amazonaws.com/45/13/2331345/thumbnail?1797477228",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "1b4088628d9a",
+      "url": "https://www.postype.com/@uggoo1/post/23900370",
+      "title": "[폰트공유/ttf] HS활공굴림 수정본 (유베베하우스)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 무료 TTF. 토끼네활자공장(토활공)의 HS활공굴림을 OTF→TTF로 변환하고 글자 크기를 줄여 휴대폰에서 깔끔하게 보이도록, 외계어까지 지원하도록 수정한 버전. 원본 폰트 라이선스를 따름. 포스타입 구독 후 다운로드.",
+      "tags": [
+        "포스타입",
+        "폰트",
+        "TTF",
+        "무료폰트",
+        "수정본"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/17/13/48/8774e417532830832975466732.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "210911fee5de",
+      "url": "https://www.postype.com/@uggoo1/post/23878371",
+      "title": "[폰트공유/ttf] 마루미냐 한글 수정본 (유베베하우스)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-16 공개, 무료 TTF. 픽셀 감성 '마루미냐 한글' 폰트의 수정본 — 글자 크기를 줄이고 세로 가운데로 정렬. 원본과 동일한 SIL OFL 1.1. 포스타입 구독 후 다운로드.",
+      "tags": [
+        "포스타입",
+        "폰트",
+        "TTF",
+        "무료폰트",
+        "수정본"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/15/12/39/af57278420319246924705336.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "26301b5e21f3",
+      "url": "https://www.postype.com/@uggoo1/post/23878617",
+      "title": "[폰트공유/ttf] 갈무리14 수정본 (유베베하우스)",
+      "source": "포스타입",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-15 공개, 무료 TTF. 픽셀 감성 '갈무리14' 폰트의 수정본 — 글자 크기를 줄이고 세로 가운데로 정렬. 원본과 동일한 SIL OFL 1.1. 포스타입 구독 후 다운로드.",
+      "tags": [
+        "포스타입",
+        "폰트",
+        "TTF",
+        "무료폰트",
+        "수정본"
+      ],
+      "image": "https://d3mcojo3jv0dbr.cloudfront.net/2026/12/15/13/18/f22b0d15227854048849033360.png?w=1000&h=500&q=65",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "4a6b4c312312",
+      "url": "https://hyejukim.com/free",
+      "title": "혜주디자인 Free Resource — 무료 텍스처·브러시·프리셋 15종",
+      "source": "혜주디자인",
+      "category": "design",
+      "deadline": null,
+      "pinned": true,
+      "summary": "디자이너 김혜주(HYEJU DESIGN)의 0원 배포 페이지. 텍스처/질감 이미지 1탄 15종·2탄 7종, 리얼 스킨 텍스처 브러시 7종, 브러시 프리셋 12종, 일러스트레이터 펜슬툴 연습장, 리퀴드 그라디언트 배경화면, 글라스 효과 3종 템플릿, 2D 기하학 도형 벡터, 3D·Adobe·SNS 로고 아이콘 세트 등 15종 중 12종 판매중(Chat GPT 프롬프트 가이드 3종은 품절). 장바구니에 담아 0원 주문(계정 필요).",
+      "tags": [
+        "무료 리소스",
+        "텍스처",
+        "브러시",
+        "프리셋",
+        "상시"
+      ],
+      "image": "https://cdn.imweb.me/upload/S20220714ee716fdad8ec1/984b32c6ca93f.png",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    },
+    {
+      "id": "8fc4a98e071e",
+      "url": "https://ddidddo.com/free-clay-3d-illustration-png/",
+      "title": "클레이 3D 일러스트 투명 PNG 14종 (ddidddo)",
+      "source": "개인 블로그",
+      "category": "design",
+      "deadline": null,
+      "summary": "2026-12-17 공개, 무료 배포. 투명 배경 클레이 스타일 3D 일러스트 PNG 14종(가로 1600px) — 비행기·항공권, 화물 트럭, 반도체 웨이퍼, 롤러코스터·하락 화살표, 저울·장바구니, 지갑·동전·새싹 등. 개인·상업 사용 가능, 판매·재배포 금지, 출처 표기는 의무 아님.",
+      "tags": [
+        "무료배포",
+        "3D 일러스트",
+        "PNG",
+        "카드뉴스",
+        "배너"
+      ],
+      "image": "https://ddidddo.com/wp-content/uploads/2026/12/ddidddo-clay-06-wallet-coins-sprout-1024x833.png",
+      "first_seen": "2026-12-18T18:50:00+09:00",
+      "last_seen": "2026-12-18T18:50:00+09:00",
+      "notified": false
+    }
+  ]
 }
