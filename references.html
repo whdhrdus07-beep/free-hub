@@ -241,6 +241,30 @@ html:not(.hwani-owner) .owner-only{display:none !important}
 }
 #hwaniOwnerToast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){#hwaniOwnerToast{transition:none}}
+#hwaniOwnerBadge{
+  position:fixed;right:16px;bottom:108px;z-index:9990;box-sizing:border-box;
+  display:inline-flex;align-items:center;gap:5px;margin:0;
+  padding:5px 11px;border-radius:999px;-webkit-appearance:none;appearance:none;
+  border:1px solid rgba(231,215,95,.55);background:rgba(19,24,33,.92);color:#f4ecb8;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;
+  font-size:11.5px;font-weight:800;line-height:1.2;letter-spacing:.2px;white-space:nowrap;cursor:pointer;
+  box-shadow:0 8px 24px rgba(0,0,0,.32);backdrop-filter:blur(8px);text-decoration:none;
+  transition:transform .15s ease,border-color .15s ease,background .15s ease;
+}
+#hwaniOwnerBadge:hover,#hwaniOwnerBadge:focus-visible{transform:translateY(-1px);border-color:#e7d75f;background:rgba(31,38,52,.96);outline:none}
+#hwaniOwnerBadge::after{
+  content:attr(data-tip);position:absolute;right:0;bottom:calc(100% + 8px);
+  width:max-content;max-width:min(250px,calc(100vw - 32px));
+  padding:7px 10px;border-radius:9px;background:rgba(12,15,22,.97);color:#eef2f7;
+  border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 30px -12px rgba(0,0,0,.8);
+  font-size:11.5px;font-weight:600;line-height:1.45;letter-spacing:.1px;text-align:left;white-space:normal;
+  opacity:0;pointer-events:none;transform:translateY(4px);transition:opacity .15s ease,transform .15s ease;
+}
+#hwaniOwnerBadge:hover::after,#hwaniOwnerBadge:focus-visible::after{opacity:1;transform:translateY(0)}
+@media (max-width:420px){
+  #hwaniOwnerBadge{right:12px;bottom:100px;padding:4px 10px;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){#hwaniOwnerBadge,#hwaniOwnerBadge::after{transition:none}}
 </style>
 <!-- /HWANI_OWNER_GUARD_CSS -->
 </head>
@@ -1192,6 +1216,9 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   if (ownerMode()) loadRefs(true); // 본인 모드일 때만 제보 대기 목록을 미리 읽어 둘게요
 })();
 </script>
+<!-- HWANI_OWNER_BADGE -->
+<button id="hwaniOwnerBadge" type="button" data-owner-only hidden data-tip="클릭하면 운영자 모드를 끄고 방문자 화면으로 전환합니다" aria-label="운영자 모드 켜짐 · 클릭하면 운영자 모드를 끄고 방문자 화면으로 전환합니다">🔓 운영자 모드</button>
+<!-- /HWANI_OWNER_BADGE -->
 <!-- HWANI_OWNER_GUARD -->
 <script>
 /* ===== 화니 본인 전용 · 포트폴리오 링크 가드 =====
@@ -1199,7 +1226,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
    본인 모드: localStorage hwani_owner_mode = "1", ?owner=1, #owner,
               또는 운영자 잠금 해제(body.unlocked · 일러스트 아틀리에)
    본인 모드가 켜지는 길: 위 URL · 숨은 토글 · 🔄 동기화 PIN 인증 성공(sync guard)
-   끄기: ?owner=0 또는 패밀리 바 라벨 5번 클릭 / Ctrl+Shift+P 토글
+   끄기: 🔓 운영자 모드 배지 클릭 · ?owner=0 · 패밀리 바 라벨 5번 클릭 / Ctrl+Shift+P 토글
 */
 (function(){
   "use strict";
@@ -1244,7 +1271,17 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     var next = !isOwner();
     lset(STATE_KEY, next ? "1" : "0");
     render();
-    toast(next ? "🔓 본인 모드 켜짐 · 포트폴리오 링크 표시" : "🔒 본인 모드 꺼짐 · 포트폴리오 링크 숨김");
+    toast(next ? "🔓 운영자 모드 켜짐 · 포트폴리오 링크 표시" : "🔒 운영자 모드 꺼짐 · 포트폴리오 링크 숨김");
+  }
+  function ownerOff(){
+    lset(STATE_KEY, "0");
+    render();
+    toast("🔒 운영자 모드 꺼짐");
+  }
+  function bindBadge(){
+    var b = document.getElementById("hwaniOwnerBadge");
+    if(!b) return;
+    b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); ownerOff(); });
   }
 
   /* 1) URL로 열기: ?owner=1 · ?owner=0 · #owner  (적용 뒤 주소창은 깨끗하게) */
@@ -1293,6 +1330,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
 
   /* 4) 잠금 해제 · 동기화 성공 · 창 복귀 때 다시 판단 */
   function boot(){
+    bindBadge();
     render();
     bindNavs();
     if(window.MutationObserver && document.body){
