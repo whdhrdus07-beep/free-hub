@@ -67,10 +67,6 @@
   .refin .rrow { display: flex; flex-wrap: wrap; gap: 8px; }
   .refin input[type=text], .refin select { flex: 1 1 210px; min-width: 0; padding: 8px 10px; font: inherit; font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
   .refin select { flex: 0 1 170px; }
-  .refin input.pin { flex: 0 1 190px; letter-spacing: .12em; }
-  .refin .pinEdit { flex: 0 0 auto; padding: 7px 10px; font: 600 12px var(--body); color: var(--muted); background: transparent; border: 1px dashed var(--line); border-radius: 8px; cursor: pointer; }
-  .refin .pinEdit:hover { color: var(--ink); border-color: var(--ink); }
-  .refin input.pin[hidden], .refin .pinEdit[hidden] { display: none !important; }
   .refin .send { flex: 0 0 auto; padding: 8px 16px; margin-left: auto; font: 600 13px var(--body); color: var(--on-yellow); background: var(--yellow); border: 1px solid var(--ink); border-radius: 8px; cursor: pointer; }
   .refin .send:disabled { opacity: .45; cursor: not-allowed; }
   .refin .hint { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
@@ -231,9 +227,11 @@
 </style>
 <!-- HWANI_OWNER_GUARD_CSS -->
 <style>
-/* ===== 화니 본인 전용 · 포트폴리오 링크 (기본 숨김 / 본인 모드에서만 표시) ===== */
+/* ===== 화니 본인 전용 (기본 숨김 / 본인 모드에서만 표시) ===== */
 [data-owner-only]{display:none !important}
 html.hwani-owner [data-owner-only]{display:inline-flex !important}
+html.hwani-owner details[data-owner-only]{display:block !important}
+html:not(.hwani-owner) .owner-only{display:none !important}
 #hwaniOwnerToast{
   position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);z-index:2147483000;max-width:calc(100vw - 32px);
   padding:9px 15px;border-radius:999px;background:rgba(18,20,28,.95);color:#fff;border:1px solid rgba(255,255,255,.16);
@@ -269,7 +267,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     <p id="meta" class="meta">디자이너가 자주 찾는 레퍼런스 사이트 모음</p>
     <p class="notice">카드를 누르면 제목·설명·프롬프트까지 크게 볼 수 있어요. 유튜브·스레드·인스타에서 좋은 링크를 보면 <code>data/references.json</code>에 한 항목만 추가하고 커밋하면 이 화면에 바로 떠요.</p>
 
-    <details id="refIn" class="refin">
+    <details id="refIn" class="refin" data-owner-only hidden>
       <summary>📥 화니에게 레퍼런스 링크 남기기 <span id="refInN" class="n" hidden></span></summary>
       <div class="refin-body">
         <div class="rrow">
@@ -289,11 +287,9 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
           </select>
         </div>
         <div class="rrow">
-          <input id="refPin" class="pin" type="password" autocomplete="new-password" maxlength="24" placeholder="비밀코드" aria-label="비밀코드">
-          <button id="refPinEdit" class="pinEdit" type="button" hidden>🔑 코드 변경</button>
           <button id="refSend" class="send" type="button">저장</button>
         </div>
-        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요. 비밀코드는 한 번 넣으면 이 브라우저에만 저장돼서 다음부터는 안 물어봐요. 바꾸고 싶으면 <b>🔑 코드 변경</b>을 누르면 돼요.</p>
+        <p class="hint">링크만, 한마디만 적어도 저장돼요. 보낸 내용은 시트 <b>레퍼런스_대기</b>에 쌓이고, 화니가 확인해서 레퍼런스에 반영해요. 본인 모드에서만 보이는 칸이에요.</p>
         <ul id="refList" class="refq" hidden></ul>
       </div>
     </details>
@@ -379,11 +375,24 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   const K_ARC_URL = "fih.arc.url";        // archive.html '시트 연결'에서 저장한 주소가 있으면 그걸 씀
   const K_REF_CACHE = "fih.ref.queue";    // 마지막으로 받아 둔 대기 목록
   const K_REF_OUT = "fih.ref.outbox";     // 아직 시트로 못 보낸 제보
-  const K_REF_PIN = "fih.ref.pin";        // 비밀코드 (이 브라우저에만 저장)
+  // 2026-12-18 사용자 요청: 별도 비밀코드 칸을 없애고, 🔄 동기화 PIN 인증(본인 모드)을 그대로 써요.
+  const K_SYNC_PIN = "atelier.syncPin";   // index.html 🔄 동기화 창에서 저장한 통합 PIN
+  const K_LEGACY_REF_PIN = "fih.ref.pin"; // 예전 비밀코드 저장 키 — 더 이상 쓰지 않아 지워요
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  };
+  try { localStorage.removeItem(K_LEGACY_REF_PIN); } catch {}
+  // 통합 동기화 PIN — archive.gs 의 REF_PIN 검사에 이 값을 보내요.
+  const syncPin = () => { try { return String(localStorage.getItem(K_SYNC_PIN) || "").trim(); } catch { return ""; } };
+  // 본인 모드(html.hwani-owner · data-owner-only)가 켜져 있는지
+  const ownerMode = () => {
+    try {
+      if (document.documentElement.classList.contains("hwani-owner")) return true;
+      if (localStorage.getItem("hwani_owner_mode") === "1") return true;
+    } catch {}
+    return /[?&]owner=(1|true|on)(&|$|#)/i.test(location.search || "");
   };
   // 저장된 순서 뒤에 빠진 카테고리를 기본 순서대로 붙여요.
   function readCatOrder() {
@@ -832,7 +841,6 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   };
   const refEndpoint = () => (store.get(K_ARC_URL, "") || "").trim() || REF_SCRIPT_URL;
   const refIsUrl = (u) => /^https?:\/\/\S+/i.test(u);
-  const refPin = () => String(store.get(K_REF_PIN, "") || "").trim();
 
   // Apps Script 는 Content-Type 이 text/plain 이면 CORS 사전 요청(OPTIONS) 없이 POST 를 받아요.
   async function refPost(payload) {
@@ -841,7 +849,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     try {
       const r = await fetch(refEndpoint(), {
         method: "POST",
-        body: JSON.stringify({ ...payload, pin: refPin() }),
+        body: JSON.stringify({ ...payload, pin: syncPin() }),
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         redirect: "follow",
         signal: ctl.signal,
@@ -859,7 +867,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   async function refGetList() {
     const u = new URL(refEndpoint());
     u.searchParams.set("mode", "refs");
-    u.searchParams.set("pin", refPin());
+    u.searchParams.set("pin", syncPin());
     u.searchParams.set("t", String(Date.now()));
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), 15000);
@@ -908,10 +916,12 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       const msg = refState.loaded
         ? "아직 남긴 링크가 없어요. 링크만, 한마디만 적어도 돼요."
         : refState.err === "pin_mismatch"
-          ? "비밀코드가 맞지 않아 대기 목록을 못 읽었어요. 비밀코드를 다시 넣어 보세요."
+          ? "동기화 PIN 인증이 필요해요. 무료 허브의 🔄 동기화에서 PIN을 한 번 넣으면 대기 목록이 보여요."
           : refState.err === "pin_not_set"
-            ? "앱스 스크립트에 비밀코드(REF_PIN)를 아직 안 정했어요. 정하고 새 배포하면 목록이 보여요."
-            : "시트를 못 읽었어요. 그래도 제보는 이 브라우저에 남았다가 연결되면 보내드려요.";
+            ? "시트 스크립트(archive.gs)에 REF_PIN이 아직 설정되지 않았어요."
+            : refState.err
+              ? "시트를 못 읽었어요. 그래도 제보는 이 브라우저에 남았다가 연결되면 보내드려요."
+              : "대기 목록을 불러오는 중이에요.";
       box.replaceChildren(h("li", {}, h("span", { class: "m", style: "color:var(--muted)" }, msg)));
       return;
     }
@@ -950,14 +960,12 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   }
 
   async function submitRef() {
-    const urlEl = $("#refUrl"), memoEl = $("#refMemo"), catEl = $("#refCat"), pinEl = $("#refPin"), btn = $("#refSend");
-    const url = urlEl.value.trim(), memo = memoEl.value.trim(), category = catEl.value, pin = pinEl.value.trim();
+    const urlEl = $("#refUrl"), memoEl = $("#refMemo"), catEl = $("#refCat"), btn = $("#refSend");
+    const url = urlEl.value.trim(), memo = memoEl.value.trim(), category = catEl.value;
     // 링크만, 한마디만, 둘 다 — 하나라도 있으면 돼요.
     if (!url && !memo) { toast("링크나 한마디 중 하나는 적어 주세요", { bad: true }); urlEl.focus(); return; }
     if (url && !refIsUrl(url)) { toast("링크는 http:// 또는 https:// 로 시작하게 적어 주세요", { bad: true }); urlEl.focus(); return; }
-    if (!pin) { toast("비밀코드를 넣어 주세요", { bad: true }); pinEl.focus(); return; }
-    store.set(K_REF_PIN, pin);   // 다음부터는 다시 안 칠 수 있게 이 브라우저에만 저장
-    syncRefPin(false);           // 저장됐으니 비밀코드 칸은 접어 두고 '코드 변경'만 남겨요
+    if (!syncPin()) { toast("동기화 PIN 인증이 필요해요. 무료 허브의 🔄 동기화에서 PIN을 한 번 넣어 주세요.", { bad: true }); return; }
     btn.disabled = true;
     const label = btn.textContent;
     btn.textContent = "보내는 중…";
@@ -974,15 +982,10 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       loadRefs(true);
     } catch (e) {
       if (e && (e.code === "pin_mismatch" || e.code === "pin_not_set")) {
-        // 비밀코드 문제면 내용은 그대로 두고 비밀코드만 다시 받아요.
-        syncRefPin(true);   // 코드가 틀렸으면 칸을 다시 꺼내 바로 고칠 수 있게
-        if (e.code === "pin_mismatch") {
-          toast("비밀코드가 맞지 않아요. 다시 확인해 주세요.", { bad: true });
-          pinEl.focus(); pinEl.select();
-        } else {
-          toast("앱스 스크립트에 비밀코드(REF_PIN)를 아직 안 정했어요. archive.gs 의 REF_PIN 을 채우고 새 배포해 주세요.", { bad: true });
-          pinEl.focus();
-        }
+        // 통합 동기화 PIN 이 시트 스크립트의 REF_PIN 과 다르거나 아직 안 정해진 경우예요.
+        toast(e.code === "pin_mismatch"
+          ? "동기화 PIN이 시트와 맞지 않아요. 무료 허브의 🔄 동기화에서 PIN 인증을 다시 해 주세요."
+          : "시트 스크립트(archive.gs)에 REF_PIN이 아직 설정되지 않았어요.", { bad: true });
         return;
       }
       // 시트가 아직 새 코드로 배되되지 않았거나 연결이 막혔을 때: 이 브라우저에 잠시 담아 둔다가 나중에 다시 보내요.
@@ -1155,33 +1158,11 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     renderChips();
   });
 
-  // 레퍼런스 제보 칸 (링크만 · 한마디만 · 둘 다 다 괜찮아요)
+  // 레퍼런스 제보 칸 (링크만 · 한마디만 · 둘 다 다 괜찮아요) — 본인 모드에서만 보여요
   const refIn = document.getElementById("refIn");
   refIn.addEventListener("toggle", () => { if (refIn.open) loadRefs(true); });
   document.getElementById("refSend").addEventListener("click", submitRef);
-  const refPinEl = document.getElementById("refPin");
-  const refPinEditEl = document.getElementById("refPinEdit");
-  let refPinOpen = false;   // '코드 변경'을 눌러 칸을 다시 꺼내 둔 상태
-  // 비밀코드가 저장돼 있으면 칸은 숨기고 '코드 변경' 버튼만 남겨요.
-  function syncRefPin(open) {
-    if (open === true) refPinOpen = true;
-    else if (open === false) refPinOpen = false;
-    const show = refPinOpen || !refPin();
-    refPinEl.hidden = !show;
-    refPinEditEl.hidden = show;
-  }
-  if (refPin()) refPinEl.value = refPin();   // 지난번에 넣은 비밀코드는 다시 안 치게
-  syncRefPin();
-  refPinEditEl.addEventListener("click", () => {
-    syncRefPin(true);
-    refPinEl.focus();
-    refPinEl.select();
-  });
-  refPinEl.addEventListener("change", () => {
-    const v = refPinEl.value.trim();
-    if (v) { store.set(K_REF_PIN, v); syncRefPin(false); }
-  });
-  for (const id of ["refUrl", "refMemo", "refPin"]) {
+  for (const id of ["refUrl", "refMemo"]) {
     document.getElementById(id).addEventListener("keydown", (e) => {
       if (e.key === "Enter") { e.preventDefault(); submitRef(); }
     });
@@ -1208,7 +1189,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   });
 
   load();
-  loadRefs(true); // 제보 대기 목록은 조용히 미리 읽어 둘게요
+  if (ownerMode()) loadRefs(true); // 본인 모드일 때만 제보 대기 목록을 미리 읽어 둘게요
 })();
 </script>
 <!-- HWANI_OWNER_GUARD -->

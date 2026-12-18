@@ -156,9 +156,11 @@
 </style>
 <!-- HWANI_OWNER_GUARD_CSS -->
 <style>
-/* ===== 화니 본인 전용 · 포트폴리오 링크 (기본 숨김 / 본인 모드에서만 표시) ===== */
+/* ===== 화니 본인 전용 (기본 숨김 / 본인 모드에서만 표시) ===== */
 [data-owner-only]{display:none !important}
 html.hwani-owner [data-owner-only]{display:inline-flex !important}
+html.hwani-owner details[data-owner-only]{display:block !important}
+html:not(.hwani-owner) .owner-only{display:none !important}
 #hwaniOwnerToast{
   position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);z-index:2147483000;max-width:calc(100vw - 32px);
   padding:9px 15px;border-radius:999px;background:rgba(18,20,28,.95);color:#fff;border:1px solid rgba(255,255,255,.16);
@@ -195,7 +197,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         <h1>한정무료 아카이브</h1>
         <p id="meta" class="meta"></p>
       </div>
-      <button id="settings" class="btn ghost" type="button">시트 연결</button>
+      <button id="settings" class="btn ghost" type="button" data-owner-only hidden>시트 연결</button>
     </div>
     <p id="notice" class="notice" hidden></p>
   </header>
@@ -220,8 +222,8 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     </div>
     <div class="bulk">
       <button id="openSel" class="btn primary" type="button">일괄 열기</button>
-      <button id="markSel" class="btn" type="button">확인함</button>
-      <button id="unmarkSel" class="btn" type="button">미확인으로</button>
+      <button id="markSel" class="btn owner-only" type="button">확인함</button>
+      <button id="unmarkSel" class="btn owner-only" type="button">미확인으로</button>
       <span class="hint" id="bulkhint"></span>
     </div>
     <div class="selinfo">
@@ -233,7 +235,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 
   <main id="list"></main>
   <footer>
-    확인 상태는 시트 <code>시트1</code>의 H열(확인여부)에 저장돼요. 확인함을 누르면 이 화면에서 사라지고 아카이브 탭으로 옮겨져요.
+    <span data-owner-only hidden>확인 상태는 시트 <code>시트1</code>의 H열(확인여부)에 저장돼요. 확인함을 누르면 이 화면에서 사라지고 아카이브 탭으로 옮겨져요.</span>
     <nav class="family" aria-label="패밀리 사이트">
       <span class="ft">패밀리 사이트</span>
       <span class="here" aria-current="page" title="지금은 한정무료 아카이브">무료 정보 허브</span>
@@ -253,7 +255,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   <span class="pbgrip" aria-hidden="true" title="잡고 끌어서 원하는 곳으로 옮기기">⋮⋮</span>
   <span id="pbcount" class="pc"></span>
   <button id="pbOpen" class="btn open" type="button">일괄 열기</button>
-  <button id="pbDone" class="btn" type="button">확인함</button>
+  <button id="pbDone" class="btn owner-only" type="button">확인함</button>
   <button id="pbClear" class="btn ghost" type="button">선택 해제</button>
 </div>
 
@@ -737,7 +739,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         it.note ? h("p", { class: "line" }, h("span", { class: "k" }, "비고 "), it.note) : null),
       h("div", { class: "acts" },
         url ? h("a", { class: "btn", href: url, target: "_blank", rel: "noopener noreferrer" }, "열기") : null,
-        h("button", { class: "btn" + (it.checked ? "" : " primary"), type: "button", onclick: () => setChecked([it.row], !it.checked) },
+        h("button", { class: "btn owner-only" + (it.checked ? "" : " primary"), type: "button", onclick: () => setChecked([it.row], !it.checked) },
           it.checked ? "되돌리기" : "확인함")));
   }
 
