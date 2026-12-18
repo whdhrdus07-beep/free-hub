@@ -132,6 +132,14 @@
   /* 선택하면 아래에서 올라오는 일괄 작업 바 */
   .pickbar { position: fixed; left: 50%; bottom: 14px; z-index: 8; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: calc(100% - 24px); padding: 8px 10px; color: var(--bg); background: var(--ink); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.32); transform: translateX(-50%); }
   .pickbar[hidden] { display: none; }
+  /* 2026-12-18 사용자 요청: 바를 잡고 끌어 화면 어디든 옮겨요 */
+  .pickbar { cursor: grab; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  .pickbar.dragging { cursor: grabbing; box-shadow: 0 12px 34px rgba(0,0,0,.42); }
+  .pickbar.dragging .btn { cursor: grabbing; }
+  body.pickbar-dragging, body.pickbar-dragging * { cursor: grabbing !important; }
+  .pickbar .pbgrip { display: inline-flex; align-items: center; flex: none; padding: 0 3px 0 1px; font: 700 13px/1 var(--body); letter-spacing: -1px; color: var(--bg); opacity: .6; cursor: grab; }
+  .pickbar .pbgrip:hover { opacity: 1; }
+  .pickbar .btn { cursor: pointer; }
   .pickbar .pc { margin: 0 4px 0 2px; font: 600 12px var(--body); white-space: nowrap; }
   .pickbar .btn { padding: 6px 12px; color: var(--ink); background: var(--surface); border-color: transparent; }
   .pickbar .btn.open { font-weight: 700; color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
@@ -206,6 +214,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         <option value="new">최신 발견순</option>
         <option value="old">오래된 발견순</option>
         <option value="sheet">시트 순서</option>
+        <option value="site">사이트별로 묶기</option>
       </select>
       <button id="reload" class="btn" type="button">새로고침</button>
     </div>
@@ -241,6 +250,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 </div>
 
 <div id="pickbar" class="pickbar" hidden>
+  <span class="pbgrip" aria-hidden="true" title="잡고 끌어서 원하는 곳으로 옮기기">⋮⋮</span>
   <span id="pbcount" class="pc"></span>
   <button id="pbOpen" class="btn open" type="button">일괄 열기</button>
   <button id="pbDone" class="btn" type="button">확인함</button>
@@ -275,8 +285,8 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   const SHEET_TAB = "시트1";
   const K_URL = "fih.arc.url", K_CACHE = "fih.arc.cache", K_LOCAL = "fih.arc.local";
   // 2026-12-18 사용자 요청: 마지막으로 고른 정렬을 기억해 다시 열 때 그대로 적용해요.
-  const K_SORT = "fih.arc.sort"; // 마지막 정렬 (deadline · new · old · sheet)
-  const SORT_VALUES = ["deadline", "new", "old", "sheet"];
+  const K_SORT = "fih.arc.sort"; // 마지막 정렬 (deadline · new · old · sheet · site)
+  const SORT_VALUES = ["deadline", "new", "old", "sheet", "site"];
   // 카테고리별 왼쪽 띠 색. 목록에 없는 카테고리는 순서대로 돌려 써요.
   const PALETTE = ["#137A78", "#1B5FD1", "#B4472C", "#7A4BA8", "#C08A15", "#2F6F45", "#A83247", "#37698F"];
   const COLOR_FIX = [
@@ -592,17 +602,33 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       }
       return true;
     });
+    const dateKey = (it) => (it.date || "") + String(1e6 - it.row);
+    const byDeadline = (a, b) => {
+      // 다가오는 마감(가까운 순) → 이미 지난 마감(최근 순) → 마감 없음(최신 발견순)
+      const ga = a.dday == null ? 2 : a.dday < 0 ? 1 : 0;
+      const gb = b.dday == null ? 2 : b.dday < 0 ? 1 : 0;
+      if (ga !== gb) return ga - gb;
+      if (ga === 0 && a.dday !== b.dday) return a.dday - b.dday;
+      if (ga === 1 && a.dday !== b.dday) return b.dday - a.dday;
+      return dateKey(b).localeCompare(dateKey(a));
+    };
+    // 2026-12-18 사용자 요청: 사이트별로 묶기 — 항목이 많은 사이트부터, 같으면 이름 가나다순. 안에서는 마감 임박순 그대로예요.
+    if (state.sort === "site") {
+      const nameOf = (it) => siteName(it) || "기타";
+      const counts = new Map();
+      for (const it of rows) counts.set(nameOf(it), (counts.get(nameOf(it)) || 0) + 1);
+      const rank = new Map([...counts.keys()]
+        .sort((a, b) => counts.get(b) - counts.get(a) || a.localeCompare(b, "ko"))
+        .map((s, i) => [s, i]));
+      return rows.sort((a, b) => {
+        const sa = nameOf(a), sb = nameOf(b);
+        return sa === sb ? byDeadline(a, b) : rank.get(sa) - rank.get(sb);
+      });
+    }
     const cmp = (a, b) => {
       if (state.sort === "sheet") return a.row - b.row;
-      if (state.sort === "deadline") {
-        // 다가오는 마감(가까운 순) → 이미 지난 마감(최근 순) → 마감 없음(최신 발견순)
-        const ga = a.dday == null ? 2 : a.dday < 0 ? 1 : 0;
-        const gb = b.dday == null ? 2 : b.dday < 0 ? 1 : 0;
-        if (ga !== gb) return ga - gb;
-        if (ga === 0 && a.dday !== b.dday) return a.dday - b.dday;
-        if (ga === 1 && a.dday !== b.dday) return b.dday - a.dday;
-      }
-      const da = (a.date || "") + String(1e6 - a.row), db = (b.date || "") + String(1e6 - b.row);
+      if (state.sort === "deadline") return byDeadline(a, b);
+      const da = dateKey(a), db = dateKey(b);
       return state.sort === "old" ? da.localeCompare(db) : db.localeCompare(da);
     };
     return rows.sort(cmp);
@@ -743,9 +769,23 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         h("b", {}, state.tab === "todo" ? "미확인 항목이 없어요" : state.tab === "archive" ? "아직 아카이브가 비어 있어요" : "항목이 없어요"),
         h("span", {}, state.tab === "todo" ? "모두 확인했어요. 새 리소스가 올라오면 여기에 쌓여요." : "조건을 바꿔 보거나 시트를 새로고침해 보세요.")));
     } else {
-      // 발견일로 묶어서 보여줘요 (정렬이 시트 순서·마감 임박순이면 묶지 않음)
+      // 정렬이 시트 순서·마감 임박순이면 묶지 않고, 사이트별로 묶기면 사이트 섹션으로 나눠요
       if (state.sort === "sheet" || state.sort === "deadline") {
         main.append(h("ul", { class: "list" }, list.map(card)));
+      } else if (state.sort === "site") {
+        const groups = new Map();
+        for (const it of list) {
+          const k = siteName(it) || "기타";
+          if (!groups.has(k)) groups.set(k, []);
+          groups.get(k).push(it);
+        }
+        for (const [site, items] of groups) {
+          main.append(h("section", { class: "daygroup" },
+            h("h2", {}, site, h("span", { class: "count" }, items.length + "건"),
+              h("span", { class: "gacts" },
+                h("button", { class: "gbtn", type: "button", "aria-label": site + " 일괄 열기", onclick: () => openMany(items) }, "일괄 열기 (" + items.length + ")"))),
+            h("ul", { class: "list" }, items.map(card))));
+        }
       } else {
         const groups = new Map();
         for (const it of list) {
@@ -796,6 +836,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       $("#pbOpen").textContent = "일괄 열기 (" + state.pick.size + ")";
       $("#pbDone").textContent = "확인함 (" + state.pick.size + ")";
       $("#pbDone").hidden = ![...state.pick].some((row) => { const it = state.items.find((i) => i.row === row); return it && !it.checked; });
+      pickbarShow(); // 저장해 둔 자리가 있으면 화면 안으로 맞춰 놓아요
     }
   }
 
@@ -866,6 +907,85 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     const p = new URLSearchParams(location.search).get("script");
     if (p && /^https:\/\//.test(p)) { state.url = p.trim(); store.set(K_URL, state.url); }
   } catch {}
+
+  // ─── 일괄 열기 바 드래그: ⋮⋮ 를 잡고 끌어 화면 어디든 옮겨요 (2026-12-18 사용자 요청) ───
+  // 버튼 클릭은 그대로 동작하도록 5px 넘게 움직였을 때만 이동으로 처리하고,
+  // 옮긴 자리는 화면 안으로 clamp 해서 fih.bulkBarPos 에 저장해요. 창 크기가 바뀌어도 화면 안에 머물러요.
+  const K_BULKBAR = "fih.bulkBarPos";
+  const PICKBAR_MARGIN = 8, PICKBAR_DRAG_PX = 5;
+  const savedBar = store.get(K_BULKBAR, null);
+  let barSaved = savedBar && Number.isFinite(savedBar.left) && Number.isFinite(savedBar.top)
+    ? { left: savedBar.left, top: savedBar.top } : null;
+  let barDrag = null, barSuppressClickUntil = 0;
+  function pickbarClamp(left, top) {
+    const bar = $("#pickbar");
+    const w = bar.offsetWidth || 0, h = bar.offsetHeight || 0;
+    const maxL = Math.max(PICKBAR_MARGIN, window.innerWidth - w - PICKBAR_MARGIN);
+    const maxT = Math.max(PICKBAR_MARGIN, window.innerHeight - h - PICKBAR_MARGIN);
+    return {
+      left: Math.round(Math.min(Math.max(PICKBAR_MARGIN, left), maxL)),
+      top: Math.round(Math.min(Math.max(PICKBAR_MARGIN, top), maxT)),
+    };
+  }
+  function pickbarApply(p) {
+    const bar = $("#pickbar");
+    bar.style.left = p.left + "px";
+    bar.style.top = p.top + "px";
+    bar.style.right = "auto";
+    bar.style.bottom = "auto";
+    bar.style.transform = "none";
+  }
+  // 저장해 둔 자리를 지금 화면 크기 안으로 맞춰 놓아요 (바가 보일 때마다 호출)
+  function pickbarShow() {
+    const bar = $("#pickbar");
+    if (!bar || bar.hidden || !barSaved) return;
+    pickbarApply(pickbarClamp(barSaved.left, barSaved.top));
+  }
+  function initPickbarDrag() {
+    const bar = $("#pickbar");
+    if (!bar) return;
+    bar.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      const r = bar.getBoundingClientRect();
+      barDrag = { id: e.pointerId, sx: e.clientX, sy: e.clientY, left: r.left, top: r.top, moved: false, cur: null };
+    });
+    window.addEventListener("pointermove", (e) => {
+      if (!barDrag || e.pointerId !== barDrag.id) return;
+      const dx = e.clientX - barDrag.sx, dy = e.clientY - barDrag.sy;
+      if (!barDrag.moved) {
+        if (Math.hypot(dx, dy) < PICKBAR_DRAG_PX) return; // 5px 안쪽이면 그냥 클릭이에요
+        barDrag.moved = true;
+        try { bar.setPointerCapture(e.pointerId); } catch {}
+        bar.classList.add("dragging");
+        document.body.classList.add("pickbar-dragging");
+        pickbarApply({ left: barDrag.left, top: barDrag.top });
+      }
+      e.preventDefault();
+      barDrag.cur = pickbarClamp(barDrag.left + dx, barDrag.top + dy);
+      pickbarApply(barDrag.cur);
+    });
+    const finish = (e) => {
+      if (!barDrag || (e && e.pointerId !== undefined && e.pointerId !== barDrag.id)) return;
+      const { moved, cur, id } = barDrag;
+      barDrag = null;
+      bar.classList.remove("dragging");
+      document.body.classList.remove("pickbar-dragging");
+      try { bar.releasePointerCapture(id); } catch {}
+      if (moved) {
+        barSuppressClickUntil = performance.now() + 400; // 드래그 직후 버튼 클릭이 잘못 실행되지 않게
+        if (cur) { barSaved = cur; store.set(K_BULKBAR, cur); }
+      }
+    };
+    window.addEventListener("pointerup", finish);
+    window.addEventListener("pointercancel", finish);
+    // 드래그 직후에 버튼 클릭이 잘못 실행되지 않게 막아요
+    bar.addEventListener("click", (e) => {
+      if (performance.now() < barSuppressClickUntil) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+    // 화면 크기가 바뀌어도 화면 밖으로 나가지 않게 다시 맞춰요
+    window.addEventListener("resize", pickbarShow);
+  }
+  initPickbarDrag();
 
   $("#sort").value = state.sort; // 저장해 둔 정렬을 드롭다운에 먼저 보여줘요
   load();
