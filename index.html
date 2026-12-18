@@ -369,6 +369,9 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   const HUB_URL = "https://script.google.com/macros/s/AKfycbwjvfWSvjrNo6O3ULle4ijdKCkF4JdM1TuOLRVExvo3B5IkZgXopjs9wd2zMKbf0ryK/exec";
   const K_STAR = "fih.star", K_DONE = "fih.done"; // 예전 화면과 같은 키를 써서 확인 상태를 그대로 이어받아요
   const K_SITEORDER = "fih.sourceorder"; // 본문 사이트별 섹션 위아래 순서
+  // 2026-12-18 사용자 요청: 마지막으로 고른 정렬을 기억해 두었다가 다시 열 때 그대로 적용해요.
+  const K_SORT = "fih.sort"; // 마지막 정렬 (deadline · new · site)
+  const SORT_VALUES = ["deadline", "new", "site"];
   // 섹션 기본 순서. 목록에 없는(새로 생긴) 사이트는 뒤에 가나다순으로 붙어요.
   const SOURCE_ORDER = ["Creative Fabrica", "디자인번들", "유토이미지", "아이클릭아트", "Pngtree", "셀수스 협동조합", "Codester", "텀블벅 체험단",
     "Epic Games", "Fab (Epic Games)", "GamePower", "보조금24"];
@@ -386,9 +389,11 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
   };
+  // 저장해 둔 정렬을 읽어요. 값이 없거나 예전 값이면 마감 임박순으로 시작해요.
+  const sortSaved = () => { const v = store.get(K_SORT, "deadline"); return SORT_VALUES.includes(v) ? v : "deadline"; };
   const state = {
     items: [], updated: null,
-    tab: "todo", cat: "all", q: "", sort: "deadline", onlyStar: false, quick: null,
+    tab: "todo", cat: "all", q: "", sort: sortSaved(), onlyStar: false, quick: null,
     star: new Set(store.get(K_STAR, [])), done: new Set(store.get(K_DONE, [])),
     pick: new Set(),
   };
@@ -1062,7 +1067,11 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     render();
   }));
   $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
-  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  $("#sort").addEventListener("change", (e) => {
+    state.sort = e.target.value;
+    store.set(K_SORT, state.sort); // 다음에 열 때도 같은 정렬로 보여줘요
+    render();
+  });
   $("#onlyStar").addEventListener("change", (e) => { state.onlyStar = e.target.checked; render(); });
   // 퀵 바: 카드 대신 바로 실행해요
   $("#qDueOpen").addEventListener("click", () => openMany(dueSoon()));
@@ -1111,6 +1120,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     if (e.key === "Escape" && !$("#siteSheet").hidden) { e.preventDefault(); closeSiteSheet(); }
   });
 
+  $("#sort").value = state.sort; // 저장해 둔 정렬을 드롭다운에 먼저 보여줘요
   load();
 })();
 </script>
@@ -1147,6 +1157,24 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     <button id="asUpload" class="as-btn up" type="button">⬆️ 내 기기 → 클라우드 저장</button>
     <button id="asDownload" class="as-btn down" type="button">⬇️ 클라우드 → 내 기기 불러오기</button>
     <div id="asStatus" class="as-status"></div>
+<!-- ATELIER_MASTER_SYNC -->
+<style>
+.as-ms{border-top:1px solid #2b3547;margin-top:16px;padding-top:14px}
+.as-ms-h{font-size:13px;font-weight:800;color:#eef2f7;margin:0 0 6px}
+.as-ms-info{font-size:11.5px;color:#7f8da3;line-height:1.45;margin:0 0 9px;min-height:16px}
+.as-btn.master{background:#2f6fed;color:#fff}
+.as-btn.masterdown{background:#1c2534;color:#cfe0ff;border:1px solid #39518a}
+#atelierSyncModal .as-card{max-height:calc(100vh - 32px);overflow:auto}
+</style>
+<div class="as-ms">
+  <div class="as-ms-h">📦 패밀리 전체 마스터 동기화</div>
+  <p class="as-desc">free-hub·빌드잇·컷·AI·뷰티·폰트·일러스트·후기 아틀리에의 설정과 메모를 <b>한 번에</b> 저장하거나 불러와요. 같은 도메인이라 저장 공간을 함께 써요. PIN·잠금 기록 같은 보안 키는 빼고 저장합니다.</p>
+  <div class="as-ms-info" id="asMasterInfo"></div>
+  <button id="asMasterUp" class="as-btn master" type="button">📦 패밀리 전체 저장 (마스터)</button>
+  <button id="asMasterDown" class="as-btn masterdown" type="button">📦 패밀리 전체 불러오기</button>
+  <div id="asMasterStatus" class="as-status"></div>
+</div>
+<!-- /ATELIER_MASTER_SYNC -->
   </div>
 </div>
 <script>
@@ -1233,6 +1261,141 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     })
     .catch(function(err){ setStatus("오류: " + err.message, true); });
   });
+  /* ── MASTER_SYNC_START · 패밀리 전체 마스터 동기화 ──
+     같은 도메인(whdhrdus07-beep.github.io)의 모든 아틀리에·허브가 localStorage 를 공유해요.
+     패밀리 사이트의 주요 키를 한 JSON 으로 묶어 site_key "master-family" 한 칸에 저장합니다.
+     서버(atelier-sync.gs)는 그대로라 save/load 규칙·PIN 3회 잠금(sync guard)도 그대로 따라요. */
+  var MASTER_SITE = "master-family";
+  var MASTER_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra."];
+  var MASTER_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"],
+    ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"]];
+  var MASTER_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until"];
+  var MASTER_SKIP_PREFIX = ["hwani_", "ia.k."];          /* 본인 모드·피드백·금고 열쇠는 저장하지 않아요 */
+  var MASTER_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue"];
+  var MASTER_MAX_CHARS = 45000;                          /* 구글 시트 한 칸 50,000자에서 여유를 둬요 */
+  var mUp = document.getElementById("asMasterUp");
+  var mDown = document.getElementById("asMasterDown");
+  var mStatus = document.getElementById("asMasterStatus");
+  var mInfo = document.getElementById("asMasterInfo");
+
+  function mSet(msg, isErr){
+    if(!mStatus) return;
+    mStatus.textContent = msg;
+    mStatus.style.color = isErr ? "#ff7b7b" : "#8ee6a8";
+  }
+  function mSkip(k){
+    var i;
+    for(i = 0; i < MASTER_SKIP_EXACT.length; i++){ if(k === MASTER_SKIP_EXACT[i]) return true; }
+    for(i = 0; i < MASTER_SKIP_PREFIX.length; i++){ if(k.indexOf(MASTER_SKIP_PREFIX[i]) === 0) return true; }
+    for(i = 0; i < MASTER_SKIP_TAIL.length; i++){
+      var t = MASTER_SKIP_TAIL[i];
+      if(k.length > t.length && k.slice(-t.length) === t) return true;
+    }
+    return false;
+  }
+  function mCollect(){
+    var out = {};
+    try{
+      for(var i = 0; i < localStorage.length; i++){
+        var k = localStorage.key(i);
+        if(!k || mSkip(k)) continue;
+        for(var j = 0; j < MASTER_PREFIXES.length; j++){
+          if(k.indexOf(MASTER_PREFIXES[j]) === 0){ out[k] = localStorage.getItem(k); break; }
+        }
+      }
+    }catch(e){}
+    return out;
+  }
+  function mSiteOf(k){
+    for(var i = 0; i < MASTER_LABELS.length; i++){ if(k.indexOf(MASTER_LABELS[i][0]) === 0) return MASTER_LABELS[i][1]; }
+    return "기타";
+  }
+  function mSummary(keys){
+    var names = Object.keys(keys), by = {}, parts = [];
+    for(var i = 0; i < names.length; i++){
+      var n = mSiteOf(names[i]);
+      by[n] = (by[n] || 0) + 1;
+    }
+    var seen = {};
+    for(var j = 0; j < MASTER_LABELS.length; j++){
+      var s = MASTER_LABELS[j][1];
+      if(seen[s] || !by[s]) continue;
+      seen[s] = 1;
+      parts.push(s + " " + by[s]);
+    }
+    if(by["기타"]) parts.push("기타 " + by["기타"]);
+    return { count: names.length, text: parts.join(" · ") };
+  }
+  function mRefreshInfo(){
+    if(!mInfo) return;
+    var s = mSummary(mCollect());
+    mInfo.textContent = s.count
+      ? ("이 브라우저에 모인 키 " + s.count + "개 · " + s.text)
+      : "아직 저장된 설정이 없어요. 이 브라우저에서 아틀리에를 써 보면 여기에 모여요.";
+  }
+  function mPayloadSize(payload){ try{ return JSON.stringify(payload).length; }catch(e){ return 0; } }
+  function mBigKeys(keys){
+    return Object.keys(keys)
+      .map(function(k){ return [k, String(keys[k] || "").length]; })
+      .sort(function(a, b){ return b[1] - a[1]; })
+      .slice(0, 3)
+      .map(function(x){ return x[0] + " (" + Math.max(1, Math.round(x[1] / 1024)) + "KB)"; })
+      .join(", ");
+  }
+
+  if(mUp) mUp.addEventListener("click", function(){
+    var pin = getPin();
+    if(!pin){ mSet("PIN을 입력해 주세요.", true); return; }
+    var keys = mCollect(), s = mSummary(keys);
+    if(!s.count){ mSet("저장할 설정이 없어요. 이 브라우저에서 아틀리에를 먼저 써 주세요.", true); return; }
+    var payload = { keys: keys, meta: { savedAt: new Date().toISOString(), from: SITE_KEY, count: s.count } };
+    var size = mPayloadSize(payload);
+    if(size > MASTER_MAX_CHARS){
+      mSet("한 번에 저장하기엔 너무 커요 (" + Math.round(size / 1024) + "KB · 시트 한 칸은 5만 자까지). 큰 항목: " + mBigKeys(keys) + " — 큰 항목을 백업으로 빼고 다시 눌러 주세요.", true);
+      return;
+    }
+    mSet("패밀리 전체를 저장하는 중... (" + s.count + "개 키 · " + Math.round(size / 1024) + "KB)", false);
+    fetch(EXEC_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ action: "set", pin: pin, site: MASTER_SITE, payload: payload })
+    })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if(!res || !res.ok) throw new Error((res && res.error) || "저장 실패");
+      mSet("마스터 저장 완료! (" + (res.updatedAt || res.updated_at || "방금") + " · " + s.count + "개 키)", false);
+      mRefreshInfo();
+    })
+    .catch(function(err){ mSet("오류: " + (err && err.message ? err.message : err), true); });
+  });
+
+  if(mDown) mDown.addEventListener("click", function(){
+    var pin = getPin();
+    if(!pin){ mSet("PIN을 입력해 주세요.", true); return; }
+    if(!window.confirm("클라우드의 마스터 기록으로 이 브라우저의 아틀리에 설정을 덮어쓸까요? 저장하지 않은 메모는 사라질 수 있어요.")) return;
+    mSet("마스터를 불러오는 중...", false);
+    fetch(EXEC_URL + "?action=get&pin=" + encodeURIComponent(pin) + "&site=" + encodeURIComponent(MASTER_SITE))
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if(!res || !res.ok) throw new Error((res && res.error) || "불러오기 실패");
+      var keys = res.payload && res.payload.keys;
+      if(!keys || typeof keys !== "object"){ mSet("아직 저장된 마스터가 없어요. 먼저 '패밀리 전체 저장'을 눌러 주세요.", true); return; }
+      var n = 0, skipped = 0;
+      Object.keys(keys).forEach(function(k){
+        if(mSkip(k)){ skipped++; return; }                        /* 보안·임시 키는 되돌려 쓰지 않아요 */
+        if(keys[k] === null || keys[k] === undefined) return;
+        try{ localStorage.setItem(k, keys[k]); n++; }catch(e){}
+      });
+      var when = res.updatedAt || res.updated_at || "";
+      var extra = skipped ? (" · 보안 키 " + skipped + "개는 건너뜀") : "";
+      mSet("마스터 불러오기 완료! (" + when + " · " + n + "개 키" + extra + ") 새로고침합니다...", false);
+      setTimeout(function(){ location.reload(); }, 700);
+    })
+    .catch(function(err){ mSet("오류: " + (err && err.message ? err.message : err), true); });
+  });
+
+  if(btn) btn.addEventListener("click", function(){ setTimeout(mRefreshInfo, 0); });
+  /* ── MASTER_SYNC_END ── */
 })();
 </script>
 <!-- /ATELIER_SYNC_WIDGET -->
@@ -1290,7 +1453,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   }
 
   /* ── 화면 반영 ── */
-  var CTRL_IDS = ["asPin", "asUpload", "asDownload", "sheetSave", "btnSheetRefresh"];
+  var CTRL_IDS = ["asPin", "asUpload", "asDownload", "sheetSave", "btnSheetRefresh", "asMasterUp", "asMasterDown"];
   function el(id){ return document.getElementById(id); }
   function applyUI(){
     var on = locked();
@@ -1389,7 +1552,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     var t = e.target;
     if(!t || !t.closest) return;
     if(t.closest("#atelierSyncBtn")){ setTimeout(function(){ applyUI(); onOpen(); }, 30); }
-    if(t.closest("#asUpload,#asDownload,#sheetSave,#btnSheetRefresh") && locked()){
+    if(t.closest("#asUpload,#asDownload,#sheetSave,#btnSheetRefresh,#asMasterUp,#asMasterDown") && locked()){
       setTimeout(function(){ applyUI(); }, 0);
     }
   }, true);

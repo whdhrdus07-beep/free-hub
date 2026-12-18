@@ -274,6 +274,9 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   const ARCHIVE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx3tB2-wWyZA_NvI4zVKA78-YOC7sWCUjqhhn14dO0XNFReDItUsH2ss9c4QyMOVRtl/exec";
   const SHEET_TAB = "시트1";
   const K_URL = "fih.arc.url", K_CACHE = "fih.arc.cache", K_LOCAL = "fih.arc.local";
+  // 2026-12-18 사용자 요청: 마지막으로 고른 정렬을 기억해 다시 열 때 그대로 적용해요.
+  const K_SORT = "fih.arc.sort"; // 마지막 정렬 (deadline · new · old · sheet)
+  const SORT_VALUES = ["deadline", "new", "old", "sheet"];
   // 카테고리별 왼쪽 띠 색. 목록에 없는 카테고리는 순서대로 돌려 써요.
   const PALETTE = ["#137A78", "#1B5FD1", "#B4472C", "#7A4BA8", "#C08A15", "#2F6F45", "#A83247", "#37698F"];
   const COLOR_FIX = [
@@ -289,9 +292,10 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     del(k) { try { localStorage.removeItem(k); } catch {} },
   };
 
+  const sortSaved = () => { const v = store.get(K_SORT, "deadline"); return SORT_VALUES.includes(v) ? v : "deadline"; };
   const state = {
     items: [], updated: null, demo: false, offline: false,
-    tab: "todo", cat: "all", q: "", sort: "deadline", soon: false,
+    tab: "todo", cat: "all", q: "", sort: sortSaved(), soon: false,
     url: (store.get(K_URL, "") || "").trim(),
     pick: new Set(),
   };
@@ -799,7 +803,11 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     state.tab = b.dataset.tab; state.pick.clear(); render();
   }));
   $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
-  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  $("#sort").addEventListener("change", (e) => {
+    state.sort = e.target.value;
+    store.set(K_SORT, state.sort); // 다음에 열 때도 같은 정렬로 보여줘요
+    render();
+  });
   $("#reload").addEventListener("click", () => { toast("시트를 다시 읽는 중이에요"); load(); });
   $("#openSel").addEventListener("click", () => openMany(target()));
   $("#markSel").addEventListener("click", () => {
@@ -859,6 +867,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     if (p && /^https:\/\//.test(p)) { state.url = p.trim(); store.set(K_URL, state.url); }
   } catch {}
 
+  $("#sort").value = state.sort; // 저장해 둔 정렬을 드롭다운에 먼저 보여줘요
   load();
 })();
 </script>
