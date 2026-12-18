@@ -1288,7 +1288,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
 <section class="as-gs" aria-label="방문자 클라우드 동기화">
   <div class="as-gs-h">
     <b>☁️ 내 메모·즐겨찾기 클라우드 동기화</b>
-    <button type="button" class="as-gs-help" id="asGuestHelpBtn" aria-label="내 동기화 코드 설명 보기" aria-expanded="false" aria-controls="asGuestHelp" title="설명 보기">?</button>
+    <button type="button" class="as-gs-help" id="asGuestHelpBtn" aria-label="내 동기화 코드 설명 보기" aria-expanded="false" aria-controls="asGuestHelp">?</button>
   </div>
   <div class="as-gs-tip" id="asGuestHelp" role="tooltip" hidden>PC·모바일 어디서든 내 메모·즐겨찾기·정렬을 이어 쓸 수 있어요. '내 동기화 코드 받기'를 누르면 비밀번호 수집 대신 나만의 랜덤 코드가 발급돼요. 코드를 복사해 두었다가 다른 기기에서 입력하면 그대로 불러올 수 있어요!</div>
   <p class="as-gs-desc">비밀번호 없이 랜덤 코드로 메모·즐겨찾기·정렬 설정을 구글 클라우드에 저장하고, 다른 기기에서 그대로 불러와요.</p>
@@ -1432,7 +1432,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
       ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"]];
     var G_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "hwani_owner_mode"];
     var G_SKIP_PREFIX = ["hwani_", "ia.k.", "atelier_sync_"];
-    var G_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue", "_locked_until"];
+    var G_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue", "locked_until"];
 
     var codeEl = document.getElementById("asGuestCode");
     var copyBtn = document.getElementById("asGuestCopy");
