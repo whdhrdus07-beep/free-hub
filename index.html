@@ -1265,6 +1265,44 @@ html:not(.hwani-owner) .owner-only{display:none !important}
       <div class="as-title">🔄 아틀리에 공용 동기화</div>
       <button class="as-close" id="asClose" type="button">✕</button>
     </div>
+<!-- ATELIER_GUEST_SYNC -->
+<style>
+.as-gs{margin:0 0 4px}
+.as-gs-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 7px}
+.as-gs-h b{font-size:13.5px;font-weight:800;color:#eef2f7}
+.as-gs-help{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1px solid #3b4a63;background:#1c2534;color:#cfe0ff;font-size:12px;font-weight:800;cursor:help;padding:0;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-family:inherit}
+.as-gs-help:hover,.as-gs-help.on,.as-gs-help[aria-expanded="true"]{background:#2f6fed;border-color:#2f6fed;color:#fff}
+.as-gs-tip{font-size:11.5px;line-height:1.6;color:#cfe0ff;background:#1a2740;border:1px solid #39518a;border-radius:10px;padding:9px 11px;margin:0 0 9px}
+.as-gs-tip[hidden]{display:none}
+.as-gs-desc{font-size:12px;color:#9aa7ba;line-height:1.5;margin:0 0 9px}
+.as-gs-row{display:flex;gap:6px;align-items:center}
+.as-gs-code{flex:1;min-width:0;width:auto;padding:9px 11px;border-radius:10px;border:1px solid #2c3648;background:#0d1117;color:#eef2f7;font-size:13px;outline:none;letter-spacing:.6px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;box-sizing:border-box}
+.as-gs-code:focus{border-color:#2f6fed}
+.as-gs-code::placeholder{color:#5b6880}
+.as-gs-copy{flex:0 0 auto;width:auto;margin:0;padding:9px 10px;border-radius:10px;border:1px solid #39518a;background:#1c2534;color:#cfe0ff;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit}
+.as-gs .as-btn{margin-top:6px}
+.as-gs-status{margin-top:8px;font-size:12px;color:#9aa7ba;min-height:18px;line-height:1.45}
+.as-gs-note{margin:8px 0 0;font-size:10.5px;line-height:1.5;color:#77839a;letter-spacing:-.1px}
+.as-op-h{margin:14px 0 6px;padding-top:12px;border-top:1px solid #2b3547;font-size:13px;font-weight:800;color:#eef2f7}
+</style>
+<section class="as-gs" aria-label="방문자 클라우드 동기화">
+  <div class="as-gs-h">
+    <b>☁️ 내 메모·즐겨찾기 클라우드 동기화</b>
+    <button type="button" class="as-gs-help" id="asGuestHelpBtn" aria-label="내 동기화 코드 설명 보기" aria-expanded="false" aria-controls="asGuestHelp" title="설명 보기">?</button>
+  </div>
+  <div class="as-gs-tip" id="asGuestHelp" role="tooltip" hidden>PC·모바일 어디서든 내 메모·즐겨찾기·정렬을 이어 쓸 수 있어요. '내 동기화 코드 받기'를 누르면 비밀번호 수집 대신 나만의 랜덤 코드가 발급돼요. 코드를 복사해 두었다가 다른 기기에서 입력하면 그대로 불러올 수 있어요!</div>
+  <p class="as-gs-desc">비밀번호 없이 랜덤 코드로 메모·즐겨찾기·정렬 설정을 구글 클라우드에 저장하고, 다른 기기에서 그대로 불러와요.</p>
+  <div class="as-gs-row">
+    <input id="asGuestCode" class="as-gs-code" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="HW-XXXX-XXXX-XXXX" aria-label="내 동기화 코드" />
+    <button id="asGuestCopy" class="as-gs-copy" type="button">📋 복사</button>
+  </div>
+  <button id="asGuestSave" class="as-btn up" type="button">🆕 내 코드 발급 · 저장</button>
+  <button id="asGuestLoad" class="as-btn down" type="button">📥 내 코드로 불러오기</button>
+  <div id="asGuestStatus" class="as-gs-status" role="status" aria-live="polite"></div>
+  <p class="as-gs-note">※ 이름·이메일 등 개인정보는 수집하지 않으며, 랜덤 코드로 설정·메모만 저장됩니다.</p>
+</section>
+<div class="as-op-h">🔐 운영자 동기화</div>
+<!-- /ATELIER_GUEST_SYNC -->
     <p class="as-desc">현재 사이트(<b>free-hub</b>)의 메모·설정·추가 항목을 구글 시트에 저장하거나, 다른 기기에서 저장한 내용을 불러옵니다.</p>
     <div class="as-row">
       <input id="asPin" class="as-input" type="password" inputmode="numeric" placeholder="동기화 PIN 입력 (한 번만 입력)" />
@@ -1376,6 +1414,323 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     })
     .catch(function(err){ setStatus("오류: " + err.message, true); });
   });
+  /* ── GUEST_SYNC_START · 방문자용 클라우드 랜덤 코드 동기화 ──
+     운영자 PIN(🔐)과 완전히 분리된 방문자용 동기화예요.
+     - 비밀번호 대신 랜덤 코드(HW-XXXX-XXXX-XXXX)만으로 구글 시트에 저장/불러오기
+     - 보안 키(atelier.syncPin · hwani_owner_mode · ia.k.* · *_locked_until 등)는 저장·복원 모두 제외
+     - 성공해도 hwani_owner_mode(운영자 모드)는 절대 켜지 않아요 */
+  (function(){
+    var CODE_KEY = "hwani_guest_sync_code";
+    var ISSUE_AT_KEY = "hwani_guest_issue_at";
+    var SAVE_AT_KEY = "hwani_guest_save_at";
+    var CODE_RE = /^HW-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
+    var GUEST_MAX_CHARS = 45000;
+    var SAVE_GAP_MS = 4000;        /* 연속 저장 사이 최소 간격 */
+    var ISSUE_GAP_MS = 10000;      /* 새 코드 발급 사이 최소 간격 */
+    var G_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra."];
+    var G_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"],
+      ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"]];
+    var G_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "hwani_owner_mode"];
+    var G_SKIP_PREFIX = ["hwani_", "ia.k.", "atelier_sync_"];
+    var G_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue", "_locked_until"];
+
+    var codeEl = document.getElementById("asGuestCode");
+    var copyBtn = document.getElementById("asGuestCopy");
+    var saveBtn = document.getElementById("asGuestSave");
+    var loadBtn = document.getElementById("asGuestLoad");
+    var statusEl = document.getElementById("asGuestStatus");
+    var helpBtn = document.getElementById("asGuestHelpBtn");
+    var helpPanel = document.getElementById("asGuestHelp");
+    if(!codeEl || !saveBtn || !loadBtn) return;
+
+    var busy = false;
+
+    function lsGet(k){ try{ return localStorage.getItem(k) || ""; }catch(e){ return ""; } }
+    function lsSet(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+    function gSet(msg, kind){
+      if(!statusEl) return;
+      statusEl.textContent = msg || "";
+      statusEl.style.color = (kind === "err") ? "#ff7b7b" : (kind === "ok" ? "#8ee6a8" : "#9aa7ba");
+    }
+    function errText(err){ return (err && err.message) ? err.message : String(err || "알 수 없는 오류"); }
+
+    /* ── 코드 정리/검증 ── */
+    function normCode(v){
+      var raw = String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+      if(raw.length === 14 && raw.indexOf("HW") === 0) raw = raw.slice(2);
+      raw = raw.slice(0, 12);
+      if(!raw) return "";
+      var parts = [raw.slice(0, 4), raw.slice(4, 8), raw.slice(8, 12)];
+      var out = [];
+      for(var i = 0; i < parts.length; i++){ if(parts[i]) out.push(parts[i]); }
+      return "HW-" + out.join("-");
+    }
+    function refreshSaveLabel(){
+      var c = normCode(codeEl.value);
+      saveBtn.textContent = CODE_RE.test(c) ? "💾 내 코드로 저장" : "🆕 내 코드 발급 · 저장";
+    }
+
+    /* ── 방문자 개인화 키만 모으고, 운영자·보안 키는 절대 빼요 ── */
+    function gSkip(k){
+      if(!k) return true;
+      var i;
+      for(i = 0; i < G_SKIP_EXACT.length; i++){ if(k === G_SKIP_EXACT[i]) return true; }
+      for(i = 0; i < G_SKIP_PREFIX.length; i++){ if(k.indexOf(G_SKIP_PREFIX[i]) === 0) return true; }
+      for(i = 0; i < G_SKIP_TAIL.length; i++){
+        var t = G_SKIP_TAIL[i];
+        if(k.length > t.length && k.slice(-t.length) === t) return true;
+      }
+      return false;
+    }
+    function gAllowed(k){
+      for(var i = 0; i < G_PREFIXES.length; i++){ if(k.indexOf(G_PREFIXES[i]) === 0) return true; }
+      return false;
+    }
+    function gCollect(){
+      var out = {};
+      try{
+        for(var i = 0; i < localStorage.length; i++){
+          var k = localStorage.key(i);
+          if(!k || gSkip(k) || !gAllowed(k)) continue;
+          out[k] = localStorage.getItem(k);
+        }
+      }catch(e){}
+      return out;
+    }
+    function gSiteOf(k){
+      for(var i = 0; i < G_LABELS.length; i++){ if(k.indexOf(G_LABELS[i][0]) === 0) return G_LABELS[i][1]; }
+      return "기타";
+    }
+    function gSummary(keys){
+      var names = Object.keys(keys), by = {}, parts = [], seen = {};
+      for(var i = 0; i < names.length; i++){
+        var n = gSiteOf(names[i]);
+        by[n] = (by[n] || 0) + 1;
+      }
+      for(var j = 0; j < G_LABELS.length; j++){
+        var s = G_LABELS[j][1];
+        if(seen[s] || !by[s]) continue;
+        seen[s] = 1;
+        parts.push(s + " " + by[s]);
+      }
+      if(by["기타"]) parts.push("기타 " + by["기타"]);
+      return { count: names.length, text: parts.join(" · ") };
+    }
+    function gBigKeys(keys){
+      return Object.keys(keys)
+        .map(function(k){ return [k, String(keys[k] || "").length]; })
+        .sort(function(a, b){ return b[1] - a[1]; })
+        .slice(0, 3)
+        .map(function(x){ return x[0] + " (" + Math.max(1, Math.round(x[1] / 1024)) + "KB)"; })
+        .join(", ");
+    }
+
+    /* ── 복사 (클립보드 API → 안 되면 옛 방식) ── */
+    function legacyCopy(t){
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = t; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.focus(); ta.select();
+        try{ ta.setSelectionRange(0, t.length); }catch(e){}
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        return !!ok;
+      }catch(e){ return false; }
+    }
+    function copyText(t){
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          return navigator.clipboard.writeText(t).then(function(){ return true; }, function(){ return legacyCopy(t); });
+        }
+      }catch(e){}
+      return Promise.resolve(legacyCopy(t));
+    }
+
+    if(copyBtn) copyBtn.addEventListener("click", function(){
+      var v = normCode(codeEl.value) || lsGet(CODE_KEY);
+      if(!CODE_RE.test(v)){ gSet("복사할 코드가 없어요. 먼저 '🆕 내 코드 발급 · 저장'을 눌러 주세요.", "err"); codeEl.focus(); return; }
+      codeEl.value = v;
+      lsSet(CODE_KEY, v);
+      refreshSaveLabel();
+      copyText(v).then(function(ok){
+        if(ok){
+          gSet("코드를 복사했어요! 메모장·카톡 '나에게 보내기' 등에 붙여 두세요.", "ok");
+          var old = copyBtn.textContent;
+          copyBtn.textContent = "✅ 복사됨";
+          setTimeout(function(){ copyBtn.textContent = old; }, 1500);
+        }else{
+          gSet("복사가 막혀 있어요. 코드를 길게 눌러 직접 복사해 주세요.", "err");
+          try{ codeEl.focus(); codeEl.select(); }catch(e){}
+        }
+      });
+    });
+
+    /* ── 저장: 코드가 비어 있으면 새 코드 발급, 있으면 그 코드로 저장 ── */
+    saveBtn.addEventListener("click", function(){
+      if(busy) return;
+      var raw = (codeEl.value || "").trim();
+      var code = raw ? normCode(raw) : "";
+      if(raw && !CODE_RE.test(code)){
+        gSet("코드 형식이 올바르지 않아요. HW-XXXX-XXXX-XXXX 형태로 입력해 주세요.", "err");
+        codeEl.focus();
+        return;
+      }
+      var now = Date.now();
+      if(!code){
+        var lastIssue = parseInt(lsGet(ISSUE_AT_KEY) || "0", 10);
+        if(lastIssue && !isNaN(lastIssue) && now - lastIssue < ISSUE_GAP_MS){
+          gSet("새 코드는 " + Math.ceil((ISSUE_GAP_MS - (now - lastIssue)) / 1000) + "초 뒤에 다시 발급할 수 있어요. 이미 받은 코드가 있으면 입력칸에 넣어 저장해 주세요.", "err");
+          return;
+        }
+      }
+      var lastSave = parseInt(lsGet(SAVE_AT_KEY) || "0", 10);
+      if(lastSave && !isNaN(lastSave) && now - lastSave < SAVE_GAP_MS){
+        gSet("너무 자주 저장하고 있어요. " + Math.ceil((SAVE_GAP_MS - (now - lastSave)) / 1000) + "초 뒤에 다시 시도해 주세요.", "err");
+        return;
+      }
+      var keys = gCollect(), s = gSummary(keys);
+      if(!s.count){
+        gSet("저장할 설정이 없어요. 이 브라우저에서 아틀리에·허브를 먼저 써 보세요.", "err");
+        return;
+      }
+      var payload = { keys: keys, meta: { savedAt: new Date().toISOString(), from: SITE_KEY, count: s.count, kind: "guest" } };
+      var size = 0;
+      try{ size = JSON.stringify(payload).length; }catch(e){ size = 0; }
+      if(size > GUEST_MAX_CHARS){
+        gSet("저장하기엔 너무 커요 (" + Math.round(size / 1024) + "KB · 한 번에 4만 5천 자까지). 큰 항목: " + gBigKeys(keys) + " — 큰 항목을 백업으로 빼고 다시 눌러 주세요.", "err");
+        return;
+      }
+      busy = true; saveBtn.disabled = true;
+      gSet(code ? "내 코드로 저장하는 중..." : "새 코드를 발급받아 저장하는 중...", "info");
+      fetch(EXEC_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action: "guest_save", code: code, payload: payload })
+      })
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        busy = false; saveBtn.disabled = false;
+        if(!res || !res.ok) throw new Error((res && res.error) || "저장 실패");
+        var saved = normCode(res.code || code);
+        if(saved){ codeEl.value = saved; lsSet(CODE_KEY, saved); }
+        lsSet(SAVE_AT_KEY, String(Date.now()));
+        if(res.created) lsSet(ISSUE_AT_KEY, String(Date.now()));
+        refreshSaveLabel();
+        if(res.created) gSet("새 코드가 발급됐어요: " + saved + " — 복사해서 잘 챙겨 두세요! (" + s.count + "개 키 저장)", "ok");
+        else gSet("저장 완료! (" + (res.updated_at || "방금") + " · " + s.count + "개 키)", "ok");
+      })
+      .catch(function(err){
+        busy = false; saveBtn.disabled = false;
+        gSet("오류: " + errText(err), "err");
+      });
+    });
+
+    /* ── 불러오기: 코드로 조회해 방문자 개인화 키만 되돌려 씀 ── */
+    loadBtn.addEventListener("click", function(){
+      if(busy) return;
+      var raw = (codeEl.value || "").trim();
+      if(!raw){ gSet("불러오려면 내 동기화 코드를 입력해 주세요.", "err"); codeEl.focus(); return; }
+      var code = normCode(raw);
+      if(!CODE_RE.test(code)){
+        gSet("코드 형식이 올바르지 않아요. HW-XXXX-XXXX-XXXX 형태로 입력해 주세요.", "err");
+        codeEl.focus();
+        return;
+      }
+      if(!window.confirm("이 코드의 클라우드 기록으로 이 브라우저의 아틀리에·허브 설정을 덮어쓸까요? 저장하지 않은 메모는 사라질 수 있어요.")) return;
+      busy = true; loadBtn.disabled = true;
+      gSet("내 코드로 불러오는 중...", "info");
+      fetch(EXEC_URL + "?action=guest_load&code=" + encodeURIComponent(code))
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        busy = false; loadBtn.disabled = false;
+        if(!res || !res.ok) throw new Error((res && res.error) || "불러오기 실패");
+        var keys = res.payload && res.payload.keys;
+        if(!keys || typeof keys !== "object"){
+          gSet("이 코드에는 저장된 기록이 없어요. 먼저 다른 기기에서 '💾 내 코드로 저장'을 눌러 주세요.", "err");
+          return;
+        }
+        var n = 0, skipped = 0;
+        Object.keys(keys).forEach(function(k){
+          if(gSkip(k) || !gAllowed(k)){ skipped++; return; }     /* 보안 키는 되돌려 쓰지 않아요 */
+          if(keys[k] === null || keys[k] === undefined) return;
+          try{ localStorage.setItem(k, String(keys[k])); n++; }catch(e){}
+        });
+        codeEl.value = code;
+        lsSet(CODE_KEY, code);
+        refreshSaveLabel();
+        var when = res.updated_at || "";
+        var extra = skipped ? (" · 보안 키 " + skipped + "개는 건너뜀") : "";
+        gSet("불러오기 완료! (" + when + " · " + n + "개 키" + extra + ") 새로고침합니다...", "ok");
+        setTimeout(function(){ location.reload(); }, 800);
+      })
+      .catch(function(err){
+        busy = false; loadBtn.disabled = false;
+        gSet("오류: " + errText(err), "err");
+      });
+    });
+
+    /* ── 코드 입력칸: 대문자·자동 구분, 모달을 열면 저장해 둔 코드 자동 채움 ── */
+    codeEl.addEventListener("input", function(){
+      var raw = codeEl.value || "";
+      var up = raw.toUpperCase();
+      if(up !== raw){
+        var pos = codeEl.selectionStart;
+        codeEl.value = up;
+        try{ codeEl.setSelectionRange(pos, pos); }catch(e){}
+      }
+      refreshSaveLabel();
+    });
+    codeEl.addEventListener("blur", function(){
+      var v = normCode(codeEl.value);
+      codeEl.value = v;
+      refreshSaveLabel();
+    });
+    codeEl.addEventListener("keydown", function(e){
+      if(e.key === "Enter"){ e.preventDefault(); saveBtn.click(); }
+    });
+    function prefill(){
+      var saved = lsGet(CODE_KEY);
+      if(saved && !codeEl.value){ codeEl.value = saved; }
+      refreshSaveLabel();
+    }
+    if(btn) btn.addEventListener("click", function(){ setTimeout(prefill, 0); });
+    prefill();
+
+    /* ── ? 설명: 마우스 호버(데스크톱) · 터치/클릭(모바일) ── */
+    var helpPinned = false, helpHover = false;
+    function paintHelp(){
+      var on = helpHover || helpPinned;
+      if(helpPanel) helpPanel.hidden = !on;
+      if(helpBtn){
+        helpBtn.setAttribute("aria-expanded", on ? "true" : "false");
+        helpBtn.classList[on ? "add" : "remove"]("on");
+      }
+    }
+    if(helpBtn && helpPanel){
+      helpBtn.addEventListener("pointerenter", function(e){
+        if(e && e.pointerType === "mouse"){ helpHover = true; paintHelp(); }
+      });
+      helpBtn.addEventListener("pointerleave", function(e){
+        if(e && e.pointerType === "mouse"){ helpHover = false; paintHelp(); }
+      });
+      helpBtn.addEventListener("click", function(e){
+        e.preventDefault(); e.stopPropagation();
+        helpPinned = !helpPinned;
+        paintHelp();
+      });
+      document.addEventListener("click", function(e){
+        if(!helpPinned) return;
+        var t = e.target;
+        if(t === helpBtn || (helpBtn.contains && helpBtn.contains(t))) return;
+        helpPinned = false;
+        paintHelp();
+      });
+      document.addEventListener("keydown", function(e){
+        if(e.key === "Escape" && helpPinned){ helpPinned = false; paintHelp(); }
+      });
+    }
+  })();
+  /* ── GUEST_SYNC_END ── */
   /* ── MASTER_SYNC_START · 패밀리 전체 마스터 동기화 ──
      같은 도메인(whdhrdus07-beep.github.io)의 모든 아틀리에·허브가 localStorage 를 공유해요.
      패밀리 사이트의 주요 키를 한 JSON 으로 묶어 site_key "master-family" 한 칸에 저장합니다.
@@ -1562,9 +1917,17 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     }catch(e){}
     return false;
   }
-  /* 피드백 전송·배포 확인(ping)은 동기화 요청이 아니므로 이 가드가 건드리지 않습니다. */
+  function isGuestRequest(init){
+    try{
+      var b = init && init.body;
+      if(typeof b === "string") return /"action"\s*:\s*"guest_(save|load)"/i.test(b);
+    }catch(e){}
+    return false;
+  }
+  /* 피드백·방문자 코드 동기화·배포 확인(ping)은 운영자 PIN 동기화가 아니므로 이 가드가 건드리지 않습니다.
+     (방문자 코드 동기화가 성공해도 운영자 모드를 켜지 않고, 3회 오류 잠금에도 막히지 않아요) */
   function isNotSync(url, init){
-    return isFeedbackRequest(init) || /[?&]action=ping(&|$)/i.test(String(url || ""));
+    return isFeedbackRequest(init) || isGuestRequest(init) || /[?&]action=(ping|guest_load|guest_save)(&|$)/i.test(String(url || ""));
   }
 
   /* ── 화면 반영 ── */
