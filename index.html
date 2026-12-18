@@ -1465,11 +1465,14 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
         e.style.opacity = ".5";
         e.style.cursor = "not-allowed";
         if(e.tagName === "BUTTON") e.setAttribute("aria-disabled", "true");
-      }else if(e.getAttribute("aria-disabled") === "true"){
+        try{ e.dataset.syncLocked = "1"; }catch(err){}   /* 가드가 잠근 요소라고 표시해 둬요 */
+      }else if(e.getAttribute("aria-disabled") === "true" || (e.dataset && e.dataset.syncLocked)){
+        /* 잠금이 풀리면 PIN 입력칸처럼 BUTTON 이 아닌 요소도 함께 되살려요 */
         e.disabled = false;
         e.style.opacity = "";
         e.style.cursor = "";
         e.removeAttribute("aria-disabled");
+        try{ delete e.dataset.syncLocked; }catch(err){}
       }
     }
     var st = el("asStatus");
@@ -1560,7 +1563,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   function boot(){
     applyUI();
     window.addEventListener("focus", function(){ if(!locked()) applyUI(); });
-    setInterval(function(){ if(!locked() && document.querySelector('[aria-disabled="true"]')) applyUI(); }, 15000);
+    setInterval(function(){ if(!locked() && document.querySelector('[aria-disabled="true"],[data-sync-locked]')) applyUI(); }, 15000);
   }
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
