@@ -1033,17 +1033,11 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     return left > 0 ? left : 0;
   }
 
-  /* 서버(Apps Script)가 피드백 접수 버전으로 배포됐는지 먼저 확인합니다. */
-  function preflight(){
-    return fetch(EXEC_URL + "?action=ping", { method: "GET", cache: "no-store" })
-      .then(function(r){ return r.text(); })
-      .then(function(t){
-        try{
-          var d = JSON.parse(t);
-          return !!(d && d.ok === true && d.feedback === true);
-        }catch(e){ return false; }
-      })
-      .catch(function(){ return false; });
+  /* 아직 피드백 접수 버전이 배포되지 않았을 때 나오는 응답인지 */
+  function looksNotDeployed(msg){
+    var m = String(msg || "");
+    if(!m) return true;
+    return /일치하지 않|알 수 없는|unknown|not found|not_found|no action|feedback/i.test(m);
   }
 
   function readDrafts(){
@@ -1250,42 +1244,37 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       setStatus("보내는 중...", "");
 
       var payload = { action: "feedback", site: siteKey(), type: current, nick: nick || "익명", text: text, page: location.href };
-      preflight().then(function(ready){
-        if(!ready){
-          sending = false;
-          sendBtn.disabled = false;
-          saveDraft({ site: siteKey(), type: current, nick: nick, text: text, at: new Date().toISOString() });
-          setStatus("아직 피드백 접수 준비 중이에요. 내용은 이 브라우저에 담아 뒀으니 잠시 뒤 다시 보내 주세요.", "bad");
+      fetch(EXEC_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      }).then(function(r){ return r.text(); }).then(function(t){
+        var d = null;
+        try{ d = JSON.parse(t); }catch(e){ d = null; }
+        sending = false;
+        if(d && d.ok === true){
+          lset(COOL_KEY, String(Date.now()));
+          dropDraft();
+          textEl.value = "";
+          updateCount();
+          setStatus("의견이 전달되었습니다!", "ok");
+          setTimeout(function(){ if(statusEl.textContent === "의견이 전달되었습니다!") close(); }, 1800);
+          paintCooldown();
           return;
         }
-        return fetch(EXEC_URL, {
-          method: "POST",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify(payload)
-        }).then(function(r){ return r.text(); }).then(function(t){
-          var d = null;
-          try{ d = JSON.parse(t); }catch(e){ d = null; }
-          sending = false;
-          if(d && d.ok === true){
-            lset(COOL_KEY, String(Date.now()));
-            dropDraft();
-            textEl.value = "";
-            updateCount();
-            setStatus("의견이 전달되었습니다!", "ok");
-            setTimeout(function(){ if(statusEl.textContent === "의견이 전달되었습니다!") close(); }, 1800);
-            paintCooldown();
-            return;
-          }
-          var msg = (d && d.error) ? String(d.error) : "전송하지 못했어요.";
-          saveDraft({ site: siteKey(), type: current, nick: nick, text: text, at: new Date().toISOString() });
+        var msg = (d && d.error) ? String(d.error) : "";
+        saveDraft({ site: siteKey(), type: current, nick: nick, text: text, at: new Date().toISOString() });
+        sendBtn.disabled = false;
+        if(looksNotDeployed(msg)){
+          setStatus("아직 피드백 접수 준비 중이에요. 내용은 이 브라우저에 담아 뒀으니 잠시 뒤 다시 보내 주세요.", "bad");
+        }else{
           setStatus("아직 접수되지 않았어요(" + msg + "). 내용은 이 브라우저에 담아 뒀으니 잠시 뒤 다시 보내 주세요.", "bad");
-          sendBtn.disabled = false;
-        }).catch(function(){
-          sending = false;
-          saveDraft({ site: siteKey(), type: current, nick: nick, text: text, at: new Date().toISOString() });
-          setStatus("지금은 보내지 못했어요. 내용은 이 브라우저에 담아 뒀으니 잠시 뒤 다시 보내 주세요.", "bad");
-          sendBtn.disabled = false;
-        });
+        }
+      }).catch(function(){
+        sending = false;
+        saveDraft({ site: siteKey(), type: current, nick: nick, text: text, at: new Date().toISOString() });
+        setStatus("지금은 보내지 못했어요. 내용은 이 브라우저에 담아 뒀으니 잠시 뒤 다시 보내 주세요.", "bad");
+        sendBtn.disabled = false;
       });
     });
   }
