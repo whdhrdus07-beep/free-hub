@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>한정무료 아카이브</title>
+<title>한정무료 아카이브 — 일회성 한정무료</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
@@ -145,6 +145,8 @@
   .pickbar .btn.open { font-weight: 700; color: var(--on-yellow); background: var(--yellow); border-color: var(--ink); }
   .pickbar .btn.ghost { color: var(--bg); background: transparent; border-color: var(--line); }
   .pickbar .btn.ghost:hover { border-color: var(--bg); }
+  .desc { margin: 7px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
+  .desc a { color: var(--teal); font-weight: 600; }
   @media (max-width: 600px) {
     h1 { font-size: 27px; }
     .item { grid-template-columns: 20px 1fr; padding: 10px; }
@@ -213,13 +215,14 @@ html:not(.hwani-owner) .owner-only{display:none !important}
       <a href="https://blog.naver.com/whdhrdus07" target="_blank" rel="noopener noreferrer">📝 블로그</a>
     </div>
     <nav class="nav" aria-label="페이지">
-      <a class="tab" href="./">무료 정보 허브</a>
-      <a class="tab" href="archive.html" aria-current="page">한정무료 아카이브</a>
+      <a class="tab" href="./">화니의 허브 · 정기 무료</a>
+      <a class="tab" href="archive.html" aria-current="page">한정무료 아카이브 · 일회성</a>
       <a class="tab" href="references.html">레퍼런스</a>
     </nav>
     <div class="headline">
       <div>
         <h1>한정무료 아카이브</h1>
+        <p class="desc">포스타입·텀블벅·클립스튜디오처럼 반짝 하고 사라지는 일회성 한정무료만 모아요. 정기적으로 뿌리는 사이트(Creative Market·Creative Fabrica·Fab·Envato·Pixelbuddha 등)는 <a href="./">화니의 허브</a>에서 봐요.</p>
         <p id="meta" class="meta"></p>
       </div>
       <button id="settings" class="btn ghost" type="button" data-owner-only hidden>시트 연결</button>
@@ -263,7 +266,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     <span data-owner-only hidden>확인 상태는 시트 <code>시트1</code>의 H열(확인여부)에 저장돼요. 확인함을 누르면 이 화면에서 사라지고 아카이브 탭으로 옮겨져요.</span>
     <nav class="family" aria-label="패밀리 사이트">
       <span class="ft">패밀리 사이트</span>
-      <span class="here" aria-current="page" title="지금은 한정무료 아카이브">무료 정보 허브</span>
+      <span class="here" aria-current="page" title="지금은 한정무료 아카이브">화니의 허브</span>
       <a href="https://whdhrdus07-beep.github.io/buildit-hub/">빌드잇 허브</a>
       <a href="https://whdhrdus07-beep.github.io/cut-atelier/">컷 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/ai-atelier/">AI 아틀리에</a>
@@ -332,7 +335,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
 
   const sortSaved = () => { const v = store.get(K_SORT, "deadline"); return SORT_VALUES.includes(v) ? v : "deadline"; };
   const state = {
-    items: [], updated: null, demo: false, offline: false,
+    items: [], updated: null, demo: false, offline: false, hiddenRegular: 0,
     tab: "todo", cat: "all", q: "", sort: sortSaved(), soon: false,
     url: (store.get(K_URL, "") || "").trim(),
     pick: new Set(),
@@ -392,6 +395,28 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     "gumroad.com": "검로드", "fab.com": "Fab", "acon3d.com": "에이콘", "x.com": "X", "z3p.me": "제페토",
   };
   const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+
+  // 2026-12-19 사용자 요청: 한정무료 아카이브 = 포스타입·텀블벅·클립스튜디오처럼 반짝 하고 사라지는 일회성만.
+  // 정기적으로 무료를 뿌리는 사이트(Creative Market·Creative Fabrica·Fab·Envato·Pixelbuddha 등)와
+  // 상시 고정 소스(혜주디자인 등)는 화니의 허브(index.html)에서 보여요. 체험단 모집도 한정무료 리소스가 아니에요.
+  const REGULAR_HOSTS = ["creativemarket.com", "creativefabrica.com", "designbundles.net", "designbundles.com", "fontbundles.net",
+    "elements.envato.com", "fab.com", "hyejukim.com", "pixelbuddha.net", "ui8.net", "mockupworld.co", "pixeden.com", "unblast.com",
+    "freebiesbug.com", "creatsy.com", "ls.graphics", "brusheezy.com", "vecteezy.com", "fontsquirrel.com", "cufreebies.com",
+    "epicgames.com", "gamerpower.com", "codester.com", "pngtree.com", "celsus.org", "utoimage.com", "iclickart.co.kr",
+    "cheonjun.com", "anizzang.co.kr"];
+  function isRegularRow(it) {
+    if (/체험단/.test(it.category || "") || /체험단/.test(it.title || "")) return true;
+    const host = hostOf(it.link) || "";
+    return REGULAR_HOSTS.some((h) => host === h || host.endsWith("." + h));
+  }
+  // 정기 소스·체험단 행은 화면 목록에서 빼고 몇 건을 뺐는지만 센다 (시트 원본은 그대로 둠)
+  function applyScope(items) {
+    const keep = [];
+    let hidden = 0;
+    for (const it of items) { if (isRegularRow(it)) hidden += 1; else keep.push(it); }
+    state.hiddenRegular = hidden;
+    return keep;
+  }
   function siteName(it) {
     const host = hostOf(it.link) || hostOf(it.url);
     if (!host) return "";
@@ -524,10 +549,10 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     if (!url) {
       const cached = store.get(K_CACHE, null);
       if (cached && Array.isArray(cached.items) && cached.items.length) {
-        state.items = cached.items.map(normalize); state.updated = cached.updated; state.demo = false;
+        state.items = applyScope(cached.items.map(normalize)); state.updated = cached.updated; state.demo = false;
         notice("저장해 둔 목록을 보여주는 중이에요. 시트 연결을 하면 최신 내용으로 바뀌어요.");
       } else {
-        state.items = demoItems(); state.updated = null; state.demo = true;
+        state.items = applyScope(demoItems()); state.updated = null; state.demo = true;
         notice("아직 시트에 연결하지 않아 예시 데이터를 보여주는 중이에요. 오른쪽 위 시트 연결을 눌러 Apps Script 주소를 넣어 주세요.");
       }
       applyLocal();
@@ -536,13 +561,13 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     }
     try {
       const d = await fetchItems(url);
-      state.items = d.items; state.updated = d.updated; state.demo = false;
+      state.items = applyScope(d.items); state.updated = d.updated; state.demo = false;
       store.set(K_CACHE, { items: d.items, updated: d.updated });
       notice("");
     } catch (e) {
       const cached = store.get(K_CACHE, null);
       if (cached && Array.isArray(cached.items) && cached.items.length) {
-        state.items = cached.items.map(normalize); state.updated = cached.updated;
+        state.items = applyScope(cached.items.map(normalize)); state.updated = cached.updated;
         notice("지금은 시트를 못 읽어서 마지막으로 받아 둔 목록을 보여줘요. 새로고침을 다시 눌러 보세요.", true);
       } else {
         state.items = []; state.updated = null;
@@ -835,7 +860,8 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     const meta = $("#meta");
     meta.replaceChildren(
       state.demo ? "예시 데이터" : "마지막 불러옴 " + when,
-      " · 미확인 " + todo + "건 · 아카이브 " + done + "건 · 모두 " + all.length + "건",
+      " · 미확인 " + todo + "건 · 아카이브 " + done + "건 · 일회성 " + all.length + "건",
+      state.hiddenRegular ? " · 정기 소스 " + state.hiddenRegular + "건은 화니의 허브로" : "",
       state.demo ? "" : h("span", {}, " · "), state.demo ? "" : h("a", { href: "https://docs.google.com/spreadsheets/d/1iEG9fWRiv1Uc3Vv2Gaxqb0ZbTVnFoU6b20ze62sWdGk/edit", target: "_blank", rel: "noopener noreferrer", style: "color:var(--teal);font-weight:600" }, "시트 열기"));
 
     updateBulk();

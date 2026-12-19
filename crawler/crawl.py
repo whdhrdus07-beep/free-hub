@@ -771,10 +771,11 @@ def load_old():
     return {}
 
 
-# 한정무료 목록에서 빼는 출처. 예전 목록이나 다른 경로로 들어온 항목도 여기서 걸러져요.
-# 2026-12-06 사용자 요청으로 크리에이티브 마켓을 다시 포함했어요 — 지금은 비어 있어요.
-BANNED_SOURCES = set()  # 출처 이름(소문자)으로 거르기
-BANNED_HOSTS = set()    # URL 에 이 조각이 들어 있으면 거르기 (예: "creativemarket.com")
+# 화니의 허브(index.html)에서 빼는 출처. 예전 목록이나 다른 경로로 들어온 항목도 여기서 걸러져요.
+# 2026-12-19 사용자 요청: 화니의 허브 = 정기적으로 무료를 뿌리는 사이트만, 포스타입·텀블벅·클립스튜디오처럼
+# 반짝 하는 일회성은 한정무료 아카이브(시트·archive.html)에만 둬요. 크롤러가 다시 items.json에 넣지 않게 여기서도 거름.
+BANNED_SOURCES = {"포스타입", "텀블벅", "텀블벅 체험단", "클립스튜디오", "돈드로우", "개인 블로그"}
+BANNED_HOSTS = {"postype.com", "tumblbug.com", "assets.clip-studio.com", "dontdraw.com", "ddidddo.com"}
 
 
 def is_banned(it):

@@ -1,6 +1,10 @@
-# 무료 정보 허브
+# 화니의 허브 — 정기 무료 사이트
 
 무료 정보를 한 페이지에 모아 보는 개인용 웹사이트예요.
+
+- **화니의 허브 (`index.html`)**: 매일·매주·매월 정기적으로 무료를 뿌리는 사이트와 상시 고정 소스만 모아요. 사이트 디렉터리는 `data/items.json`의 `kind: "site"`·`cadence`(매일·매주·격주·매월·수시·상시) 항목이고, 아래 피드에는 그 사이트들의 현재 무료 항목만 보여요.
+- **한정무료 아카이브 (`archive.html`)**: 포스타입·텀블벅·클립스튜디오처럼 반짝 하고 사라지는 일회성 한정무료만 시트에서 읽어 보여 줘요. 정기 소스 행(Creative Market·Fab·Envato·혜주디자인 등)과 체험단 모집은 화면에서 걸러 화니의 허브로 안내해요.
+- **Creative Fabrica**: 사용자가 지정한 `https://www.creativefabrica.com/daily-gifts/` 한 링크(사이트 카드)로만 둬요. 개별 데일리 기프트 상품 카드는 두지 않아요.
 
 ```
 [GitHub Actions, 6시간마다]  crawler/crawl.py ──> data/items.json ─┐
