@@ -63,6 +63,47 @@
   .regrow a.rt:hover { text-decoration: underline; text-underline-offset: 2px; }
   .regrow .rdesc { flex: 1 1 60px; min-width: 0; overflow: hidden; color: var(--muted); font-size: 11.5px; white-space: nowrap; text-overflow: ellipsis; }
   @media (max-width: 600px) { .reglist { grid-template-columns: 1fr; } .regrow .rdesc { display: none; } .regrow .rthumb { width: 34px; height: 26px; } }
+  /* 2026-12-19 사용자 요청: 정기 무료 사이트에 새 항목이 올라오면 카드 빛남 + Creative Fabrica 하루 1회 최우선 유도 */
+  .regrow.is-new { position: relative; border-color: #E7A400; background: linear-gradient(90deg, rgba(255,216,74,.30), var(--bg) 70%); animation: regGlow 1.9s ease-in-out infinite; }
+  .regrow .rnew { flex: none; padding: 2px 8px; font: 700 11px/1.5 var(--body); color: #3A2500; background: var(--yellow); border: 1px solid var(--ink); border-radius: 999px; white-space: nowrap; cursor: pointer; }
+  .regrow .rnew:hover { filter: brightness(1.06); }
+  .regrow.cf-first { flex-wrap: wrap; border: 2px solid #E7A400; background: linear-gradient(120deg, #FFF7D1, #FFE2B8 55%, #FFD5E5); color: #3A2500; animation: cfGlow 1.6s ease-in-out infinite; }
+  .regrow.cf-first a.rt { color: #2B1A00; font-size: 14px; }
+  .regrow.cf-first .cad { background: #FFD84A; }
+  .regrow.cf-first .rdesc { display: none; }
+  .regrow.cf-first .cflead { flex: 1 1 100%; display: flex; align-items: center; justify-content: space-between; gap: 6px 8px; flex-wrap: wrap; }
+  .regrow .cflead-t { font: 700 11.5px/1.4 var(--body); color: #7A4500; }
+  .regrow .cfgo { flex: none; padding: 5px 11px; font: 800 12px var(--body); color: #2B1A00; background: #FFD84A; border: 1px solid #2B1A00; border-radius: 999px; cursor: pointer; }
+  .regrow .cfgo:hover { filter: brightness(1.05); }
+  .regrow .cfok { flex: none; padding: 2px 8px; font: 700 11px/1.5 var(--body); color: var(--teal); border: 1px solid var(--teal); border-radius: 999px; white-space: nowrap; }
+  @keyframes regGlow { 0%, 100% { box-shadow: 0 0 0 1px rgba(255,216,74,.55), 0 0 9px rgba(255,216,74,.35); } 50% { box-shadow: 0 0 0 3px rgba(255,216,74,.95), 0 0 20px rgba(255,216,74,.75); } }
+  @keyframes cfGlow { 0%, 100% { box-shadow: 0 0 0 1px rgba(231,164,0,.55), 0 0 10px rgba(255,190,60,.45); } 50% { box-shadow: 0 0 0 4px rgba(231,164,0,.95), 0 0 26px rgba(255,170,60,.85); } }
+
+  /* 아래 카드 영역: 새로 올라온 정기 무료(에픽게임즈처럼 사이트별 카드) + Creative Fabrica 하루 1회 안내 */
+  .cfday { margin-top: 14px; }
+  .cfday.due .cfday-box { display: flex; align-items: center; justify-content: space-between; gap: 10px 14px; flex-wrap: wrap; padding: 13px 15px; border: 2px solid #E7A400; border-radius: 14px; background: linear-gradient(120deg, #FFF7D1, #FFE2B8 55%, #FFD5E5); color: #3A2500; animation: cfGlow 1.6s ease-in-out infinite; }
+  .cfday-txt { flex: 1 1 260px; min-width: 0; }
+  .cfday-box h2 { margin: 0; font: 400 19px var(--display); color: #2B1A00; }
+  .cfday-box p { margin: 4px 0 0; font-size: 12px; line-height: 1.5; color: #6B4300; }
+  .cfday-btn { flex: none; display: inline-block; padding: 10px 16px; font: 800 13.5px var(--body); color: #2B1A00; background: #FFD84A; border: 1px solid #2B1A00; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+  .cfday-btn:hover { filter: brightness(1.05); }
+  .cfday.done .cfday-done { margin: 0; padding: 8px 12px; background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: 12.5px; }
+  .newsec > h2 { color: var(--ink); }
+  .newsec .newhelp { margin: -4px 0 4px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+  .newsite { margin-top: 12px; padding: 10px 10px 12px; border: 2px solid #E7A400; border-radius: 12px; background: rgba(255,216,74,.10); }
+  .newsite.flash { animation: newFlash 1.5s ease-out 1; }
+  .newsite-h { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 0 0 8px; }
+  .newsite-h h3 { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 7px; margin: 0; font: 400 18px var(--display); }
+  .newpill { padding: 2px 9px; font: 700 11.5px/1.6 var(--body); color: #3A2500; background: var(--yellow); border: 1px solid var(--ink); border-radius: 999px; white-space: nowrap; }
+  .newsite .gacts { margin-left: auto; }
+  @keyframes newFlash { 0% { box-shadow: 0 0 0 6px rgba(255,216,74,.95), 0 0 30px rgba(255,216,74,.9); } 100% { box-shadow: 0 0 0 0 rgba(255,216,74,0); } }
+  .focusbar { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 10px 0 0; padding: 8px 12px; background: var(--surface); border: 1px solid var(--yellow); border-radius: 10px; font-size: 12.5px; }
+  .focusbar[hidden] { display: none; }
+  .focusbar .fbtxt { flex: 1 1 auto; min-width: 0; }
+  .focusbar .fbbtn { flex: none; padding: 5px 11px; font: 600 12px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+  .focusbar .fbbtn:hover { border-color: var(--ink); }
+  @media (prefers-reduced-motion: reduce) { .regrow.is-new, .regrow.cf-first, .cfday.due .cfday-box, .newsite.flash { animation: none; } }
+  @media (max-width: 600px) { .cfday.due .cfday-box { padding: 11px 12px; } .cfday-btn { flex: 1 1 100%; text-align: center; } .newsite { padding: 8px 8px 10px; } .regrow .rnew { font-size: 10.5px; padding: 2px 7px; } .newsite .gacts { margin-left: 0; } }
   .notice { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--yellow); background: var(--surface); font-size: 13px; }
 
   /* 섹션 제목 */
@@ -333,7 +374,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     <h2>🔁 정기 무료 사이트 <span class="count" id="regcount"></span>
       <button id="regToggle" class="rtog" type="button" aria-expanded="true">접기</button>
     </h2>
-    <p class="rhelp">한 줄을 누르면 그 사이트의 무료 페이지가 열려요 · 배지는 새 무료가 올라오는 주기(매일·매주·매월·수시·상시)예요.</p>
+    <p class="rhelp">한 줄을 누르면 그 사이트의 무료 페이지가 열려요 · 배지는 새 무료가 올라오는 주기(매일·매주·매월·수시·상시)예요 · ✨ NEW가 붙은 빛나는 줄은 최근 48시간 안에 새 무료가 올라온 사이트라서 맨 위에 모았어요(NEW를 누르면 아래 카드로 이동, 아직 확인 안 한 항목만). · 🎁 Creative Fabrica 데일리 기프트는 하루 1번 가장 먼저 확인해요.</p>
     <ul id="reglist" class="reglist"></ul>
   </section>
 
@@ -364,6 +405,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     </div>
   </div>
 
+  <div id="focusbar" class="focusbar" hidden></div>
   <main id="list"></main>
   <footer>
     저장(★)과 확인 표시는 이 브라우저에만 남아요. 확인한 항목은 아카이브 탭에 모여요.
@@ -448,6 +490,19 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   // 2026-12-18 사용자 요청: 마지막으로 고른 정렬을 기억해 두었다가 다시 열 때 그대로 적용해요.
   const K_SORT = "fih.sort"; // 마지막 정렬 (deadline · new · site)
   const SORT_VALUES = ["deadline", "new", "site"];
+  // 2026-12-19 사용자 요청: 정기 무료 사이트 새 항목 빛남 + Creative Fabrica 데일리 기프트 하루 1회 최우선 유도
+  const K_CFPREFIX = "fih.cf_visited_"; // 오늘(YYYY-MM-DD, Asia/Seoul) 확인 완료 기록 — 날짜별 키라서 자정이 지나면 다시 유도해요 (fih. 접두사라 패밀리 동기화에도 포함)
+  const NEW_WINDOW_MS = 48 * 36e5;      // 최근 48시간 안에 올라온 항목을 '새 항목'으로 봐요
+  const CF_URL_FALLBACK = "https://www.creativefabrica.com/daily-gifts/";
+  const kstDate = (d = new Date()) => {
+    try {
+      const p = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(d);
+      const g = (t) => (p.find((x) => x.type === t) || {}).value;
+      return g("year") + "-" + g("month") + "-" + g("day");
+    } catch {
+      return new Date(d.getTime() + 9 * 36e5).toISOString().slice(0, 10);
+    }
+  };
   // 섹션 기본 순서. 목록에 없는(새로 생긴) 사이트는 뒤에 가나다순으로 붙어요.
   const SOURCE_ORDER = ["Creative Market", "디자인번들", "폰트번들", "Codester", "Epic Games", "Fab (Epic Games)", "GamePower", "보조금24"];
   // 2026-12-13 사용자 요청: 이 두 섹션은 썸네일 카드 대신 한 줄에 1개씩 세로 목록으로 보여줘요.
@@ -469,6 +524,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   const state = {
     items: [], updated: null,
     tab: "todo", cat: "all", q: "", sort: sortSaved(), onlyStar: false, quick: null,
+    focusSite: null,
     star: new Set(store.get(K_STAR, [])), done: new Set(store.get(K_DONE, [])),
     pick: new Set(),
   };
@@ -558,6 +614,42 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   const CADENCE_ORDER = ["매일", "매주", "격주", "매월", "수시", "상시"];
   // 화면에 쓸 수 있는(마감이 남은) 무료 항목만 모은 목록 — 정기 사이트 디렉터리 항목은 빼요
   const active = () => state.items.filter((it) => !expired(it) && !isSiteEntry(it));
+  // 2026-12-19: 새 항목 판별 — 크롤러가 addedAt(없으면 first_seen)을 기록해요. 최근 48시간 안에 올라온 항목이 '새 항목'.
+  const addedAtOf = (it) => {
+    const s = it && (it.addedAt || it.createdAt || it.date || it.first_seen || it.last_seen);
+    const t = s ? new Date(s).getTime() : NaN;
+    return isNaN(t) ? 0 : t;
+  };
+  const isNewItem = (it) => { const t = addedAtOf(it); return !!t && Date.now() - t <= NEW_WINDOW_MS; };
+  // 아직 확인(확인함)하지 않은 새 항목만 사이트별로 모아요 → 디렉터리 카드 빛남·NEW 배지와 아래 카드 영역이 같이 써요
+  function newItemsBySource() {
+    const m = {};
+    for (const it of active()) {
+      if (state.done.has(it.id) || !isNewItem(it)) continue;
+      const k = String(it.source || "").trim();
+      if (!k) continue;
+      (m[k] = m[k] || []).push(it);
+    }
+    for (const k of Object.keys(m)) m[k].sort((a, b) => addedAtOf(b) - addedAtOf(a));
+    return m;
+  }
+  const isCfSite = (it) => !!it && (String(it.source || "").trim().toLowerCase() === "creative fabrica" || String(it.url || "").toLowerCase().includes("creativefabrica.com/daily-gifts"));
+  const cfSite = () => siteEntries().find(isCfSite) || null;
+  const cfKeyToday = () => K_CFPREFIX + kstDate();
+  const cfVisitedToday = () => store.get(cfKeyToday(), false) === true;
+  function pruneCfVisited() {
+    try {
+      const cut = kstDate(new Date(Date.now() - 7 * 864e5));
+      const drop = [];
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k || !k.startsWith(K_CFPREFIX)) continue;
+        const d = k.slice(K_CFPREFIX.length);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(d) || d < cut) drop.push(k);
+      }
+      for (const k of drop) localStorage.removeItem(k);
+    } catch {}
+  }
   function stamp(n, badge) {
     if (n === null) return h("span", { class: "stamp open" }, badge || "상시");
     if (n < 0) return h("span", { class: "stamp" }, "마감");
@@ -590,6 +682,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
       if (state.quick === "due" && !isDue1(it)) return false; // 퀵 바의 '오늘·D-1만 보기'
       if (state.cat !== "all" && catOf(it) !== state.cat) return false;
       if (state.onlyStar && !state.star.has(it.id)) return false;
+      if (state.focusSite && String(it.source || "").trim() !== state.focusSite) return false;
       if (q && !`${it.title} ${it.source} ${(it.tags || []).join(" ")}`.toLowerCase().includes(q)) return false;
       return true;
     });
@@ -970,37 +1063,139 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   // ─── 정기 무료 사이트 디렉터리: 매일·매주·매월 정기적으로 무료를 뿌리는 곳 + 상시 무료 페이지 ───
   // items.json 에 kind="site"·cadence 로 표시된 항목을 한 줄씩 모아 그려요. (피드 카드와 따로)
   const K_REGOPEN = "fih.regOpen";
-  let regOpen = (() => {
-    const saved = store.get(K_REGOPEN, null);
-    if (typeof saved === "boolean") return saved;
-    return !window.matchMedia || window.matchMedia("(min-width: 700px)").matches; // 모바일은 접혀서 시작
-  })();
+  const regSaved = store.get(K_REGOPEN, null);
+  let regUserSet = typeof regSaved === "boolean"; // 사용자가 접기·펼치기를 직접 누른 적이 있는지
+  let regAutoOpened = false; // 오늘 파브리카 미확인이라 자동으로 펼쳐 보여준 경우 → 확인 직후 갑자기 접히지 않게 이번 화면에서는 펼쳐 유지
+  let regOpen = regUserSet ? regSaved
+    : (!window.matchMedia || window.matchMedia("(min-width: 700px)").matches); // 모바일은 접혀서 시작(단, 오늘 파브리카 미확인이면 펼쳐서 보여줘요)
+
+  // 2026-12-19 사용자 요청: Creative Fabrica Daily Gifts는 하루 1번 가장 먼저 확인 — 열면 오늘 날짜 확인 완료로 기록
+  function markCfVisited() {
+    store.set(cfKeyToday(), true);
+    pruneCfVisited();
+    render();
+  }
+  function openCfSite(url) {
+    let w = null;
+    try { w = window.open(url || CF_URL_FALLBACK, "_blank"); if (w) { try { w.opener = null; } catch {} } } catch {}
+    if (!w) { toast("브라우저가 새 탭을 막았어요. 주소창의 팝업 차단을 허용한 뒤 다시 눌러 주세요.", { bad: true }); return; }
+    markCfVisited();
+    toast("🎁 오늘의 Creative Fabrica 데일리 기프트 확인 완료!");
+  }
+  // 빛나는 사이트 카드(NEW)를 누르면 아래 새 항목 카드로 스크롤하고 그 사이트만 보이게 필터링해요
+  function focusNewSite(source) {
+    state.focusSite = state.focusSite === source ? null : source;
+    if (state.focusSite) {
+      if (state.tab === "archive") state.tab = "todo";
+      state.cat = "all"; state.quick = null; state.onlyStar = false; state.q = "";
+      $("#q").value = ""; $("#onlyStar").checked = false;
+      state.pick.clear();
+    }
+    render();
+    if (!state.focusSite) return;
+    requestAnimationFrame(() => {
+      const el = document.querySelector('#newsec .newsite[data-source="' + CSS.escape(source) + '"]') || $("#newsec") || $("#list");
+      if (!el) return;
+      try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { el.scrollIntoView(); }
+      if (el.classList.contains("newsite")) { el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1700); }
+    });
+  }
+  function renderFocusBar() {
+    const bar = $("#focusbar");
+    if (!bar) return;
+    const s = state.focusSite;
+    if (!s) { bar.hidden = true; bar.replaceChildren(); return; }
+    bar.hidden = false;
+    bar.replaceChildren(
+      h("span", { class: "fbtxt" }, "🔎 ", h("b", {}, siteName({ source: s })), " 사이트만 보고 있어요"),
+      h("button", { class: "fbbtn", type: "button", onclick: () => { state.focusSite = null; render(); } }, "전체 보기 ✕"));
+  }
+  // 아래 카드 영역 맨 위: 오늘 아직 안 열었으면 파브리카 데일리 기프트를 가장 먼저 빛나게, 열었으면 확인 완료 표시
+  function cfDayBanner() {
+    const cf = cfSite();
+    const url = safeUrl(cf && cf.url) || CF_URL_FALLBACK;
+    if (cfVisitedToday()) {
+      return h("section", { class: "group cfday done", id: "cfday", "aria-label": "오늘의 Creative Fabrica 데일리 기프트" },
+        h("p", { class: "cfday-done" }, "✅ 오늘의 Creative Fabrica 데일리 기프트 확인 완료 · 내일 다시 맨 먼저 알려드릴게요"));
+    }
+    return h("section", { class: "group cfday due", id: "cfday", "aria-label": "오늘의 Creative Fabrica 데일리 기프트" },
+      h("div", { class: "cfday-box" },
+        h("div", { class: "cfday-txt" },
+          h("h2", {}, "🎁 오늘의 Creative Fabrica 데일리 기프트"),
+          h("p", {}, "하루 1번, 가장 먼저 확인하는 정기 무료예요 · 매일 15:00에 폰트·그래픽·크래프트 3종이 새로 바뀌어요")),
+        h("a", { class: "cfday-btn", href: url, target: "_blank", rel: "noopener noreferrer",
+          onclick: (e) => { e.preventDefault(); openCfSite(url); } }, "🎁 지금 확인하기 ↗")));
+  }
+  // 아래 카드 영역: 최근 48시간 안에 새로 올라온 정기 무료를 에픽게임즈 섹션처럼 사이트별 카드로 바로 보여줘요
+  function newSection(newList) {
+    const bySrc = new Map();
+    for (const it of newList) {
+      const k = String(it.source || "").trim() || "기타";
+      if (!bySrc.has(k)) bySrc.set(k, []);
+      bySrc.get(k).push(it);
+    }
+    const groups = [...bySrc.entries()].sort((a, b) => addedAtOf(b[1][0]) - addedAtOf(a[1][0]) || String(a[0]).localeCompare(String(b[0]), "ko"));
+    return h("section", { class: "group newsec", id: "newsec", "aria-label": "새로 올라온 정기 무료" },
+      h("h2", {}, "✨ 새로 올라온 정기 무료", h("span", { class: "count" }, newList.length + "건 · " + groups.length + "곳")),
+      h("p", { class: "newhelp" }, "최근 48시간 안에 정기 무료 사이트에 새로 올라온 미확인 항목이에요. 사이트별 카드로 바로 떠요."),
+      ...groups.map(([src, g]) => h("div", { class: "newsite", "data-source": src },
+        h("div", { class: "newsite-h" },
+          h("h3", {}, siteName({ source: src }), h("span", { class: "newpill" }, "✨ NEW " + g.length + "건")),
+          gacts(g, siteName({ source: src }))),
+        h("ul", { class: "gallery" + (LIST_ONE_SOURCES.includes(src) ? " list-one" : "") }, g.map(card)))));
+  }
   function renderRegular() {
     const box = $("#regular");
     const q = state.q.trim().toLowerCase();
     const all = siteEntries();
     const list = all.filter((it) => !q || `${it.title} ${it.source} ${it.cadence || ""} ${(it.tags || []).join(" ")} ${it.summary || ""}`.toLowerCase().includes(q));
+    const freshMap = newItemsBySource();
+    const cf = cfSite();
+    const cfDue = !!cf && !cfVisitedToday();
+    const freshCount = (it) => (freshMap[String(it.source || "").trim()] || []).length;
     const rank = (it) => { const i = CADENCE_ORDER.indexOf(it.cadence || "상시"); return i < 0 ? 9 : i; };
-    list.sort((a, b) => rank(a) - rank(b) || String(a.source).localeCompare(String(b.source), "ko"));
+    // 순서: (1) 오늘 미확인 파브리카가 맨 앞 1순위 → (2) 새 항목이 올라온 사이트 → (3) 배지 주기 → (4) 이름
+    list.sort((a, b) => ((cfDue && b === cf) ? 1 : 0) - ((cfDue && a === cf) ? 1 : 0)
+      || ((freshCount(b) > 0) ? 1 : 0) - ((freshCount(a) > 0) ? 1 : 0)
+      || rank(a) - rank(b) || String(a.source).localeCompare(String(b.source), "ko"));
     box.hidden = !list.length;
-    box.classList.toggle("collapsed", !regOpen);
+    if (cfDue && !regUserSet) regAutoOpened = true; // 오늘 파브리카를 아직 안 열었으면 모바일에서도 펼쳐서 보여줘요
+    const open = regOpen || (cfDue && !regUserSet) || (regAutoOpened && !regUserSet);
+    box.classList.toggle("collapsed", !open);
     const tog = $("#regToggle");
-    if (tog) { tog.setAttribute("aria-expanded", String(regOpen)); tog.textContent = regOpen ? "접기" : "펼치기"; }
+    if (tog) { tog.setAttribute("aria-expanded", String(open)); tog.textContent = open ? "접기" : "펼치기"; }
     if (!list.length) { $("#reglist").replaceChildren(); $("#regcount").textContent = ""; return; }
     const counts = {};
     for (const it of list) counts[it.cadence || "상시"] = (counts[it.cadence || "상시"] || 0) + 1;
-    $("#regcount").textContent = list.length + "곳 · " + CADENCE_ORDER.filter((c) => counts[c]).map((c) => c + " " + counts[c]).join(" · ");
+    const freshSites = list.filter((it) => freshCount(it) > 0).length;
+    $("#regcount").textContent = list.length + "곳 · " + CADENCE_ORDER.filter((c) => counts[c]).map((c) => c + " " + counts[c]).join(" · ")
+      + (freshSites ? " · ✨ 새 항목 " + freshSites + "곳" : "")
+      + (cfDue ? " · 🎁 파브리카 먼저" : "");
     $("#reglist").replaceChildren(...list.map((it) => {
       const url = safeUrl(it.url);
       const cad = it.cadence || "상시";
       const img = safeUrl(it.image);
-      return h("li", { class: "regrow" },
+      const fresh = freshCount(it);
+      const isCf = it === cf;
+      const cfNow = isCf && cfDue;      // 오늘 아직 확인 전 → 맨 앞에서 빛나며 1순위 유도
+      const cfDoneRow = isCf && !cfDue; // 오늘 확인 완료 → ✅ 표시
+      const cls = "regrow" + (fresh ? " is-new" : "") + (cfNow ? " cf-first" : "") + (cfDoneRow ? " cf-done" : "");
+      const li = h("li", { class: cls, "data-source": it.source },
         img ? h("img", { class: "rthumb", src: img, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer",
           onerror: (e) => e.currentTarget.remove() }) : null,
         h("span", { class: "cad" + (cad === "상시" ? " alltime" : "") }, cad),
-        url ? h("a", { class: "rt", href: url, target: "_blank", rel: "noopener noreferrer", title: it.title }, it.title)
+        url ? h("a", { class: "rt", href: url, target: "_blank", rel: "noopener noreferrer", title: it.title,
+                onclick: cfNow ? (e) => { e.preventDefault(); openCfSite(url); } : null }, it.title)
             : h("span", { class: "rt" }, it.title),
+        cfDoneRow ? h("span", { class: "cfok", title: "오늘 Creative Fabrica Daily Gifts를 확인했어요" }, "✅ 오늘 확인 완료") : null,
+        fresh ? h("button", { class: "rnew", type: "button", "aria-label": it.title + " 새 항목 " + fresh + "건 아래에서 보기",
+          title: "아래 새 항목 카드로 이동", onclick: (e) => { e.stopPropagation(); focusNewSite(it.source); } }, "✨ NEW " + fresh + "건 ↓") : null,
+        cfNow ? h("span", { class: "cflead" },
+          h("span", { class: "cflead-t" }, "🎁 오늘의 데일리 기프트 · 하루 1번 먼저 확인"),
+          h("button", { class: "cfgo", type: "button", onclick: (e) => { e.stopPropagation(); openCfSite(url); } }, "지금 열기 ↗")) : null,
         it.summary ? h("span", { class: "rdesc", title: it.summary }, it.summary) : null);
+      if (cfNow) li.addEventListener("click", (e) => { if (e.target.closest("a,button")) return; openCfSite(url); });
+      return li;
     }));
   }
 
@@ -1009,27 +1204,40 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     const list = visible().sort(cmp);
     const main = $("#list");
     main.replaceChildren();
-    if (!list.length) {
-      const empty = state.tab === "todo" ? ["미확인 항목이 없어요", "모두 확인했어요. 새 항목이 올라오면 여기에 쌓여요."]
-        : state.tab === "archive" ? ["아직 아카이브가 비어 있어요", "확인함을 누른 항목이 이 탭에 모여요."]
-        : ["조건에 맞는 항목이 없어요", "검색어나 카테고리를 바꿔보세요."];
-      main.append(h("p", { class: "empty" }, h("b", {}, empty[0]), empty[1]));
+    // 아래 카드 영역 맨 위: Creative Fabrica 데일리 기프트 하루 1회 안내 (아카이브 탭에서는 빼요)
+    if (state.tab !== "archive") main.append(cfDayBanner());
+    // 새로 올라온 정기 무료(미확인)는 에픽게임즈처럼 사이트별 카드 섹션으로 맨 먼저 띄우고, 아래 목록에서는 빼서 중복을 막아요
+    const newList = state.tab === "archive" ? [] : list.filter((it) => isNewItem(it) && !state.done.has(it.id));
+    const newIds = new Set(newList.map((i) => i.id));
+    if (newList.length) main.append(newSection(newList));
+    const rest = list.filter((i) => !newIds.has(i.id));
+    if (!rest.length) {
+      if (!newList.length) {
+        const empty = state.tab === "todo" ? ["미확인 항목이 없어요", "모두 확인했어요. 새 항목이 올라오면 여기에 쌓여요."]
+          : state.tab === "archive" ? ["아직 아카이브가 비어 있어요", "확인함을 누른 항목이 이 탭에 모여요."]
+          : ["조건에 맞는 항목이 없어요", "검색어나 카테고리를 바꿔보세요."];
+        main.append(h("p", { class: "empty" }, h("b", {}, empty[0]), empty[1]));
+      }
     } else if (state.sort === "site") {
-      renderSites(list);
+      renderSites(rest);
     } else {
-      renderFlat(list);
+      renderFlat(rest);
     }
 
     const items = active(); // 탭 숫자·상단 문구도 마감 지난 항목을 빼고 세요
     const todo = items.filter((i) => !state.done.has(i.id)).length;
+    const freshN = items.filter((i) => !state.done.has(i.id) && isNewItem(i)).length;
     $("#n-todo").textContent = todo;
     $("#n-arch").textContent = items.length - todo;
     $("#n-all").textContent = items.length;
     for (const b of document.querySelectorAll(".seg")) b.setAttribute("aria-pressed", String(b.dataset.tab === state.tab));
 
     const when = state.updated ? new Date(state.updated).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" }) : "-";
-    $("#meta").textContent = `마지막 수집 ${when} · 정기 사이트 ${siteEntries().length}곳 · 지금 풀린 무료 ${items.length}건 (미확인 ${todo} · 아카이브 ${items.length - todo})`;
+    $("#meta").textContent = `마지막 수집 ${when} · 정기 사이트 ${siteEntries().length}곳 · 지금 풀린 무료 ${items.length}건 (미확인 ${todo} · 아카이브 ${items.length - todo})`
+      + (freshN ? ` · ✨ 새 항목 ${freshN}건` : "")
+      + (cfVisitedToday() ? " · 🎁 파브리카 오늘 확인 완료" : " · 🎁 파브리카 먼저");
 
+    renderFocusBar();
     renderQuick();
     renderChips();
     updateBulk();
@@ -1127,6 +1335,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   const keepItem = (it) => !isBanned(it) && !expired(it);
 
   async function load() {
+    pruneCfVisited();
     let items = [], updated = null, ok = false;
     try {
       const r = await fetch("data/items.json", { cache: "no-store" });
@@ -1183,7 +1392,9 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   }
 
   $("#regToggle").addEventListener("click", () => {
-    regOpen = !regOpen;
+    const isOpen = !$("#regular").classList.contains("collapsed");
+    regUserSet = true;
+    regOpen = !isOpen;
     store.set(K_REGOPEN, regOpen);
     renderRegular();
   });

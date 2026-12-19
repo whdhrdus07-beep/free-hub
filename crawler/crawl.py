@@ -790,6 +790,9 @@ def merge(old, fresh, t):
             continue
         prev = old.get(id_, {})
         it["first_seen"] = prev.get("first_seen", t)
+        # 2026-12-19: 화니의 허브가 최근 48시간 안에 새로 올라온 항목(카드 빛남·NEW)을 판별할 수 있게
+        # 새 항목이 처음 들어온 시각을 addedAt 으로도 남겨요. 이미 있던 항목은 원래 addedAt(없으면 first_seen)을 지켜요.
+        it["addedAt"] = prev.get("addedAt") or prev.get("first_seen") or t
         it["last_seen"] = t
         it["notified"] = prev.get("notified", False)
         old[id_] = {**prev, **it}
@@ -797,6 +800,8 @@ def merge(old, fresh, t):
     for it in old.values():
         if is_banned(it):
             continue  # 거르는 출처로 정한 항목은 예전 목록에 남아 있어도 걷어내요
+        if not it.get("addedAt") and it.get("first_seen"):
+            it["addedAt"] = it["first_seen"]  # 예전 데이터에도 addedAt 을 채워 둬요
         # 2026-12-17: 게임파워 큐레이션 규칙(에픽 제외·잡화 제외·장르 위주)에 안 맞는 예전 항목도 걷어내요.
         if str(it.get("source", "")).strip() == "GamePower":
             keep_ok, _, _ = gp_verdict(it.get("title", ""), " ".join(it.get("tags") or []),
