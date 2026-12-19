@@ -1,6 +1,703 @@
 {
- "updated": "2026-12-19T09:30:00+09:00",
+ "updated": "2026-12-19T12:44:32.037473+09:00",
  "items": [
+  {
+   "id": "bc264f819b0f",
+   "category": "game",
+   "title": "Strange Antiquities",
+   "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
+   "source": "Epic Games",
+   "deadline": "2026-12-11T01:00:00+09:00",
+   "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to",
+   "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-04T04:17:52.301576+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "2b4b12177b6d",
+   "category": "design",
+   "title": "Christy - Winter Font",
+   "url": "https://fontbundles.net/free-font-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-12T00:00:00+09:00",
+   "summary": "겨울 무드 스크립트 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/1-78927f4a106446368ff035a0c0b9af93c3e7ddd0b595160bc7224c90ad7f7b02.jpg",
+   "tags": [
+    "이번 주 무료",
+    "폰트"
+   ],
+   "first_seen": "2026-12-05T18:25:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "248e65e012bd",
+   "category": "game",
+   "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+   "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+   "source": "GamePower",
+   "deadline": "2026-12-12T08:59:00+09:00",
+   "summary": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+   "image": "https://www.gamerpower.com/offers/1/61b24798b4c85.jpg",
+   "tags": [
+    "액션",
+    "아케이드",
+    "PC",
+    "Steam",
+    "정가 $14.99"
+   ],
+   "first_seen": "2026-12-10T11:19:33.130099+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "5f2c7ce17f7f",
+   "category": "design",
+   "title": "Pro Authentication – Secure User Auth API",
+   "url": "https://www.codester.com/items/59105/pro-authentication-secure-user-auth-api",
+   "source": "Codester",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/059/59105/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-07T08:52:41.231312+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "9947aa2a98b7",
+   "category": "design",
+   "title": "Gas Delivery Boy – WordPress Plugin",
+   "url": "https://www.codester.com/items/58495/gas-delivery-boy-wordpress-plugin",
+   "source": "Codester",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/058/58495/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-07T08:52:41.231312+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "34c313fa1e6c",
+   "category": "design",
+   "title": "Email Follow-up Automation - Sales Sequences",
+   "url": "https://www.codester.com/items/58423/email-follow-up-automation-sales-sequences",
+   "source": "Codester",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/058/58423/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-07T08:52:41.231312+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "287a4793d02b",
+   "category": "design",
+   "title": "SheetMate – Excel Automation Tool Python",
+   "url": "https://www.codester.com/items/57601/sheetmate-excel-automation-tool-python",
+   "source": "Codester",
+   "deadline": "2026-12-14T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/057/57601/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-07T08:52:41.231312+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "c4d1ac71e09c",
+   "category": "design",
+   "title": "Eyesome - Modern Font Duo (Only Fonts)",
+   "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "이번 주 Free Goods(12/8 교체). 모던 세리프·스크립트 폰트 듀오. Creative Market 무료 계정, 개인용 라이선스.",
+   "image": "https://tint.creativemarket.com/mwT8JKKPwDTBQJJnGD4LTLFMtwwTwKo8mIgant6IDkE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzUvNC1vLnBuZw?1651480708",
+   "tags": [
+    "무료",
+    "주간무료"
+   ],
+   "first_seen": "2026-12-08T18:55:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "7c301a6f90ee",
+   "category": "design",
+   "title": "Workbook Creator CANVA (creathrivestudio)",
+   "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "이번 주 Free Goods(12/8 교체). Canva용 워크북 제작 템플릿. Creative Market 무료 계정, 개인용 라이선스.",
+   "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
+   "tags": [
+    "무료",
+    "주간무료"
+   ],
+   "first_seen": "2026-12-08T18:55:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "fcc041b4ae8f",
+   "category": "design",
+   "title": "Après-Ski Clipart (Teresa Art Store)",
+   "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "이번 주 Free Goods(12/8 교체). 겨울 스키장 테마 클립아트. Creative Market 무료 계정, 개인용 라이선스.",
+   "image": "https://tint.creativemarket.com/M2tnsG5sVwDxQ_zJEQ-RUz7Rt-DPzcLQr31_KW9Gce4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjYvcHJldmlld18wMS1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
+   "tags": [
+    "무료",
+    "주간무료"
+   ],
+   "first_seen": "2026-12-08T18:55:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "7cd7dfa63c4e",
+   "category": "design",
+   "title": "Retro Groovy Merry Christmas (semenova.sense)",
+   "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
+   "source": "Creative Market",
+   "deadline": "2026-12-15T14:59:59+09:00",
+   "summary": "이번 주 Free Goods(12/8 교체). 레트로 그루비 스타일 크리스마스 그래픽. Creative Market 무료 계정, 개인용 라이선스.",
+   "image": "https://tint.creativemarket.com/hgVOSi-N5LdkGr5cCsNWhr7NUQOrmsz6BIO9A2se1VE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjUvNTE2NTIvNTE2NTI4NDQvcHJlc2VudC0wMS1vLnBuZyMxNzI3MTU1NjI5?1727155629",
+   "tags": [
+    "무료",
+    "주간무료"
+   ],
+   "first_seen": "2026-12-08T18:55:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "2354807ba437",
+   "category": "3d",
+   "title": "Toy Maker's Workshop Environment",
+   "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "summary": "Switchboard Studios · 3D 모델",
+   "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/b3f7ed36-0e62-4c30-a2f1-e926c1ad50ae.jpg",
+   "tags": [
+    "기간한정 무료",
+    "3D 모델",
+    "원래 $11.99"
+   ],
+   "first_seen": "2026-12-07T13:51:22.079475+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "f5b8e6f0ada8",
+   "category": "3d",
+   "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
+   "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "summary": "BitProtectStudio · 툴·플러그인",
+   "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/8ce26935-bc18-4cfa-b6ab-64419723ed46.jpg",
+   "tags": [
+    "기간한정 무료",
+    "툴·플러그인",
+    "원래 $21.24"
+   ],
+   "first_seen": "2026-12-07T13:51:22.079475+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "836ff2225ee5",
+   "category": "3d",
+   "title": "Modular Subway Tunnels",
+   "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "summary": "Abandoned World · 3D 모델",
+   "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/98930884-0aed-485f-99e3-974a34ee57a1.jpg",
+   "tags": [
+    "기간한정 무료",
+    "3D 모델",
+    "원래 $17.99"
+   ],
+   "first_seen": "2026-12-07T13:51:22.079475+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "6511028643b0",
+   "category": "game",
+   "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+   "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-16T08:59:00+09:00",
+   "summary": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+   "image": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
+   "tags": [
+    "아케이드",
+    "PC",
+    "Steam",
+    "정가 $6.99"
+   ],
+   "first_seen": "2026-12-15T22:40:58.953465+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "a97e6a11c64f",
+   "category": "3d",
+   "title": "농구공 (Cheonjun Outline · 클립스튜디오)",
+   "url": "https://cheonjun.com/products/cheonjun-store-100",
+   "source": "천준스토어",
+   "deadline": "2026-12-16T17:15:00+09:00",
+   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
+   "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
+   "tags": [
+    "클립스튜디오",
+    "3D 소품",
+    "무료→유료 전환"
+   ],
+   "first_seen": "2026-12-09T19:45:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "a92699e3c193",
+   "category": "3d",
+   "title": "축구공 (Cheonjun Outline · 클립스튜디오)",
+   "url": "https://cheonjun.com/products/cheonjun-store-99",
+   "source": "천준스토어",
+   "deadline": "2026-12-16T17:15:00+09:00",
+   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
+   "image": "https://cheonjun.com/api/product-images/4dea3ee3-6351-40d9-a76e-89a5173dca4a-image.jpg",
+   "tags": [
+    "클립스튜디오",
+    "3D 소품",
+    "무료→유료 전환"
+   ],
+   "first_seen": "2026-12-09T19:45:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "d6b5981c9f1f",
+   "category": "3d",
+   "title": "야구공·야구배트 (Cheonjun Outline · 클립스튜디오)",
+   "url": "https://cheonjun.com/products/cheonjun-store-98",
+   "source": "천준스토어",
+   "deadline": "2026-12-16T17:15:00+09:00",
+   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
+   "image": "https://cheonjun.com/api/product-images/9402cb9c-59a2-49a1-8467-4fb442cf8caa-image.jpg",
+   "tags": [
+    "클립스튜디오",
+    "3D 소품",
+    "무료→유료 전환"
+   ],
+   "first_seen": "2026-12-09T19:45:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "f78acb31a2c3",
+   "category": "game",
+   "title": "Skull and Bones Deluxe Edition",
+   "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
+   "source": "Epic Games",
+   "deadline": "2026-12-18T01:00:00+09:00",
+   "summary": "Skull and Bones Deluxe Edition",
+   "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "39696e1e5ede",
+   "category": "design",
+   "title": "The Christmas Joy Plus Bundle - Pack of 25 Exciting Designs",
+   "url": "https://designbundles.net/free-design-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "summary": "이번 주 무료 디자인(12/12 교체) — 크리스마스 디자인 25종 묶음, SVG. 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
+   "tags": [
+    "이번 주 무료",
+    "SVG",
+    "크리스마스"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "421385e81f8c",
+   "category": "design",
+   "title": "Elfie - Free Font Of The Week",
+   "url": "https://fontbundles.net/free-font-of-the-week",
+   "source": "디자인번들",
+   "deadline": "2026-12-19T00:00:00+09:00",
+   "summary": "이번 주 무료 폰트(12/12 교체) — 엘프 감성 장식 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
+   "image": "https://i.fbcd.co/products/resized/resized-750-500/95df11aa1466d4369831d8f4dc141c4f735989833fcc1ebdca821c075930775c.jpg",
+   "tags": [
+    "이번 주 무료",
+    "폰트",
+    "크리스마스"
+   ],
+   "first_seen": "2026-12-12T18:30:00+09:00",
+   "last_seen": "2026-12-18T18:50:00+09:00",
+   "notified": false
+  },
+  {
+   "id": "33365d700077",
+   "category": "game",
+   "title": "My Time at Sandrock",
+   "url": "https://store.epicgames.com/ko/p/my-time-at-sandrock",
+   "source": "Epic Games",
+   "deadline": "2026-12-19T01:00:00+09:00",
+   "summary": "My Time at Sandrock",
+   "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-18T06:45:11.171279+09:00",
+   "last_seen": "2026-12-18T20:56:28.684701+09:00",
+   "notified": false
+  },
+  {
+   "id": "efbd00bd2771",
+   "category": "game",
+   "title": "PlateUp!",
+   "url": "https://store.epicgames.com/ko/p/plateup-a99631",
+   "source": "Epic Games",
+   "deadline": "2026-12-20T01:00:00+09:00",
+   "summary": "PlateUp!",
+   "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-19T02:24:53.238936+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "4ccb82a72485",
+   "category": "game",
+   "title": "Breathedge (Steam) Key Giveaway",
+   "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-20T08:59:00+09:00",
+   "summary": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot ",
+   "image": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
+   "tags": [
+    "공포",
+    "PC",
+    "Steam",
+    "정가 $24.99"
+   ],
+   "first_seen": "2026-12-19T02:24:53.238936+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "a9bcc2b71d3b",
+   "category": "design",
+   "title": "400 Standard User Interface Icons",
+   "url": "https://www.codester.com/items/51496/400-standard-user-interface-icons",
+   "source": "Codester",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/051/51496/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-14T21:15:56.955712+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "d2ba1c79c297",
+   "category": "design",
+   "title": "Restaurant Signboard Mockup PSD",
+   "url": "https://www.codester.com/items/48648/restaurant-signboard-mockup-psd",
+   "source": "Codester",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/048/48648/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-14T21:15:56.955712+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "15ffa232c9ca",
+   "category": "design",
+   "title": "White Frame And Laptop on Warm Interior - Mockup",
+   "url": "https://www.codester.com/items/47859/white-frame-and-laptop-on-warm-interior-mockup",
+   "source": "Codester",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/047/47859/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-14T21:15:56.955712+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "94ef73c84484",
+   "category": "design",
+   "title": "500 Mobile App Vector icons",
+   "url": "https://www.codester.com/items/40442/500-mobile-app-vector-icons",
+   "source": "Codester",
+   "deadline": "2026-12-21T00:00:00+09:00",
+   "summary": "",
+   "image": "https://www.codester.com/static/uploads/items/000/040/40442/preview-small.jpg",
+   "tags": [
+    "무료"
+   ],
+   "first_seen": "2026-12-14T21:15:56.955712+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "b8d1ff71b968",
+   "category": "game",
+   "title": "MOLOKAUST (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-21T08:59:00+09:00",
+   "summary": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+   "image": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
+   "tags": [
+    "공포",
+    "PC",
+    "Itch.io",
+    "정가 $10.00"
+   ],
+   "first_seen": "2026-12-17T05:44:52.599814+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "40ba88a75547",
+   "category": "game",
+   "title": "Vampire Party (Steam) Giveaway",
+   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-21T08:59:00+09:00",
+   "summary": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from ponc",
+   "image": "https://www.gamerpower.com/offers/1/6b256a77eb1bf.jpg",
+   "tags": [
+    "아케이드",
+    "PC",
+    "Steam",
+    "정가 $1.99"
+   ],
+   "first_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "e468b8a98975",
+   "url": "https://creativemarket.com/ThaismotaCreativeCo/291940100-Watercolor-Christmas-Botanicals",
+   "title": "Watercolor Christmas Botanicals",
+   "source": "Creative Market",
+   "category": "design",
+   "deadline": "2026-12-22T14:59:59+09:00",
+   "summary": "",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "image": "https://tint.creativemarket.com/a_jztgHMIGciM009JVpSq3Bxct7q11LIFBwYBPCF-ok/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjYvNTQ2NjUvNTQ2NjU3NjAvNS1vLnBuZyMxNzYyNjQ5MjY1?1762649265",
+   "first_seen": "2026-12-15T18:40:00+09:00",
+   "last_seen": "2026-12-19T02:24:53.238936+09:00",
+   "notified": false
+  },
+  {
+   "id": "6df969b94e6c",
+   "url": "https://creativemarket.com/LorenSchmidtStudio/5336069-Carter-An-All-Caps-Serif-Font",
+   "title": "Carter - An All Caps Serif Font",
+   "source": "Creative Market",
+   "category": "design",
+   "deadline": "2026-12-22T14:59:59+09:00",
+   "summary": "",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "image": "https://tint.creativemarket.com/GbJRqTCB4BkSEpRHpFnT_IG6f_WjzUlK8WXyHouLMQQ/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzExMDkvMTEwOTAvMTEwOTAyOTAvY3JlYXRpdmUtbWFya2V0LWxpc3RpbmdzLTMuMjgtby5wbmc?1633458834",
+   "first_seen": "2026-12-15T18:40:00+09:00",
+   "last_seen": "2026-12-19T02:24:53.238936+09:00",
+   "notified": false
+  },
+  {
+   "id": "2281c1f4f3c9",
+   "url": "https://creativemarket.com/Mahesans.Co/291930089-Sherlock-%E2%80%93-Elegant-Classic-Serif",
+   "title": "Sherlock – Elegant Classic Serif",
+   "source": "Creative Market",
+   "category": "design",
+   "deadline": "2026-12-22T14:59:59+09:00",
+   "summary": "",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "image": "https://tint.creativemarket.com/CaX_urbV2R8reYxUnkS9MNu18sS2EDXopM7QwiGjvHs/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjMvNTQ2MzIvNTQ2MzI3ODQvMS1vLmpwZyMxNzYyMTc4NTA3?1762178507",
+   "first_seen": "2026-12-15T18:40:00+09:00",
+   "last_seen": "2026-12-19T02:24:53.238936+09:00",
+   "notified": false
+  },
+  {
+   "id": "383624f0c6f0",
+   "url": "https://creativemarket.com/J.Studio/42226670-Glass-Displacer-for-Photoshop",
+   "title": "Glass Displacer for Photoshop",
+   "source": "Creative Market",
+   "category": "design",
+   "deadline": "2026-12-22T14:59:59+09:00",
+   "summary": "",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "image": "https://tint.creativemarket.com/am-UdpwApJMd4sRWqj9mzHOACtw_mQR5npDWkeHrm58/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzQ4OTAvNDg5MDUvNDg5MDUwMTUvMS1vLmpwZw?1694524121",
+   "first_seen": "2026-12-15T18:40:00+09:00",
+   "last_seen": "2026-12-19T02:24:53.238936+09:00",
+   "notified": false
+  },
+  {
+   "id": "72329f2aee7f",
+   "category": "game",
+   "title": "TTPK (Stove) Giveaway",
+   "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+   "source": "GamePower",
+   "deadline": "2026-12-23T08:59:00+09:00",
+   "summary": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+   "image": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
+   "tags": [
+    "스토브",
+    "도트",
+    "액션",
+    "PC",
+    "정가 $2.99"
+   ],
+   "first_seen": "2026-12-11T06:55:43.302743+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "cac283a464ac",
+   "category": "3d",
+   "title": "Inspection System Pro by Moonville",
+   "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "summary": "Moonville Entertainment · game-system",
+   "image": "https://media.fab.com/image_previews/gallery_images/b5b38a1e-ab77-461c-8699-dc6dcd470e10/433ebab0-acd2-4a4a-a985-5796f3629b54.jpg",
+   "tags": [
+    "기간한정 무료",
+    "game-system",
+    "원래 $19.99"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "8cdf1207a769",
+   "category": "3d",
+   "title": "Frostscape",
+   "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "summary": "CropCraft Studios · 3D 모델",
+   "image": "https://media.fab.com/image_previews/gallery_images/30422cd7-ce88-424d-975c-5f33ad3eb0e0/7a476adb-47d6-4d3c-ab57-da1d14494f97.jpg",
+   "tags": [
+    "기간한정 무료",
+    "3D 모델",
+    "원래 $17.49"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "9837d4b5f255",
+   "category": "3d",
+   "title": "VLGS 2D Sidescroller Framework",
+   "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
+   "source": "Fab (Epic Games)",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "summary": "Vanlife Game Studio · 게임 템플릿",
+   "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/6c7b5952-c135-4bad-84aa-5c38d374d89f.jpg",
+   "tags": [
+    "기간한정 무료",
+    "게임 템플릿",
+    "원래 $9.99"
+   ],
+   "first_seen": "2026-12-16T17:21:13.180826+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "3421be950fbc",
+   "category": "game",
+   "title": "Rulebound (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+   "source": "GamePower",
+   "deadline": "2027-01-01T08:59:00+09:00",
+   "summary": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+   "image": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
+   "tags": [
+    "공포",
+    "PC",
+    "Itch.io",
+    "정가 $6.99"
+   ],
+   "first_seen": "2026-11-28T10:01:39.183151+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
+  {
+   "id": "2f5a50d3148f",
+   "category": "game",
+   "title": "Will Glow the Wisp (itchio) Giveaway",
+   "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+   "source": "GamePower",
+   "deadline": "2027-01-06T08:59:59+09:00",
+   "summary": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+   "image": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
+   "tags": [
+    "플랫포머",
+    "PC",
+    "Itch.io",
+    "정가 $2.99"
+   ],
+   "first_seen": "2026-12-12T18:08:38.574600+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
+   "notified": false
+  },
   {
    "id": "fa9d39986abb",
    "category": "photo",
@@ -836,725 +1533,6 @@
    "pinned": true
   },
   {
-   "id": "76175ba11d7b",
-   "kind": "site",
-   "category": "game",
-   "title": "GamePower — 무료 게임 배포 모음",
-   "url": "https://www.gamerpower.com/",
-   "source": "GamePower",
-   "deadline": null,
-   "summary": "스팀·에픽·인디갈라 등 한정 무료 게임 키·배포 실시간 모음",
-   "image": "",
-   "tags": [
-    "상시",
-    "게임",
-    "무료 키"
-   ],
-   "cadence": "상시",
-   "badge": "상시",
-   "first_seen": "2026-12-19T09:30:00+09:00",
-   "last_seen": "2026-12-19T09:30:00+09:00",
-   "notified": false,
-   "pinned": true
-  },
-  {
-   "id": "bc264f819b0f",
-   "category": "game",
-   "title": "Strange Antiquities",
-   "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
-   "source": "Epic Games",
-   "deadline": "2026-12-11T01:00:00+09:00",
-   "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to",
-   "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-04T04:17:52.301576+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2b4b12177b6d",
-   "category": "design",
-   "title": "Christy - Winter Font",
-   "url": "https://fontbundles.net/free-font-of-the-week",
-   "source": "디자인번들",
-   "deadline": "2026-12-12T00:00:00+09:00",
-   "summary": "겨울 무드 스크립트 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/1-78927f4a106446368ff035a0c0b9af93c3e7ddd0b595160bc7224c90ad7f7b02.jpg",
-   "tags": [
-    "이번 주 무료",
-    "폰트"
-   ],
-   "first_seen": "2026-12-05T18:25:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "248e65e012bd",
-   "category": "game",
-   "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
-   "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-   "source": "GamePower",
-   "deadline": "2026-12-12T08:59:00+09:00",
-   "summary": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-   "image": "https://www.gamerpower.com/offers/1/61b24798b4c85.jpg",
-   "tags": [
-    "액션",
-    "아케이드",
-    "PC",
-    "Steam",
-    "정가 $14.99"
-   ],
-   "first_seen": "2026-12-10T11:19:33.130099+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "5f2c7ce17f7f",
-   "category": "design",
-   "title": "Pro Authentication – Secure User Auth API",
-   "url": "https://www.codester.com/items/59105/pro-authentication-secure-user-auth-api",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/059/59105/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "9947aa2a98b7",
-   "category": "design",
-   "title": "Gas Delivery Boy – WordPress Plugin",
-   "url": "https://www.codester.com/items/58495/gas-delivery-boy-wordpress-plugin",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58495/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "34c313fa1e6c",
-   "category": "design",
-   "title": "Email Follow-up Automation - Sales Sequences",
-   "url": "https://www.codester.com/items/58423/email-follow-up-automation-sales-sequences",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58423/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "287a4793d02b",
-   "category": "design",
-   "title": "SheetMate – Excel Automation Tool Python",
-   "url": "https://www.codester.com/items/57601/sheetmate-excel-automation-tool-python",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/057/57601/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "c4d1ac71e09c",
-   "category": "design",
-   "title": "Eyesome - Modern Font Duo (Only Fonts)",
-   "url": "https://creativemarket.com/OnlyFonts/7180641-Eyesome-Modern-Font-Duo",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). 모던 세리프·스크립트 폰트 듀오. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/mwT8JKKPwDTBQJJnGD4LTLFMtwwTwKo8mIgant6IDkE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzEyMzIvMTIzMjcvMTIzMjc1MzUvNC1vLnBuZw?1651480708",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "7c301a6f90ee",
-   "category": "design",
-   "title": "Workbook Creator CANVA (creathrivestudio)",
-   "url": "https://creativemarket.com/creathrivestudio/289322914-Workbook-Creator-CANVA",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). Canva용 워크북 제작 템플릿. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/bqggeS0V_cEqXnaixG3egYp5u4HFQLrA_ZuF2wdjE4c/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyMDIvNTIwMjYvNTIwMjY2ODkvc2NlbmUtMDItMi1vLmpwZyMxNzMxMDc5MjAz?1731079203",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "fcc041b4ae8f",
-   "category": "design",
-   "title": "Après-Ski Clipart (Teresa Art Store)",
-   "url": "https://creativemarket.com/TeresaProkhoryan/290849880-Apr%C3%A8s-Ski-Clipart",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). 겨울 스키장 테마 클립아트. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/M2tnsG5sVwDxQ_zJEQ-RUz7Rt-DPzcLQr31_KW9Gce4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUyNDEvNTI0MTQvNTI0MTQ3NjYvcHJldmlld18wMS1vLmpwZyMxNzM0OTQ3MDAz?1734947003",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "7cd7dfa63c4e",
-   "category": "design",
-   "title": "Retro Groovy Merry Christmas (semenova.sense)",
-   "url": "https://creativemarket.com/semenova.sense/285379006-Retro-Groovy-Merry-Christmas",
-   "source": "Creative Market",
-   "deadline": "2026-12-15T14:59:59+09:00",
-   "summary": "이번 주 Free Goods(12/8 교체). 레트로 그루비 스타일 크리스마스 그래픽. Creative Market 무료 계정, 개인용 라이선스.",
-   "image": "https://tint.creativemarket.com/hgVOSi-N5LdkGr5cCsNWhr7NUQOrmsz6BIO9A2se1VE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNjUvNTE2NTIvNTE2NTI4NDQvcHJlc2VudC0wMS1vLnBuZyMxNzI3MTU1NjI5?1727155629",
-   "tags": [
-    "무료",
-    "주간무료"
-   ],
-   "first_seen": "2026-12-08T18:55:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "2354807ba437",
-   "category": "3d",
-   "title": "Toy Maker's Workshop Environment",
-   "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "Switchboard Studios · 3D 모델",
-   "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/b3f7ed36-0e62-4c30-a2f1-e926c1ad50ae.jpg",
-   "tags": [
-    "기간한정 무료",
-    "3D 모델",
-    "원래 $11.99"
-   ],
-   "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f5b8e6f0ada8",
-   "category": "3d",
-   "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
-   "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "BitProtectStudio · 툴·플러그인",
-   "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/8ce26935-bc18-4cfa-b6ab-64419723ed46.jpg",
-   "tags": [
-    "기간한정 무료",
-    "툴·플러그인",
-    "원래 $21.24"
-   ],
-   "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "836ff2225ee5",
-   "category": "3d",
-   "title": "Modular Subway Tunnels",
-   "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "summary": "Abandoned World · 3D 모델",
-   "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/98930884-0aed-485f-99e3-974a34ee57a1.jpg",
-   "tags": [
-    "기간한정 무료",
-    "3D 모델",
-    "원래 $17.99"
-   ],
-   "first_seen": "2026-12-07T13:51:22.079475+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "6511028643b0",
-   "category": "game",
-   "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
-   "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-16T08:59:00+09:00",
-   "summary": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
-   "image": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
-   "tags": [
-    "아케이드",
-    "PC",
-    "Steam",
-    "정가 $6.99"
-   ],
-   "first_seen": "2026-12-15T22:40:58.953465+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "a97e6a11c64f",
-   "category": "3d",
-   "title": "농구공 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-100",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "a92699e3c193",
-   "category": "3d",
-   "title": "축구공 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-99",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/4dea3ee3-6351-40d9-a76e-89a5173dca4a-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "d6b5981c9f1f",
-   "category": "3d",
-   "title": "야구공·야구배트 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-98",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/9402cb9c-59a2-49a1-8467-4fb442cf8caa-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "f78acb31a2c3",
-   "category": "game",
-   "title": "Skull and Bones Deluxe Edition",
-   "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
-   "source": "Epic Games",
-   "deadline": "2026-12-18T01:00:00+09:00",
-   "summary": "Skull and Bones Deluxe Edition",
-   "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "39696e1e5ede",
-   "category": "design",
-   "title": "The Christmas Joy Plus Bundle - Pack of 25 Exciting Designs",
-   "url": "https://designbundles.net/free-design-of-the-week",
-   "source": "디자인번들",
-   "deadline": "2026-12-19T00:00:00+09:00",
-   "summary": "이번 주 무료 디자인(12/12 교체) — 크리스마스 디자인 25종 묶음, SVG. 프리미엄 라이선스(상업·개인용).",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/preview-b472ccc7cb5dc2e0fc8da7450e5ad6ab692d7f4af19b30f84767b349a1f61369.jpg",
-   "tags": [
-    "이번 주 무료",
-    "SVG",
-    "크리스마스"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "421385e81f8c",
-   "category": "design",
-   "title": "Elfie - Free Font Of The Week",
-   "url": "https://fontbundles.net/free-font-of-the-week",
-   "source": "디자인번들",
-   "deadline": "2026-12-19T00:00:00+09:00",
-   "summary": "이번 주 무료 폰트(12/12 교체) — 엘프 감성 장식 폰트(OTF·TTF). Font Bundles 프리미엄 라이선스(상업·개인용).",
-   "image": "https://i.fbcd.co/products/resized/resized-750-500/95df11aa1466d4369831d8f4dc141c4f735989833fcc1ebdca821c075930775c.jpg",
-   "tags": [
-    "이번 주 무료",
-    "폰트",
-    "크리스마스"
-   ],
-   "first_seen": "2026-12-12T18:30:00+09:00",
-   "last_seen": "2026-12-18T18:50:00+09:00",
-   "notified": false
-  },
-  {
-   "id": "33365d700077",
-   "category": "game",
-   "title": "My Time at Sandrock",
-   "url": "https://store.epicgames.com/ko/p/my-time-at-sandrock",
-   "source": "Epic Games",
-   "deadline": "2026-12-19T01:00:00+09:00",
-   "summary": "My Time at Sandrock",
-   "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-18T06:45:11.171279+09:00",
-   "last_seen": "2026-12-18T20:56:28.684701+09:00",
-   "notified": false
-  },
-  {
-   "id": "efbd00bd2771",
-   "category": "game",
-   "title": "PlateUp!",
-   "url": "https://store.epicgames.com/ko/p/plateup-a99631",
-   "source": "Epic Games",
-   "deadline": "2026-12-20T01:00:00+09:00",
-   "summary": "PlateUp!",
-   "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-   "tags": [
-    "Epic",
-    "지금 무료"
-   ],
-   "first_seen": "2026-12-19T02:24:53.238936+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "4ccb82a72485",
-   "category": "game",
-   "title": "Breathedge (Steam) Key Giveaway",
-   "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-20T08:59:00+09:00",
-   "summary": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot ",
-   "image": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
-   "tags": [
-    "공포",
-    "PC",
-    "Steam",
-    "정가 $24.99"
-   ],
-   "first_seen": "2026-12-19T02:24:53.238936+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "a9bcc2b71d3b",
-   "category": "design",
-   "title": "400 Standard User Interface Icons",
-   "url": "https://www.codester.com/items/51496/400-standard-user-interface-icons",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/051/51496/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "d2ba1c79c297",
-   "category": "design",
-   "title": "Restaurant Signboard Mockup PSD",
-   "url": "https://www.codester.com/items/48648/restaurant-signboard-mockup-psd",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/048/48648/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "15ffa232c9ca",
-   "category": "design",
-   "title": "White Frame And Laptop on Warm Interior - Mockup",
-   "url": "https://www.codester.com/items/47859/white-frame-and-laptop-on-warm-interior-mockup",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/047/47859/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "94ef73c84484",
-   "category": "design",
-   "title": "500 Mobile App Vector icons",
-   "url": "https://www.codester.com/items/40442/500-mobile-app-vector-icons",
-   "source": "Codester",
-   "deadline": "2026-12-21T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/040/40442/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-14T21:15:56.955712+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "b8d1ff71b968",
-   "category": "game",
-   "title": "MOLOKAUST (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-21T08:59:00+09:00",
-   "summary": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-   "image": "https://www.gamerpower.com/offers/1/6ae25ef1a9917.jpg",
-   "tags": [
-    "공포",
-    "PC",
-    "Itch.io",
-    "정가 $10.00"
-   ],
-   "first_seen": "2026-12-17T05:44:52.599814+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "40ba88a75547",
-   "category": "game",
-   "title": "Vampire Party (Steam) Giveaway",
-   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-21T08:59:00+09:00",
-   "summary": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from ponc",
-   "image": "https://www.gamerpower.com/offers/1/6b256a77eb1bf.jpg",
-   "tags": [
-    "아케이드",
-    "PC",
-    "Steam",
-    "정가 $1.99"
-   ],
-   "first_seen": "2026-12-19T06:33:16.084138+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "e468b8a98975",
-   "url": "https://creativemarket.com/ThaismotaCreativeCo/291940100-Watercolor-Christmas-Botanicals",
-   "title": "Watercolor Christmas Botanicals",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/a_jztgHMIGciM009JVpSq3Bxct7q11LIFBwYBPCF-ok/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjYvNTQ2NjUvNTQ2NjU3NjAvNS1vLnBuZyMxNzYyNjQ5MjY1?1762649265",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-19T02:24:53.238936+09:00",
-   "notified": false
-  },
-  {
-   "id": "6df969b94e6c",
-   "url": "https://creativemarket.com/LorenSchmidtStudio/5336069-Carter-An-All-Caps-Serif-Font",
-   "title": "Carter - An All Caps Serif Font",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/GbJRqTCB4BkSEpRHpFnT_IG6f_WjzUlK8WXyHouLMQQ/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzExMDkvMTEwOTAvMTEwOTAyOTAvY3JlYXRpdmUtbWFya2V0LWxpc3RpbmdzLTMuMjgtby5wbmc?1633458834",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-19T02:24:53.238936+09:00",
-   "notified": false
-  },
-  {
-   "id": "2281c1f4f3c9",
-   "url": "https://creativemarket.com/Mahesans.Co/291930089-Sherlock-%E2%80%93-Elegant-Classic-Serif",
-   "title": "Sherlock – Elegant Classic Serif",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/CaX_urbV2R8reYxUnkS9MNu18sS2EDXopM7QwiGjvHs/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU0NjMvNTQ2MzIvNTQ2MzI3ODQvMS1vLmpwZyMxNzYyMTc4NTA3?1762178507",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-19T02:24:53.238936+09:00",
-   "notified": false
-  },
-  {
-   "id": "383624f0c6f0",
-   "url": "https://creativemarket.com/J.Studio/42226670-Glass-Displacer-for-Photoshop",
-   "title": "Glass Displacer for Photoshop",
-   "source": "Creative Market",
-   "category": "design",
-   "deadline": "2026-12-22T14:59:59+09:00",
-   "summary": "",
-   "tags": [
-    "이번 주 무료"
-   ],
-   "image": "https://tint.creativemarket.com/am-UdpwApJMd4sRWqj9mzHOACtw_mQR5npDWkeHrm58/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzQ4OTAvNDg5MDUvNDg5MDUwMTUvMS1vLmpwZw?1694524121",
-   "first_seen": "2026-12-15T18:40:00+09:00",
-   "last_seen": "2026-12-19T02:24:53.238936+09:00",
-   "notified": false
-  },
-  {
-   "id": "72329f2aee7f",
-   "category": "game",
-   "title": "TTPK (Stove) Giveaway",
-   "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-   "source": "GamePower",
-   "deadline": "2026-12-23T08:59:00+09:00",
-   "summary": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
-   "image": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
-   "tags": [
-    "스토브",
-    "도트",
-    "액션",
-    "PC",
-    "정가 $2.99"
-   ],
-   "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "cac283a464ac",
-   "category": "3d",
-   "title": "Inspection System Pro by Moonville",
-   "url": "https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-29T23:59:00+09:00",
-   "summary": "Moonville Entertainment · game-system",
-   "image": "https://media.fab.com/image_previews/gallery_images/b5b38a1e-ab77-461c-8699-dc6dcd470e10/433ebab0-acd2-4a4a-a985-5796f3629b54.jpg",
-   "tags": [
-    "기간한정 무료",
-    "game-system",
-    "원래 $19.99"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "8cdf1207a769",
-   "category": "3d",
-   "title": "Frostscape",
-   "url": "https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-29T23:59:00+09:00",
-   "summary": "CropCraft Studios · 3D 모델",
-   "image": "https://media.fab.com/image_previews/gallery_images/30422cd7-ce88-424d-975c-5f33ad3eb0e0/7a476adb-47d6-4d3c-ab57-da1d14494f97.jpg",
-   "tags": [
-    "기간한정 무료",
-    "3D 모델",
-    "원래 $17.49"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "9837d4b5f255",
-   "category": "3d",
-   "title": "VLGS 2D Sidescroller Framework",
-   "url": "https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe",
-   "source": "Fab (Epic Games)",
-   "deadline": "2026-12-29T23:59:00+09:00",
-   "summary": "Vanlife Game Studio · 게임 템플릿",
-   "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/6c7b5952-c135-4bad-84aa-5c38d374d89f.jpg",
-   "tags": [
-    "기간한정 무료",
-    "게임 템플릿",
-    "원래 $9.99"
-   ],
-   "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "3421be950fbc",
-   "category": "game",
-   "title": "Rulebound (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-   "source": "GamePower",
-   "deadline": "2027-01-01T08:59:00+09:00",
-   "summary": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-   "image": "https://www.gamerpower.com/offers/1/6b0a0de4276dc.jpg",
-   "tags": [
-    "공포",
-    "PC",
-    "Itch.io",
-    "정가 $6.99"
-   ],
-   "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
-   "id": "2f5a50d3148f",
-   "category": "game",
-   "title": "Will Glow the Wisp (itchio) Giveaway",
-   "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
-   "source": "GamePower",
-   "deadline": "2027-01-06T08:59:59+09:00",
-   "summary": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-   "image": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
-   "tags": [
-    "플랫포머",
-    "PC",
-    "Itch.io",
-    "정가 $2.99"
-   ],
-   "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
-   "notified": false
-  },
-  {
    "id": "0fc2052ab60d",
    "category": "game",
    "title": "Last Room (IndieGala) Giveaway",
@@ -1570,7 +1548,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
@@ -1590,7 +1568,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
@@ -1610,7 +1588,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
@@ -1629,7 +1607,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
@@ -1649,7 +1627,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
@@ -1669,7 +1647,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
@@ -1689,7 +1667,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-19T06:33:16.084138+09:00",
+   "last_seen": "2026-12-19T12:44:32.037473+09:00",
    "notified": false
   },
   {
