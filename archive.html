@@ -159,18 +159,14 @@
 <!-- HWANI_OWNER_GUARD_CSS -->
 <style>
 /* ===== 화니 본인 전용 · 운영자 모드 =====
-   - [data-owner-only] 요소(일러스트 링크·포트폴리오·설정 등)는 운영자 모드에서만 표시
-   - 운영자 모드가 꺼져 있으면 패밀리 바(아틀리에 이동 버튼)를 통째로 숨김 — 있는 줄도 모르게
+   - [data-owner-only] 요소(운영자 전용 탭: 유튜브·아카이브·일러스트 아틀리에·포트폴리오·설정 등)는 운영자 모드에서만 표시
+   - 패밀리 바 자체는 누구에게나 그대로 보이고, 운영자 모드가 꺼지면 운영자 전용 탭(data-owner-only)만 숨김
    - #hwaniOwnerBadge 는 이 브라우저에서 한 번이라도 운영자 인증을 거친 경우(html.hwani-owner-capable)에만 표시
    - 배지 터치: 불 켜짐(금빛 🔓) ↔ 불 꺼짐(회색 🔒) 토글 */
 [data-owner-only]{display:none !important}
 html.hwani-owner [data-owner-only]{display:inline-flex !important}
 html.hwani-owner details[data-owner-only]{display:block !important}
 html:not(.hwani-owner) .owner-only{display:none !important}
-html:not(.hwani-owner) .famwrap,
-html:not(.hwani-owner) .famrow,
-html:not(.hwani-owner) .family-bar,
-html:not(.hwani-owner) [aria-label="패밀리 사이트"]{display:none !important}
 html:not(.hwani-owner-capable) #hwaniOwnerBadge{display:none !important}
 html.hwani-owner-capable #hwaniOwnerBadge{display:inline-flex !important}
 #hwaniOwnerToast{
@@ -231,8 +227,8 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
       <a href="https://whdhrdus07-beep.github.io/beauty-atelier/">💄 뷰티 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/font-atelier/">🔤 폰트 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/cafe-atelier/">☕ 카페 아틀리에</a>
-      <a href="https://whdhrdus07-beep.github.io/youtube-atelier/">📺 유튜브 아틀리에</a>
-      <a href="https://whdhrdus07-beep.github.io/archive-atelier/">🗄️ 아카이브 아틀리에</a>
+      <a href="https://whdhrdus07-beep.github.io/youtube-atelier/" data-owner-only hidden>📺 유튜브 아틀리에</a>
+      <a href="https://whdhrdus07-beep.github.io/archive-atelier/" data-owner-only hidden>🗄️ 아카이브 아틀리에</a>
       <a data-owner-only hidden href="https://whdhrdus07-beep.github.io/illustration-atelier/">🎨 일러스트 아틀리에</a>
       <a data-owner-only hidden href="https://hwani-portfolio.vercel.app"><span class="e">💼</span>포트폴리오</a>
       <a href="https://blog.naver.com/whdhrdus07" target="_blank" rel="noopener noreferrer">📝 블로그</a>
@@ -296,8 +292,8 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
       <a href="https://whdhrdus07-beep.github.io/beauty-atelier/">뷰티 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/font-atelier/">폰트 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/kkoma-promptkit/">꼬마 프롬프트 제조기</a>
-      <a href="https://whdhrdus07-beep.github.io/youtube-atelier/">유튜브 아틀리에</a>
-      <a href="https://whdhrdus07-beep.github.io/archive-atelier/">아카이브 아틀리에</a>
+      <a href="https://whdhrdus07-beep.github.io/youtube-atelier/" data-owner-only hidden>유튜브 아틀리에</a>
+      <a href="https://whdhrdus07-beep.github.io/archive-atelier/" data-owner-only hidden>아카이브 아틀리에</a>
       <a data-owner-only hidden href="https://whdhrdus07-beep.github.io/illustration-atelier/">일러스트 아틀리에</a>
       <a data-owner-only hidden href="https://hwani-portfolio.vercel.app">포트폴리오</a>
       <a href="https://blog.naver.com/whdhrdus07" target="_blank" rel="noopener noreferrer">블로그</a>
@@ -1071,7 +1067,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
 })();
 </script>
 <!-- HWANI_OWNER_BADGE -->
-<button id="hwaniOwnerBadge" type="button" hidden data-tip="클릭하면 운영자 모드를 켭니다 · 패밀리 바 표시" aria-label="운영자 모드 꺼짐 · 클릭하면 운영자 모드를 켭니다 · 패밀리 바 표시" aria-pressed="false">🔒 운영자 모드</button>
+<button id="hwaniOwnerBadge" type="button" hidden data-tip="클릭하면 운영자 모드를 켭니다 · 운영자 전용 탭 표시" aria-label="운영자 모드 꺼짐 · 클릭하면 운영자 모드를 켭니다 · 운영자 전용 탭 표시" aria-pressed="false">🔒 운영자 모드</button>
 <!-- /HWANI_OWNER_BADGE -->
 <!-- HWANI_OWNER_GUARD -->
 <script>
@@ -1080,8 +1076,9 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
    - 켜는 길: ?owner=1 · #owner · 🔄 동기화 PIN 인증 성공 · Ctrl/Cmd+Shift+P ·
               패밀리 바 라벨 5번 클릭 · (일러스트) body.unlocked
    - 이 브라우저에서 한 번이라도 운영자 인증을 거치면 localStorage hwani_owner_unlocked = "1" 을 남겨
-     🔓/🔒 운영자 모드 배지를 계속 보여줍니다. 한 번도 인증하지 않은 방문자에게는 배지도 패밀리 바도 보이지 않아요.
-   - 배지 터치: 불 켜짐(🔓) ↔ 불 꺼짐(🔒) 토글. 꺼짐이면 패밀리 바를 숨기고(html:not(.hwani-owner)), 켜짐이면 다시 보여요.
+     🔓/🔒 운영자 모드 배지를 계속 보여줍니다. 한 번도 인증하지 않은 방문자에게는 배지가 보이지 않아요.
+   - 패밀리 바는 누구에게나 그대로 보이고, 운영자 전용 탭([data-owner-only]: 유튜브·아카이브·일러스트 아틀리에·포트폴리오)만
+     운영자 모드일 때 표시돼요. 배지 터치: 불 켜짐(🔓) ↔ 불 꺼짐(🔒) 토글.
    - toggle() 은 hwaniowner CustomEvent(detail.owner)를 발행해 잠금 페이지들이 새로고침 없이 열리고 닫혀요. */
 (function(){
   "use strict";
@@ -1128,7 +1125,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     if(b){
       b.hidden = !capable;
       b.textContent = on ? "🔓 운영자 모드" : "🔒 운영자 모드";
-      var tip = on ? "클릭하면 운영자 모드를 끕니다 · 패밀리 바 숨김" : "클릭하면 운영자 모드를 켭니다 · 패밀리 바 표시";
+      var tip = on ? "클릭하면 운영자 모드를 끕니다 · 운영자 전용 탭 숨김" : "클릭하면 운영자 모드를 켭니다 · 운영자 전용 탭 표시";
       b.setAttribute("data-tip", tip);
       b.setAttribute("aria-label", (on ? "운영자 모드 켜짐" : "운영자 모드 꺼짐") + " · " + tip);
       b.setAttribute("aria-pressed", on ? "true" : "false");
@@ -1156,7 +1153,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     lset(STATE_KEY, next ? "1" : "0");
     if(next) lset(CAPABLE_KEY, "1");
     render();
-    toast(next ? "🔓 운영자 모드 켜짐 · 패밀리 바 표시" : "🔒 운영자 모드 꺼짐 · 패밀리 바 숨김");
+    toast(next ? "🔓 운영자 모드 켜짐 · 운영자 전용 탭 표시" : "🔒 운영자 모드 꺼짐 · 운영자 전용 탭 숨김");
     fire(next);
     return next;
   }
