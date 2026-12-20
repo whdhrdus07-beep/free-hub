@@ -158,11 +158,21 @@
 </style>
 <!-- HWANI_OWNER_GUARD_CSS -->
 <style>
-/* ===== 화니 본인 전용 (기본 숨김 / 본인 모드에서만 표시) ===== */
+/* ===== 화니 본인 전용 · 운영자 모드 =====
+   - [data-owner-only] 요소(일러스트 링크·포트폴리오·설정 등)는 운영자 모드에서만 표시
+   - 운영자 모드가 꺼져 있으면 패밀리 바(아틀리에 이동 버튼)를 통째로 숨김 — 있는 줄도 모르게
+   - #hwaniOwnerBadge 는 이 브라우저에서 한 번이라도 운영자 인증을 거친 경우(html.hwani-owner-capable)에만 표시
+   - 배지 터치: 불 켜짐(금빛 🔓) ↔ 불 꺼짐(회색 🔒) 토글 */
 [data-owner-only]{display:none !important}
 html.hwani-owner [data-owner-only]{display:inline-flex !important}
 html.hwani-owner details[data-owner-only]{display:block !important}
 html:not(.hwani-owner) .owner-only{display:none !important}
+html:not(.hwani-owner) .famwrap,
+html:not(.hwani-owner) .famrow,
+html:not(.hwani-owner) .family-bar,
+html:not(.hwani-owner) [aria-label="패밀리 사이트"]{display:none !important}
+html:not(.hwani-owner-capable) #hwaniOwnerBadge{display:none !important}
+html.hwani-owner-capable #hwaniOwnerBadge{display:inline-flex !important}
 #hwaniOwnerToast{
   position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);z-index:2147483000;max-width:calc(100vw - 32px);
   padding:9px 15px;border-radius:999px;background:rgba(18,20,28,.95);color:#fff;border:1px solid rgba(255,255,255,.16);
@@ -180,9 +190,19 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;
   font-size:11.5px;font-weight:800;line-height:1.2;letter-spacing:.2px;white-space:nowrap;cursor:pointer;
   box-shadow:0 8px 24px rgba(0,0,0,.32);backdrop-filter:blur(8px);text-decoration:none;
-  transition:transform .15s ease,border-color .15s ease,background .15s ease;
+  transition:transform .15s ease,border-color .15s ease,background .15s ease,color .15s ease,box-shadow .15s ease;
 }
+/* 불 켜짐 — 금빛 테두리 + 은은한 빛무리 */
+html.hwani-owner #hwaniOwnerBadge{box-shadow:0 0 0 3px rgba(231,215,95,.14),0 8px 24px rgba(0,0,0,.32)}
 #hwaniOwnerBadge:hover,#hwaniOwnerBadge:focus-visible{transform:translateY(-1px);border-color:#e7d75f;background:rgba(31,38,52,.96);outline:none}
+/* 불 꺼짐 — 회색·어두운 톤으로 남아 있고, 다시 터치하면 불이 켜져요 */
+html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge{
+  border-color:rgba(255,255,255,.16);background:rgba(19,24,33,.72);color:#8f9bac;box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:hover,
+html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
+  border-color:rgba(231,215,95,.72);color:#f4ecb8;background:rgba(31,38,52,.96);
+}
 #hwaniOwnerBadge::after{
   content:attr(data-tip);position:absolute;right:0;bottom:calc(100% + 8px);
   width:max-content;max-width:min(250px,calc(100vw - 32px));
@@ -1049,23 +1069,29 @@ html:not(.hwani-owner) .owner-only{display:none !important}
 })();
 </script>
 <!-- HWANI_OWNER_BADGE -->
-<button id="hwaniOwnerBadge" type="button" data-owner-only hidden data-tip="클릭하면 운영자 모드를 끄고 방문자 화면으로 전환합니다" aria-label="운영자 모드 켜짐 · 클릭하면 운영자 모드를 끄고 방문자 화면으로 전환합니다">🔓 운영자 모드</button>
+<button id="hwaniOwnerBadge" type="button" hidden data-tip="클릭하면 운영자 모드를 켭니다 · 패밀리 바 표시" aria-label="운영자 모드 꺼짐 · 클릭하면 운영자 모드를 켭니다 · 패밀리 바 표시" aria-pressed="false">🔒 운영자 모드</button>
 <!-- /HWANI_OWNER_BADGE -->
 <!-- HWANI_OWNER_GUARD -->
 <script>
-/* ===== 화니 본인 전용 · 포트폴리오 링크 가드 =====
-   기본: 포트폴리오 링크 숨김(data-owner-only)
-   본인 모드: localStorage hwani_owner_mode = "1", ?owner=1, #owner,
-              또는 운영자 잠금 해제(body.unlocked · 일러스트 아틀리에)
-   본인 모드가 켜지는 길: 위 URL · 숨은 토글 · 🔄 동기화 PIN 인증 성공(sync guard)
-   끄기: 🔓 운영자 모드 배지 클릭 · ?owner=0 · 패밀리 바 라벨 5번 클릭 / Ctrl+Shift+P 토글
-*/
+/* ===== 화니 본인 전용 · 운영자 모드 가드 =====
+   - 운영자 모드: localStorage hwani_owner_mode = "1"(켜짐) / "0"(꺼짐) / 없음(자동 판단)
+   - 켜는 길: ?owner=1 · #owner · 🔄 동기화 PIN 인증 성공 · Ctrl/Cmd+Shift+P ·
+              패밀리 바 라벨 5번 클릭 · (일러스트) body.unlocked
+   - 이 브라우저에서 한 번이라도 운영자 인증을 거치면 localStorage hwani_owner_unlocked = "1" 을 남겨
+     🔓/🔒 운영자 모드 배지를 계속 보여줍니다. 한 번도 인증하지 않은 방문자에게는 배지도 패밀리 바도 보이지 않아요.
+   - 배지 터치: 불 켜짐(🔓) ↔ 불 꺼짐(🔒) 토글. 꺼짐이면 패밀리 바를 숨기고(html:not(.hwani-owner)), 켜짐이면 다시 보여요.
+   - toggle() 은 hwaniowner CustomEvent(detail.owner)를 발행해 잠금 페이지들이 새로고침 없이 열리고 닫혀요. */
 (function(){
   "use strict";
   var STATE_KEY = "hwani_owner_mode";                 /* "1" 켬 · "0" 끔 · 없음 자동 판단 */
+  var CAPABLE_KEY = "hwani_owner_unlocked";           /* "1" 이 브라우저에서 운영자 인증을 한 번이라도 거침 */
 
   function ls(k){ try{ return window.localStorage.getItem(k); }catch(e){ return null; } }
   function lset(k,v){ try{ window.localStorage.setItem(k,v); }catch(e){} }
+  function fire(owner){
+    try{ window.dispatchEvent(new CustomEvent("hwaniowner", { detail: { owner: owner } })); }
+    catch(e){ try{ window.dispatchEvent(new Event("hwaniowner")); }catch(e2){} }
+  }
 
   function lockOpen(){ return !!(document.body && document.body.classList.contains("unlocked")); }
   function isOwner(){
@@ -1074,15 +1100,39 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     if(s === "0") return false;
     return lockOpen();
   }
+  function isCapable(){
+    if(ls(CAPABLE_KEY) === "1") return true;
+    return isOwner();                                 /* 켜져 있으면 곧 인증한 것 — 옛 hwani_owner_mode="1" 자동 이관 */
+  }
+
+  var _lastOwner = null, _ownerRendering = false;
   function render(){
+    if(_ownerRendering) return isOwner();
+    _ownerRendering = true;
     var on = isOwner();
+    var prev = _lastOwner;
+    _lastOwner = on;
+    if(on) lset(CAPABLE_KEY, "1");                    /* 한 번이라도 켜졌으면 이 브라우저는 운영자 인증을 거친 브라우저 */
+    var capable = isCapable();
     var root = document.documentElement;
     if(on) root.classList.add("hwani-owner"); else root.classList.remove("hwani-owner");
+    if(capable) root.classList.add("hwani-owner-capable"); else root.classList.remove("hwani-owner-capable");
     var els = document.querySelectorAll("[data-owner-only]");
     for(var i=0;i<els.length;i++){
       if(on){ els[i].removeAttribute("hidden"); els[i].hidden = false; }
       else { els[i].setAttribute("hidden",""); els[i].hidden = true; }
     }
+    var b = document.getElementById("hwaniOwnerBadge");
+    if(b){
+      b.hidden = !capable;
+      b.textContent = on ? "🔓 운영자 모드" : "🔒 운영자 모드";
+      var tip = on ? "클릭하면 운영자 모드를 끕니다 · 패밀리 바 숨김" : "클릭하면 운영자 모드를 켭니다 · 패밀리 바 표시";
+      b.setAttribute("data-tip", tip);
+      b.setAttribute("aria-label", (on ? "운영자 모드 켜짐" : "운영자 모드 꺼짐") + " · " + tip);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    _ownerRendering = false;
+    if(prev !== null && prev !== on) fire(on);
     return on;
   }
   function toast(text){
@@ -1102,18 +1152,16 @@ html:not(.hwani-owner) .owner-only{display:none !important}
   function toggle(){
     var next = !isOwner();
     lset(STATE_KEY, next ? "1" : "0");
+    if(next) lset(CAPABLE_KEY, "1");
     render();
-    toast(next ? "🔓 운영자 모드 켜짐 · 포트폴리오 링크 표시" : "🔒 운영자 모드 꺼짐 · 포트폴리오 링크 숨김");
-  }
-  function ownerOff(){
-    lset(STATE_KEY, "0");
-    render();
-    toast("🔒 운영자 모드 꺼짐");
+    toast(next ? "🔓 운영자 모드 켜짐 · 패밀리 바 표시" : "🔒 운영자 모드 꺼짐 · 패밀리 바 숨김");
+    fire(next);
+    return next;
   }
   function bindBadge(){
     var b = document.getElementById("hwaniOwnerBadge");
     if(!b) return;
-    b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); ownerOff(); });
+    b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); toggle(); });
   }
 
   /* 1) URL로 열기: ?owner=1 · ?owner=0 · #owner  (적용 뒤 주소창은 깨끗하게) */
@@ -1124,6 +1172,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
     else if(/^#owner(\b|$)/i.test(h)) m = "1";
     if(m){
       lset(STATE_KEY, m);
+      if(m === "1") lset(CAPABLE_KEY, "1");           /* ?owner=1 · #owner 로 들어온 것도 운영자 인증 */
       if(window.history && window.history.replaceState){
         var nq = q.replace(/([?&])owner=(1|true|on|0|false|off)(?=&|$)/i, "$1");
         if(nq === "?" || nq === "&") nq = "";
@@ -1174,7 +1223,7 @@ html:not(.hwani-owner) .owner-only{display:none !important}
       if(t && t.closest && t.closest("#atelierSyncModal,#sheetForm,#btnSheetRefresh,#asSave,#lockForm")) setTimeout(render, 700);
     }, true);
     window.addEventListener("focus", function(){ setTimeout(render, 150); });
-    window.addEventListener("storage", function(e){ if(e.key === STATE_KEY) render(); });
+    window.addEventListener("storage", function(e){ if(e.key === STATE_KEY || e.key === CAPABLE_KEY) render(); });
   }
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
