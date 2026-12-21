@@ -362,6 +362,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
       <a href="https://whdhrdus07-beep.github.io/beauty-atelier/">💄 뷰티 아틀리에</a>
       <a class="fam-link" href="https://whdhrdus07-beep.github.io/font-atelier/">🔤 폰트 아틀리에</a>
       <a class="fam-link" href="https://whdhrdus07-beep.github.io/cafe-atelier/">☕ 카페 아틀리에</a>
+      <a class="fam-link" href="https://whdhrdus07-beep.github.io/gifticon-atelier/">🎟️ 기프티콘 아틀리에</a>
       <a class="fam-link" href="https://whdhrdus07-beep.github.io/youtube-atelier/" data-owner-only hidden>📺 유튜브 아틀리에</a>
       <a class="fam-link" href="https://whdhrdus07-beep.github.io/archive-atelier/" data-owner-only hidden>🗄️ 아카이브 아틀리에</a>
       <a class="fam-link" data-owner-only hidden href="https://whdhrdus07-beep.github.io/illustration-atelier/">🎨 일러스트 아틀리에</a>
@@ -436,6 +437,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
       <a href="https://whdhrdus07-beep.github.io/beauty-atelier/">뷰티 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/font-atelier/">폰트 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/kkoma-promptkit/">꼬마 프롬프트 제조기</a>
+      <a href="https://whdhrdus07-beep.github.io/gifticon-atelier/">기프티콘 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/youtube-atelier/" data-owner-only hidden>유튜브 아틀리에</a>
       <a href="https://whdhrdus07-beep.github.io/archive-atelier/" data-owner-only hidden>아카이브 아틀리에</a>
       <a data-owner-only hidden href="https://whdhrdus07-beep.github.io/illustration-atelier/">일러스트 아틀리에</a>
@@ -1749,10 +1751,10 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     var GUEST_MAX_CHARS = 45000;
     var SAVE_GAP_MS = 4000;        /* 연속 저장 사이 최소 간격 */
     var ISSUE_GAP_MS = 10000;      /* 새 코드 발급 사이 최소 간격 */
-    var G_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra."];
-    var G_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"],
-      ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"]];
-    var G_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "hwani_owner_mode"];
+    var G_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra.", "ca.", "yt.", "aa.", "ga."];
+    var G_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"], ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"],
+      ["ca.", "cafe-atelier"], ["yt.", "youtube-atelier"], ["aa.", "archive-atelier"], ["ga.", "gifticon-atelier"]];
+    var G_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "hwani_owner_mode", "ga.vault.v1", "ga.email.v1"]; /* 진짜 기프티콘 보관함·알림 설정은 방문자 코드 동기화에 절대 넣지 않아요 */
     var G_SKIP_PREFIX = ["hwani_", "ia.k.", "atelier_sync_"];
     var G_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue", "locked_until"];
 
@@ -2058,9 +2060,9 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
      패밀리 사이트의 주요 키를 한 JSON 으로 묶어 site_key "master-family" 한 칸에 저장합니다.
      서버(atelier-sync.gs)는 그대로라 save/load 규칙·PIN 3회 잠금(sync guard)도 그대로 따라요. */
   var MASTER_SITE = "master-family";
-  var MASTER_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra."];
-  var MASTER_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"],
-    ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"]];
+  var MASTER_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra.", "ca.", "yt.", "aa.", "ga."];
+  var MASTER_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"], ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"],
+    ["ca.", "cafe-atelier"], ["yt.", "youtube-atelier"], ["aa.", "archive-atelier"], ["ga.", "gifticon-atelier"]];
   var MASTER_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until"];
   var MASTER_SKIP_PREFIX = ["hwani_", "ia.k."];          /* 본인 모드·피드백·금고 열쇠는 저장하지 않아요 */
   var MASTER_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue"];
