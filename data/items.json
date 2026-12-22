@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:59:54.233316+09:00",
+ "updated": "2026-12-22T15:30:43.647097+09:00",
  "items": [
   {
    "id": "bc264f819b0f",
@@ -637,7 +637,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-11T06:55:43.302743+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-12-11T06:55:43.302743+09:00"
   },
@@ -692,7 +692,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false
   },
   {
@@ -709,7 +709,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false
   },
   {
@@ -726,7 +726,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false
   },
   {
@@ -743,7 +743,75 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
+   "notified": false
+  },
+  {
+   "id": "8fdc135c0357",
+   "category": "design",
+   "title": "Francy Modern Sans Display Font",
+   "url": "https://creativemarket.com/catalystco.studio/92177616-Francy-Modern-Sans-Display-Font",
+   "source": "Creative Market",
+   "deadline": "2026-12-29T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/2myawvwzr39RMcPBfzgPey35ygvg9JAjwx4hszsZ-VM/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUwMjgvNTAyODEvNTAyODE5NzQvZnJhbWUtMjA3LW8ucG5n?1709877901",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-22T15:30:43.647097+09:00",
+   "addedAt": "2026-12-22T15:30:43.647097+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
+   "notified": false
+  },
+  {
+   "id": "3ed6b55b3db3",
+   "category": "design",
+   "title": "Paper and Scribbles Pack for Collage",
+   "url": "https://creativemarket.com/justlikethistrain/10188395-Paper-and-Scribbles-Pack-for-Collage",
+   "source": "Creative Market",
+   "deadline": "2026-12-29T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/4LcGHWVAhQUVvOYciusVNP3a6AtG3sE0_2rG7O2IWKg/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzE1NzcvMTU3NzkvMTU3Nzk5MjIvY292ZXItby5wbmc?1663745270",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-22T15:30:43.647097+09:00",
+   "addedAt": "2026-12-22T15:30:43.647097+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
+   "notified": false
+  },
+  {
+   "id": "eae758203bc1",
+   "category": "design",
+   "title": "GAIA | Social Media Templates",
+   "url": "https://creativemarket.com/doyougaia/292345453-GAIA-Social-Media-Templates",
+   "source": "Creative Market",
+   "deadline": "2026-12-29T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/SB5XgEI8JxR7HSTVkgquwlDx3xr4jTIvMaYUiC4G3xc/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU2MjIvNTYyMjMvNTYyMjMwNDQvY3JlYXRpdmUtbWFya2V0LWdhaWEtODg4X2FydGJvYXJkLTEtMDEtby5qcGcjMTc4NjIzNTkxNA?1786235914",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-22T15:30:43.647097+09:00",
+   "addedAt": "2026-12-22T15:30:43.647097+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
+   "notified": false
+  },
+  {
+   "id": "c7aa3dfb61b2",
+   "category": "design",
+   "title": "Chartreuse & Pink Wedding Clipart",
+   "url": "https://creativemarket.com/TeresaProkhoryan/292220169-Chartreuse-Pink-Wedding-Clipart",
+   "source": "Creative Market",
+   "deadline": "2026-12-29T14:59:59+09:00",
+   "summary": "",
+   "image": "https://tint.creativemarket.com/ycdifVPvQdOFoCmjq7q1V0mjP3iidwH-etfsV9zHBi8/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzU1NzEvNTU3MTYvNTU3MTY4MDcvcHJldmlld18wMS1vLmpwZyMxNzc3OTU0OTY4?1777954968",
+   "tags": [
+    "이번 주 무료"
+   ],
+   "first_seen": "2026-12-22T15:30:43.647097+09:00",
+   "addedAt": "2026-12-22T15:30:43.647097+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false
   },
   {
@@ -761,7 +829,7 @@
     "원래 $19.99"
    ],
    "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-12-16T17:21:13.180826+09:00"
   },
@@ -780,7 +848,7 @@
     "원래 $17.49"
    ],
    "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-12-16T17:21:13.180826+09:00"
   },
@@ -799,7 +867,7 @@
     "원래 $9.99"
    ],
    "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-12-16T17:21:13.180826+09:00"
   },
@@ -819,7 +887,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-11-28T10:01:39.183151+09:00"
   },
@@ -839,7 +907,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-12-12T18:08:38.574600+09:00"
   },
@@ -1730,7 +1798,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -1751,7 +1819,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -1772,7 +1840,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -1792,7 +1860,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -1813,7 +1881,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-10-27T07:15:10.713096+09:00"
   },
@@ -1834,7 +1902,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-10-31T06:54:27.269674+09:00"
   },
@@ -1855,7 +1923,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false,
    "addedAt": "2026-11-28T01:03:34.296025+09:00"
   },
@@ -1898,7 +1966,7 @@
    ],
    "first_seen": "2026-12-20T12:30:37.246135+09:00",
    "addedAt": "2026-12-20T12:30:37.246135+09:00",
-   "last_seen": "2026-12-22T08:59:54.233316+09:00",
+   "last_seen": "2026-12-22T15:30:43.647097+09:00",
    "notified": false
   }
  ]
