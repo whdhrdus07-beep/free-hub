@@ -1396,30 +1396,6 @@
    "addedAt": "2026-12-19T09:30:00+09:00"
   },
   {
-   "id": "a0bb915870e6",
-   "kind": "site",
-   "category": "design",
-   "title": "CU Freebies — 한정 무료 폰트·그래픽",
-   "url": "https://cufreebies.com/limited-time/",
-   "source": "CU Freebies",
-   "deadline": null,
-   "summary": "거의 매일·매주 한정 무료 폰트·그래픽 큐레이션 · 상업용 라이선스",
-   "image": "",
-   "tags": [
-    "매주",
-    "폰트",
-    "그래픽",
-    "상업용"
-   ],
-   "cadence": "매주",
-   "badge": "매주",
-   "first_seen": "2026-12-19T09:30:00+09:00",
-   "last_seen": "2026-12-25T18:20:00+09:00",
-   "notified": false,
-   "pinned": true,
-   "addedAt": "2026-12-19T09:30:00+09:00"
-  },
-  {
    "id": "9a423fcc62bd",
    "kind": "site",
    "category": "design",
