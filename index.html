@@ -657,7 +657,11 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
   }
   const isCfSite = (it) => !!it && (String(it.source || "").trim().toLowerCase() === "creative fabrica" || String(it.url || "").toLowerCase().includes("creativefabrica.com/daily-gifts"));
   const cfSite = () => siteEntries().find(isCfSite) || null;
-  const cfKeyToday = () => K_CFPREFIX + kstDate();
+  // 2026-12-26 사용자 요청(하나도 안 빠지게): 데일리 기프트는 매일 15:00(KST)에 바뀌니까, 자정이 아니라 15:00 기준으로 '오늘 몫'을 나눠요.
+  //   예) 12/26 10시에 열면 12/25 15시에 풀린 묶음 → 12/26 15시가 지나면 다시 '미확인'으로 돌아와요.
+  const CF_ROLL_HOUR = 15;
+  const cfCycleDate = (d = new Date()) => kstDate(new Date(d.getTime() - CF_ROLL_HOUR * 36e5));
+  const cfKeyToday = () => K_CFPREFIX + cfCycleDate();
   const cfVisitedToday = () => store.get(cfKeyToday(), false) === true;
   function pruneCfVisited() {
     try {
@@ -1097,6 +1101,37 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     pruneCfVisited();
     render();
   }
+  // 2026-12-26 사용자 요청: 허브에 들어오면 오늘 몫 파브리카를 자동으로 새 탭에 열고, 탬퍼몽키가 수집한 뒤 그 탭을 스스로 닫아요.
+  //   주소 끝의 #hub-auto 표시를 보고 탬퍼몽키 스크립트가 '허브가 연 탭'인지 알아요.
+  //   팝업이 막히면(사이트 팝업 허용 전) 화면을 처음 누르는 순간 대신 열어요.
+  const CF_AUTO_HASH = "#hub-auto";
+  let cfAutoArmed = false;
+  function cfAutoUrl() {
+    const cf = cfSite();
+    const u = safeUrl(cf && cf.url) || CF_URL_FALLBACK;
+    return u.split("#")[0] + CF_AUTO_HASH;
+  }
+  function tryCfAutoOpen() {
+    if (cfVisitedToday()) return true;
+    let w = null;
+    try { w = window.open(cfAutoUrl(), "_blank"); } catch {}
+    if (!w) return false;
+    markCfVisited();
+    toast("🎁 파브리카 데일리 기프트를 자동으로 열었어요 · 탬퍼몽키가 담고 닫아요");
+    return true;
+  }
+  function cfAutoOpen() {
+    if (cfVisitedToday() || tryCfAutoOpen() || cfAutoArmed) return;
+    cfAutoArmed = true;
+    const once = () => {
+      window.removeEventListener("pointerdown", once, true);
+      window.removeEventListener("keydown", once, true);
+      cfAutoArmed = false;
+      tryCfAutoOpen();
+    };
+    window.addEventListener("pointerdown", once, true);
+    window.addEventListener("keydown", once, true);
+  }
   function openCfSite(url) {
     let w = null;
     try { w = window.open(url || CF_URL_FALLBACK, "_blank"); if (w) { try { w.opener = null; } catch {} } } catch {}
@@ -1144,7 +1179,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
       h("div", { class: "cfday-box" },
         h("div", { class: "cfday-txt" },
           h("h2", {}, "🎁 오늘의 Creative Fabrica 데일리 기프트"),
-          h("p", {}, "하루 1번, 가장 먼저 확인하는 정기 무료예요 · 매일 15:00에 폰트·그래픽·크래프트 3종이 새로 바뀌어요")),
+          h("p", {}, "하루 1번, 가장 먼저 확인하는 정기 무료예요 · 매일 15:00에 폰트·그래픽·크래프트 3종이 새로 바뀌어요 · 허브를 열면 자동으로 열려요")),
         h("a", { class: "cfday-btn", href: url, target: "_blank", rel: "noopener noreferrer",
           onclick: (e) => { e.preventDefault(); openCfSite(url); } }, "🎁 지금 확인하기 ↗")));
   }
@@ -1385,6 +1420,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     // 2026-12-17: 탭 피드(Apps Script)를 기다리느라 화면이 비어 있던 문제 → 로컬 데이터로 먼저 그리고,
     // 피드는 뒤에 도착하는 대로 더해요(8초 넘게 응답이 없으면 그냥 넘어감).
     render();
+    cfAutoOpen();
     if (HUB_URL && ok) mergeHubFeed();
   }
 
