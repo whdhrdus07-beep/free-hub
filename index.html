@@ -607,10 +607,11 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     el.className = "toast" + (opts.bad ? " bad" : "");
     const acts = [];
     if (opts.undo) acts.push(h("button", { type: "button", onclick: () => { hideToast(); opts.undo(); } }, "실행 취소"));
+    if (opts.next) acts.unshift(h("button", { type: "button", class: "tnext", onclick: () => { opts.next.fn(); } }, opts.next.label));
     if (opts.copy) acts.push(h("button", { type: "button", onclick: () => { copyLinks(); } }, "링크 복사"));
     el.replaceChildren(document.createTextNode(msg), ...acts);
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(hideToast, opts.undo || opts.copy ? 8000 : 4500);
+    toastTimer = setTimeout(hideToast, opts.next ? 30000 : (opts.undo || opts.copy ? 8000 : 4500));
   }
 
   function dday(iso) {
@@ -1339,12 +1340,14 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     const doneIds = targets.filter((i) => openedUrls.has(safeUrl(i.url)) && !state.done.has(i.id)).map((i) => i.id);
     const changed = markDone(doneIds, true);
     if (opened) { state.pick.clear(); render(); }
-    if (opened === 0) {
-      toast("브라우저가 새 탭을 막았어요. 주소창의 팝업 차단을 허용한 뒤 다시 눌러 주세요. 링크 복사로도 열 수 있어요.", { bad: true, copy: true });
-      return;
-    }
-    if (opened < urls.length) {
-      toast(opened + "개만 열렸어요 (" + urls.length + "개 중). 팝업 차단을 허용한 뒤 다시 눌러 주세요.", { bad: true, copy: true });
+    // 2026-12-26 사용자 요청: 일괄 열기가 한 개씩만 열림 → 브라우저는 클릭 1번에 새 탭 1개만 허용하는 경우가 많아요(특히 폰·팝업 미허용).
+    //   막힌 나머지는 줄 세워 두고, 알림의 '다음 열기' 버튼을 누를 때마다 이어서 열어요(누를 때마다 새로 허용돼요).
+    const rest = targets.filter((i) => !openedUrls.has(safeUrl(i.url)));
+    const restN = new Set(rest.map((i) => safeUrl(i.url))).size;
+    if (restN > 0) {
+      const tip = opened === 0 ? "브라우저가 새 탭을 막았어요." : opened + "개 열었어요 · 브라우저가 나머지를 막았어요.";
+      toast(tip + " 남은 " + restN + "개는 버튼을 누를 때마다 이어서 열려요 (주소창에서 팝업을 '항상 허용'하면 한 번에 열려요).",
+        { bad: opened === 0, copy: true, next: { label: "다음 열기 (" + restN + ")", fn: () => openMany(rest) } });
       return;
     }
     toast(opened + "개를 새 탭으로 " + (changed.length ? "열고 " + changed.length + "개를 확인 처리했어요" : "열었어요"), {
