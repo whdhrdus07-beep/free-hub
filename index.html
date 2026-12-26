@@ -246,6 +246,16 @@
   @media (max-width: 560px) { footer .family { font-size: 11px; gap: 2px 8px; } footer .family .ft { display: none; } }
 
   /* 안내 토스트 */
+  /* 2026-12-26: 일괄 열기 막힘 → 팝업 '항상 허용' 안내 창 */
+  .popguide { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; background: rgba(0,0,0,.45); }
+  .popguide[hidden] { display: none; }
+  .popguide .pg { width: min(440px, 100%); padding: 18px 18px 14px; background: var(--surface, #fff); color: var(--ink, #111); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.3); font-size: 14px; line-height: 1.55; }
+  .popguide h3 { margin: 0 0 8px; font-size: 16px; }
+  .popguide ol { margin: 6px 0 10px; padding-left: 20px; }
+  .popguide .pgsub { margin: 10px 0 2px; font-weight: 700; font-size: 13px; }
+  .popguide .pgbtns { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px; flex-wrap: wrap; }
+  .popguide button { padding: 8px 12px; border-radius: 8px; border: 1px solid currentColor; background: none; color: inherit; font: inherit; cursor: pointer; }
+  .popguide button.pri { background: var(--ink, #111); color: var(--surface, #fff); border-color: var(--ink, #111); }
   .toast { position: fixed; left: 50%; bottom: 18px; z-index: 9; display: flex; align-items: center; gap: 12px; max-width: min(560px, calc(100% - 24px)); padding: 10px 14px; font-size: 13px; color: var(--on-red); background: var(--ink); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.28); transform: translateX(-50%); }
   .toast[hidden] { display: none; }
   .toast.bad { color: #fff; background: var(--red); }
@@ -468,6 +478,27 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<div id="popguide" class="popguide" role="dialog" aria-modal="true" aria-labelledby="pgTitle" hidden>
+  <div class="pg">
+    <h3 id="pgTitle">🔓 팝업을 '항상 허용'하면 한 번에 다 열려요</h3>
+    <p style="margin:0">브라우저가 한 번 클릭에 새 탭 1개만 열어 줘서 나머지가 막혔어요. 웹페이지가 허용 창을 직접 띄울 수는 없어서, 아래처럼 한 번만 켜 주세요.</p>
+    <p class="pgsub">PC 크롬 · 엣지</p>
+    <ol>
+      <li>주소창 오른쪽 끝의 <b>팝업 차단 아이콘(🚫 창 모양)</b>을 눌러요. 지금 막 막혔으니 아이콘이 떠 있을 거예요.</li>
+      <li><b>"…의 팝업 및 리디렉션을 항상 허용"</b>을 고르고 <b>완료</b>.</li>
+      <li>아이콘이 안 보이면: 주소창 왼쪽 <b>자물쇠(사이트 정보)</b> → <b>사이트 설정</b> → <b>팝업 및 리디렉션</b> → <b>허용</b>.</li>
+    </ol>
+    <p class="pgsub">아이폰 사파리</p>
+    <ol>
+      <li>설정 앱 → <b>Safari</b> → <b>팝업 차단</b> 끄기. (사파리는 사이트별 허용이 없어요)</li>
+    </ol>
+    <p style="margin:0">허용 전에는 알림의 <b>'다음 열기'</b> 버튼으로 하나씩 이어서 열 수 있어요.</p>
+    <div class="pgbtns">
+      <button type="button" id="pgNever">다시 보지 않기</button>
+      <button type="button" class="pri" id="pgOk">확인</button>
+    </div>
+  </div>
+</div>
 
 <script>
 (() => {
@@ -1348,11 +1379,27 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
       const tip = opened === 0 ? "브라우저가 새 탭을 막았어요." : opened + "개 열었어요 · 브라우저가 나머지를 막았어요.";
       toast(tip + " 남은 " + restN + "개는 버튼을 누를 때마다 이어서 열려요 (주소창에서 팝업을 '항상 허용'하면 한 번에 열려요).",
         { bad: opened === 0, copy: true, next: { label: "다음 열기 (" + restN + ")", fn: () => openMany(rest) } });
+      showPopGuide();
       return;
     }
     toast(opened + "개를 새 탭으로 " + (changed.length ? "열고 " + changed.length + "개를 확인 처리했어요" : "열었어요"), {
       undo: changed.length ? () => { markDone(changed, false); render(); toast("확인 표시를 되돌렸어요"); } : null,
     });
+  }
+
+  // 2026-12-26 사용자 요청: 일괄 열기에서 탭이 막히면 '항상 허용' 켜는 법을 바로 보여줘요 (다시 보지 않기 전까지, 세션당 1번)
+  const K_POPGUIDE = "fih.popguide_off";
+  let popGuideShown = false;
+  function showPopGuide() {
+    if (popGuideShown || store.get(K_POPGUIDE, false) === true) return;
+    popGuideShown = true;
+    const el = $("#popguide");
+    if (!el) return;
+    el.hidden = false;
+    const close = () => { el.hidden = true; };
+    $("#pgOk").onclick = close;
+    $("#pgNever").onclick = () => { store.set(K_POPGUIDE, true); close(); };
+    el.onclick = (e) => { if (e.target === el) close(); };
   }
 
   async function copyLinks() {
