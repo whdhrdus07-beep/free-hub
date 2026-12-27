@@ -1,74 +1,6 @@
 {
- "updated": "2026-12-27T21:36:51.028589+09:00",
+ "updated": "2026-12-28T06:51:38.267793+09:00",
  "items": [
-  {
-   "id": "5f2c7ce17f7f",
-   "category": "design",
-   "title": "Pro Authentication – Secure User Auth API",
-   "url": "https://www.codester.com/items/59105/pro-authentication-secure-user-auth-api",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/059/59105/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-27T18:20:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-07T08:52:41.231312+09:00"
-  },
-  {
-   "id": "9947aa2a98b7",
-   "category": "design",
-   "title": "Gas Delivery Boy – WordPress Plugin",
-   "url": "https://www.codester.com/items/58495/gas-delivery-boy-wordpress-plugin",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58495/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-27T18:20:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-07T08:52:41.231312+09:00"
-  },
-  {
-   "id": "34c313fa1e6c",
-   "category": "design",
-   "title": "Email Follow-up Automation - Sales Sequences",
-   "url": "https://www.codester.com/items/58423/email-follow-up-automation-sales-sequences",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/058/58423/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-27T18:20:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-07T08:52:41.231312+09:00"
-  },
-  {
-   "id": "287a4793d02b",
-   "category": "design",
-   "title": "SheetMate – Excel Automation Tool Python",
-   "url": "https://www.codester.com/items/57601/sheetmate-excel-automation-tool-python",
-   "source": "Codester",
-   "deadline": "2026-12-14T00:00:00+09:00",
-   "summary": "",
-   "image": "https://www.codester.com/static/uploads/items/000/057/57601/preview-small.jpg",
-   "tags": [
-    "무료"
-   ],
-   "first_seen": "2026-12-07T08:52:41.231312+09:00",
-   "last_seen": "2026-12-27T18:20:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-07T08:52:41.231312+09:00"
-  },
   {
    "id": "c4d1ac71e09c",
    "category": "design",
@@ -711,7 +643,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -728,7 +660,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -745,7 +677,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -762,7 +694,7 @@
    ],
    "first_seen": "2026-12-21T12:50:13.373054+09:00",
    "addedAt": "2026-12-21T12:50:13.373054+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -784,6 +716,24 @@
    "notified": false
   },
   {
+   "id": "9a6a9494cad8",
+   "category": "game",
+   "title": "Monument Valley 3",
+   "url": "https://store.epicgames.com/ko/p/monument-valley-3-e8f642",
+   "source": "Epic Games",
+   "deadline": "2026-12-29T01:00:00+09:00",
+   "summary": "Monument Valley 3",
+   "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+   "tags": [
+    "Epic",
+    "지금 무료"
+   ],
+   "first_seen": "2026-12-28T06:51:38.267793+09:00",
+   "addedAt": "2026-12-28T06:51:38.267793+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
+   "notified": false
+  },
+  {
    "id": "6d175812f16d",
    "category": "game",
    "title": "Memoria (GOG) Giveaway",
@@ -800,7 +750,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -886,7 +836,7 @@
     "원래 $19.99"
    ],
    "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-12-16T17:21:13.180826+09:00"
   },
@@ -905,7 +855,7 @@
     "원래 $17.49"
    ],
    "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-12-16T17:21:13.180826+09:00"
   },
@@ -924,7 +874,7 @@
     "원래 $9.99"
    ],
    "first_seen": "2026-12-16T17:21:13.180826+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-12-16T17:21:13.180826+09:00"
   },
@@ -944,7 +894,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-11-28T10:01:39.183151+09:00"
   },
@@ -965,7 +915,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -1025,7 +975,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -1045,7 +995,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -1065,7 +1015,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -1085,7 +1035,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -1105,7 +1055,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   },
   {
@@ -1124,7 +1074,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-12-12T18:08:38.574600+09:00"
   },
@@ -2212,7 +2162,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -2233,7 +2183,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -2274,7 +2224,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -2295,7 +2245,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-10-27T07:15:10.713096+09:00"
   },
@@ -2316,7 +2266,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-10-31T06:54:27.269674+09:00"
   },
@@ -2337,7 +2287,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false,
    "addedAt": "2026-11-28T01:03:34.296025+09:00"
   },
@@ -2401,7 +2351,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-27T21:36:51.028589+09:00",
+   "last_seen": "2026-12-28T06:51:38.267793+09:00",
    "notified": false
   }
  ]
