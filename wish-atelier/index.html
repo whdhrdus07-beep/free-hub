@@ -23,7 +23,8 @@ input{flex:1;min-width:140px}
 main{max-width:1200px;margin:auto;padding:16px 18px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .card.love{outline:3px solid var(--red)}.card.ugh{opacity:.55;filter:grayscale(.7)}
-.ph{aspect-ratio:1;background:#ddd center/cover no-repeat;display:block}
+.ph{aspect-ratio:1;background:#ddd;display:block;position:relative;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;display:block}.ph.gone img{display:none}.tag{position:absolute;left:8px;top:8px;background:#16202E;color:#fff;font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;display:none}.ph.gone .tag{display:block}.ph.gone{display:grid;place-items:center}.ph.gone::after{content:'사진 없음';color:#5B6A79;font-size:13px}
+.sync{margin-left:auto}
 .bd{padding:10px;display:flex;flex-direction:column;gap:4px;flex:1}
 .t{font-size:14px;line-height:1.35;font-weight:600}
 .o{font-size:12px;color:var(--muted)}.p{font-size:13px;color:var(--teal);font-weight:600}
@@ -48,6 +49,7 @@ footer{max-width:1200px;margin:auto;padding:0 18px 40px;display:flex;gap:8px;fle
 <select id="yr"><option value="">전체 연도</option></select>
 <input id="q" type="search" placeholder="상품명·옵션 검색">
 <span class="stats" id="st"></span>
+<button class="tab sync" id="sy">☁ 동기화</button>
 </div>
 <main id="g"></main>
 <footer>
@@ -56,13 +58,18 @@ footer{max-width:1200px;margin:auto;padding:0 18px 40px;display:flex;gap:8px;fle
 </footer>
 <script>
 const KEY='wish-atelier-v1';let S=JSON.parse(localStorage.getItem(KEY)||'{}');let F='all',items=[];
-const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
+const EXEC='https://script.google.com/macros/s/AKfycbycBeEfuSastU5Vj52OqKh-ULce6eHFr_Aq9lsMn8lDj_z2cUk8NkFyg3CGiO5yFIjjcg/exec',SITE='wish-atelier',PK='atelier.syncPin';
+let tm;const pin=()=>localStorage.getItem(PK)||'';
+function push(){const p=pin();if(!p)return;clearTimeout(tm);tm=setTimeout(()=>fetch(EXEC,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'set',pin:p,site:SITE,payload:{keys:{[KEY]:JSON.stringify(S)},meta:{savedAt:new Date().toISOString(),from:SITE}}})}).then(r=>r.json()).then(r=>sy(r.ok?'☁ 저장됨':'☁ 저장 실패')).catch(()=>sy('☁ 오프라인')),800)}
+function pull(){const p=pin();if(!p)return Promise.resolve();return fetch(EXEC+'?action=get&site='+SITE+'&pin='+encodeURIComponent(p)).then(r=>r.json()).then(r=>{if(r.ok&&r.payload&&r.payload.keys&&r.payload.keys[KEY]){S={...JSON.parse(r.payload.keys[KEY]),...S};localStorage.setItem(KEY,JSON.stringify(S));sy('☁ 동기화됨')}}).catch(()=>sy('☁ 오프라인'))}
+const sy=t=>document.getElementById('sy').textContent=t;
+const save=()=>{localStorage.setItem(KEY,JSON.stringify(S));push()};
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function draw(){const q=document.getElementById('q').value.trim().toLowerCase(),y=document.getElementById('yr').value;
 const v=items.filter(i=>(F=='all'||(F=='none'?!S[i.id]:S[i.id]==F))&&(!y||i.date.startsWith(y))&&(!q||(i.title+' '+(i.option||'')).toLowerCase().includes(q)));
 const c=Object.values(S);document.getElementById('st').textContent=`${v.length}개 · ❤️ ${c.filter(x=>x=='love').length} · 😩 ${c.filter(x=>x=='ugh').length}`;
-document.getElementById('g').innerHTML=v.map(i=>{const s=S[i.id]||'';const srch='https://ko.aliexpress.com/w/wholesale-'+encodeURIComponent(i.title.replace('…','').trim())+'.html';
-return `<article class="card ${s}"><a class="ph" href="${srch}" target="_blank" rel="noopener" style="background-image:url('${esc(i.img)}')"></a>
+document.getElementById('g').innerHTML=v.map(i=>{const s=S[i.id]||'';
+return `<article class="card ${s}"><div class="ph ${i.thumb?'':'gone'}">${i.thumb?`<img src="${i.thumb}" alt="" loading="lazy" onerror="this.parentNode.classList.add('gone')">`:''}<span class="tag">단종</span></div>
 <div class="bd"><div class="t">${esc(i.title)}</div>${i.option?`<div class="o">${esc(i.option)}</div>`:''}
 <div class="p">${esc(i.price||'')}</div><div class="o">${i.date} · <a class="lk" href="https://www.aliexpress.com/p/order/detail.html?orderId=${i.order}" target="_blank" rel="noopener">주문보기</a></div>
 <div class="row"><button class="btn h ${s=='love'?'on':''}" data-id="${i.id}" data-v="love" aria-label="재구매">❤️</button><button class="btn u ${s=='ugh'?'on':''}" data-id="${i.id}" data-v="ugh" aria-label="블랙리스트">😩</button></div></div></article>`}).join('')}
@@ -71,7 +78,9 @@ document.querySelectorAll('.tab[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.
 document.getElementById('q').oninput=draw;document.getElementById('yr').onchange=draw;
 document.getElementById('ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='wish-atelier-backup.json';a.click()};
 document.getElementById('im').onchange=async e=>{const f=e.target.files[0];if(!f)return;S={...S,...JSON.parse(await f.text())};save();draw()};
-fetch('items.json').then(r=>r.json()).then(d=>{items=d;[...new Set(d.map(i=>i.date.slice(0,4)))].sort().reverse().forEach(y=>document.getElementById('yr').insertAdjacentHTML('beforeend',`<option>${y}</option>`));draw()});
+document.getElementById('sy').onclick=()=>{const p=prompt('아틀리에 동기화 PIN',pin());if(p){localStorage.setItem(PK,p.trim());pull().then(()=>{draw();push()})}};
+Promise.all([fetch('items.json').then(r=>r.json()),pull()]).then(([d])=>d).then(d=>{items=d;[...new Set(d.map(i=>i.date.slice(0,4)))].sort().reverse().forEach(y=>document.getElementById('yr').insertAdjacentHTML('beforeend',`<option>${y}</option>`));draw()});
+
 </script>
 </body>
 </html>
