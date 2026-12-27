@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>위시 아틀리에 · 화니의 알리 구매기록</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E8EDF1;--surface:#fff;--ink:#16202E;--muted:#5B6A79;--line:#CBD4DC;--red:#D0313A;--yellow:#FFD84A;--teal:#137A78;--focus:#1B5FD1;
+--display:"Black Han Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121A24;--surface:#1A2431;--ink:#E8EEF4;--muted:#95A5B5;--line:#2C3A4A;--red:#FF6B70;--teal:#4CC3BF;--focus:#7FB0FF}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body)}
+header{padding:28px 18px 8px;max-width:1200px;margin:auto}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(28px,6vw,48px);margin:0}
+.sub{color:var(--muted);margin:6px 0 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 18px;max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 13px;font:inherit;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input,select{font:inherit;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+input{flex:1;min-width:140px}
+main{max-width:1200px;margin:auto;padding:16px 18px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.love{outline:3px solid var(--red)}.card.ugh{opacity:.55;filter:grayscale(.7)}
+.ph{aspect-ratio:1;background:#ddd center/cover no-repeat;display:block}
+.bd{padding:10px;display:flex;flex-direction:column;gap:4px;flex:1}
+.t{font-size:14px;line-height:1.35;font-weight:600}
+.o{font-size:12px;color:var(--muted)}.p{font-size:13px;color:var(--teal);font-weight:600}
+.row{display:flex;gap:6px;margin-top:auto;padding-top:6px;align-items:center}
+.btn{flex:1;border:1px solid var(--line);background:transparent;border-radius:10px;padding:6px 0;font-size:18px;cursor:pointer}
+.btn.on.h{background:var(--red);border-color:var(--red)}.btn.on.u{background:var(--yellow);border-color:var(--yellow)}
+.lk{font-size:12px;color:var(--focus);text-decoration:none}
+.stats{color:var(--muted);font-size:13px}
+footer{max-width:1200px;margin:auto;padding:0 18px 40px;display:flex;gap:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+<h1>위시 아틀리에</h1>
+<p class="sub">알리익스프레스에서 산 것들. ❤️ 다시 사고 싶은 것, 😩 다신 안 살 것(블랙리스트).</p>
+</header>
+<div class="bar">
+<button class="tab" data-f="all" aria-pressed="true">전체</button>
+<button class="tab" data-f="love">❤️ 재구매</button>
+<button class="tab" data-f="ugh">😩 블랙리스트</button>
+<button class="tab" data-f="none">미분류</button>
+<select id="yr"><option value="">전체 연도</option></select>
+<input id="q" type="search" placeholder="상품명·옵션 검색">
+<span class="stats" id="st"></span>
+</div>
+<main id="g"></main>
+<footer>
+<button class="tab" id="ex">분류 백업 내보내기</button>
+<label class="tab">분류 불러오기<input type="file" id="im" accept=".json" hidden></label>
+</footer>
+<script>
+const KEY='wish-atelier-v1';let S=JSON.parse(localStorage.getItem(KEY)||'{}');let F='all',items=[];
+const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function draw(){const q=document.getElementById('q').value.trim().toLowerCase(),y=document.getElementById('yr').value;
+const v=items.filter(i=>(F=='all'||(F=='none'?!S[i.id]:S[i.id]==F))&&(!y||i.date.startsWith(y))&&(!q||(i.title+' '+(i.option||'')).toLowerCase().includes(q)));
+const c=Object.values(S);document.getElementById('st').textContent=`${v.length}개 · ❤️ ${c.filter(x=>x=='love').length} · 😩 ${c.filter(x=>x=='ugh').length}`;
+document.getElementById('g').innerHTML=v.map(i=>{const s=S[i.id]||'';const srch='https://ko.aliexpress.com/w/wholesale-'+encodeURIComponent(i.title.replace('…','').trim())+'.html';
+return `<article class="card ${s}"><a class="ph" href="${srch}" target="_blank" rel="noopener" style="background-image:url('${esc(i.img)}')"></a>
+<div class="bd"><div class="t">${esc(i.title)}</div>${i.option?`<div class="o">${esc(i.option)}</div>`:''}
+<div class="p">${esc(i.price||'')}</div><div class="o">${i.date} · <a class="lk" href="https://www.aliexpress.com/p/order/detail.html?orderId=${i.order}" target="_blank" rel="noopener">주문보기</a></div>
+<div class="row"><button class="btn h ${s=='love'?'on':''}" data-id="${i.id}" data-v="love" aria-label="재구매">❤️</button><button class="btn u ${s=='ugh'?'on':''}" data-id="${i.id}" data-v="ugh" aria-label="블랙리스트">😩</button></div></div></article>`}).join('')}
+document.getElementById('g').addEventListener('click',e=>{const b=e.target.closest('.btn');if(!b)return;const id=b.dataset.id,val=b.dataset.v;S[id]==val?delete S[id]:S[id]=val;save();draw()});
+document.querySelectorAll('.tab[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;document.querySelectorAll('.tab[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==t));draw()});
+document.getElementById('q').oninput=draw;document.getElementById('yr').onchange=draw;
+document.getElementById('ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='wish-atelier-backup.json';a.click()};
+document.getElementById('im').onchange=async e=>{const f=e.target.files[0];if(!f)return;S={...S,...JSON.parse(await f.text())};save();draw()};
+fetch('items.json').then(r=>r.json()).then(d=>{items=d;[...new Set(d.map(i=>i.date.slice(0,4)))].sort().reverse().forEach(y=>document.getElementById('yr').insertAdjacentHTML('beforeend',`<option>${y}</option>`));draw()});
+</script>
+</body>
+</html>
