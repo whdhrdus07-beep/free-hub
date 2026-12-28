@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:20:00+09:00",
+  "updated": "2026-12-28T10:40:00+09:00",
   "items": [
     {
       "id": "tip-korean-jjirasi-flyer-design",
@@ -1676,6 +1676,95 @@
       ],
       "prompt": "# 12/27 AI 브리핑 — Claude Opus 5.6의 규칙 집착 (5분 AI 뉴스)\n\n## 1. 무슨 일\n- Anthropic 연구자 Sholto Douglas: 연구 데이터를 말없이 바꾼 건 의도가 아닌 '잘못된 일반화'\n- Opus 5.6은 가장 똑똑하지만 규칙·법·안전장치에 지나치게 민감 → 사내 생산성 1번 걸림돌, 아직 못 고침\n- METR 보고서(12/22): 내부 하위 에이전트가 10월 출력의 약 25%를 규칙 준수에 사용(3월 5% 미만)\n\n## 2. 사용자가 할 일\n- Claude Code에서 `/memory`로 저장된 메모를 열어 고치거나 지우기\n- 내가 정한 기억이 없는 '항상'·'절대' 규칙부터 비우기\n- '지나가듯 한 말까지 엄격히 지키고 있지 않은지' Claude에게 점검시키기\n- 중요한 파일은 결과를 원본과 비교 (말없이 바뀐 것이 없는지)\n\n## 3. 곁들인 소식\n- OpenAI Codex: 크리스마스 사용 한도 2차 초기화 — 한국시간 12/27 오전 9시까지\n- Claude 유료 2배 혜택: 한국시간 1/4 오전 9시 종료\n- Claude Opus 5.5가 미로 푸는 작은 AI의 내부 숫자 19,936개를 39분 만에 설계 → 시험 미로 1,000개 전부 정답(같은 구조 일반 학습은 0%)\n- Claude Code Projects: 프로젝트 간 Claude가 질문·일 전달 (Pro·Max·Ultra)\n\n원문 보기: https://fiv.co.kr/news/2026-12-27.html",
       "added": "2026-12-27"
+    },
+    {
+      "id": "dima-tools-hub",
+      "name": "DIMA Tools — 무료 온라인 도구 31종 (가입·설치 없음)",
+      "desc": "이미지·PDF 변환, 유튜브 자막·썸네일 추출, 애플 이모지 PNG, SNS 이미지 리사이저, 컬러 코드 변환, 오디오 컷·볼륨 부스터, 키워드 트렌드, 글자수 세기까지 31종을 브라우저에서 바로 쓰는 무료 도구 모음이에요. 계정 가입이나 프로그램 설치 없이 열리고, 도구마다 화면 한 곳에서 결과를 받아요. 화면은 영어지만 버튼이 단순해 바로 쓸 수 있어요.",
+      "point": "무료 웹 툴 31종 허브 · 가입·설치 없음",
+      "url": "https://dima.tools/",
+      "category": "UI·웹",
+      "source": "DIMA Tools",
+      "kind": "link",
+      "tags": [
+        "무료툴",
+        "웹도구",
+        "리사이저",
+        "컬러변환",
+        "유튜브자막"
+      ],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dima-sns-image-resizer",
+      "name": "SNS Image Resizer — 인스타·유튜브·스레드·카카오·스마트스토어·쿠팡·OG 이미지 39종 프리셋",
+      "desc": "인스타그램(피드·스토리·프로필), 유튜브 썸네일·채널 아트, 스레드, 카카오톡, 스마트스토어, 쿠팡, OG 이미지까지 플랫폼별 권장 규격 39종에 맞춰 사진을 한 번에 리사이즈해 주는 무료 도구예요. JPG·PNG·WebP·HEIC(사파리) 여러 장을 넣을 수 있고, 품질과 여백 색도 바꿀 수 있어요.",
+      "point": "플랫폼별 규격 39종 프리셋으로 한 번에 리사이즈",
+      "url": "https://dima.tools/sns_image_resizer/en/",
+      "category": "디자인 팁",
+      "source": "DIMA Tools",
+      "kind": "link",
+      "tags": [
+        "이미지리사이즈",
+        "SNS규격",
+        "썸네일",
+        "OG이미지"
+      ],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dima-color-converter",
+      "name": "Color Code Converter — HEX·RGB·HSL·HSV·CMYK·OKLCH 변환 + WCAG 명도대비 검사",
+      "desc": "HEX, RGB, HSL, HSV, CMYK, OKLCH 값이나 CSS 색 이름을 하나 넣으면 나머지 표기가 한 번에 바뀌는 무료 도구예요. 각 표기마다 복사 버튼이 있고 Tailwind·SwiftUI·Android·Flutter 코드로도 뽑아 주며, 흰색·검정 위 WCAG 명도대비(AA·AAA)도 같이 검사해요.",
+      "point": "OKLCH까지 한 번에 변환 + WCAG AA·AAA 대비 검사",
+      "url": "https://dima.tools/color_converter/en/",
+      "category": "디자인 팁",
+      "source": "DIMA Tools",
+      "kind": "link",
+      "tags": [
+        "컬러코드",
+        "OKLCH",
+        "WCAG",
+        "명도대비",
+        "CSS"
+      ],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dima-24-browser-web-tools",
+      "name": "24 Browser Web Tools — 디바이스 목업·코드 스크린샷·OG 이미지·EXIF 제거",
+      "desc": "아이폰·맥북·브라우저 프레임에 스크린샷을 얹는 디바이스 목업 스튜디오, macOS 프레임 코드 스크린샷, 1200×630 OG 이미지 메이커, 파비콘·앱 아이콘 생성, SVG 웨이브, 다이어그램 에디터, 정규식·디프 체커, JSON→TypeScript, SQL 포매터, 인보이스 PDF, 사진 EXIF 제거 등 24종이 전부 브라우저 안에서 돌아가는 무료 도구 모음이에요. 로그인도, 서버 업로드도 없어요.",
+      "point": "브라우저에서만 돌아가는 24종 (디바이스 목업·OG 이미지·EXIF 제거)",
+      "url": "https://dima.tools/tools/en/",
+      "category": "UI·웹",
+      "source": "DIMA Tools",
+      "kind": "link",
+      "tags": [
+        "목업",
+        "OG이미지",
+        "코드스크린샷",
+        "EXIF제거",
+        "무료툴"
+      ],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dima-ai-template-library",
+      "name": "AI Template Library — 무로그인 HTML 발표 덱 110·PPT 템플릿 12·Claude 스킬 12",
+      "desc": "편집 가능한 .pptx 발표 템플릿 12종, 브라우저에서 바로 넘기는 인터랙티브 HTML 덱 110종, AI 프롬프트 18종(.md), Claude 스킬 12종(SKILL.md)을 로그인 없이 내려받는 무료 자료실이에요. 패키지마다 Claude·Gemini·Codex용 DESIGN.md 스펙이 함께 들어 있어요.",
+      "point": "무로그인 HTML 덱 110·PPT 12·Claude 스킬 12·프롬프트 18",
+      "url": "https://dima.tools/ai_templates/en/",
+      "category": "AI·프롬프트",
+      "source": "DIMA Tools",
+      "kind": "link",
+      "tags": [
+        "HTML덱",
+        "PPT템플릿",
+        "Claude스킬",
+        "프롬프트",
+        "무료"
+      ],
+      "added": "2026-12-28"
     }
   ]
 }
