@@ -92,9 +92,9 @@ function doGet(e) {
 }
 
 /**
- * 확인 상태를 씁니다.
- * 본문(JSON 문자열): { action: "markChecked", rows: [2, 3], checked: true, sheet: "시트1" }
- * checked 가 true 면 H열에 "확인", false 면 빈 값.
+ * 확인 상태를 씁니다. (운영자 PIN/비밀코드 필요 — pinCheck_)
+ * 본문(JSON 문자열): { action: "markChecked", rows: [2, 3], checked: true, sheet: "시트1", pin: "<비밀코드>" }
+ * checked 가 true 면 H열에 "확인", false 면 빈 값. pin 이 비었거나 다르면 pin_not_set / pin_mismatch 를 돌려줘요.
  *
  * 레퍼런스 제보: { action: "addRef", url, memo, category } / { action: "deleteRef", row } / { action: "markRefDone", row }
  */
@@ -108,6 +108,10 @@ function doPost(e) {
     if (action === 'deleteRef') return json(pinChecked_(body, function () { return deleteRef_(body); }));
     if (action === 'markRefDone') return json(pinChecked_(body, function () { return markRefDone_(body); }));
     if (action !== 'markChecked') return json({ ok: false, error: '알 수 없는 action: ' + action });
+
+    // markChecked 도 다른 쓰기(addRef/deleteRef/markRefDone)처럼 비밀코드를 확인해요
+    var badPin = pinCheck_(body.pin);
+    if (badPin) return json(badPin);
 
     var rows = (body.rows || []).map(Number).filter(function (n) { return n > HEADER_ROWS && isFinite(n); });
     if (!rows.length) return json({ ok: false, error: 'rows 가 비어 있어요' });

@@ -361,6 +361,9 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
     del(k) { try { localStorage.removeItem(k); } catch {} },
   };
+  // 운영자 비밀코드 — 무료 허브 🔄 동기화(PIN 인증)에서 저장한 통합 PIN 을 그대로 써요(archive.gs 의 pinCheck_ 검사).
+  const K_SYNC_PIN = "atelier.syncPin";
+  const syncPin = () => { try { return String(localStorage.getItem(K_SYNC_PIN) || "").trim(); } catch { return ""; } };
 
   const sortSaved = () => { const v = store.get(K_SORT, "deadline"); return SORT_VALUES.includes(v) ? v : "deadline"; };
   const state = {
@@ -641,14 +644,14 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
     state.pick.clear();
     render();
     try {
-      const d = await post({ action: "markChecked", rows: want, checked, sheet: SHEET_TAB });
+      const d = await post({ action: "markChecked", rows: want, checked, sheet: SHEET_TAB, pin: syncPin() });
       if (!quiet) toast(checked ? want.length + "개를 확인함으로 옮겼어요" : want.length + "개를 미확인으로 되돌렸어요");
       if (d && d.updated != null && d.updated !== want.length) toast("시트에는 " + d.updated + "개만 반영됐어요. 새로고침해서 확인해 주세요.", true);
       return true;
     } catch (e) {
       // 응답을 못 읽어도 값은 이미 들어갔을 수 있어요. 한 번 더 보내 두고(true/false 를 쓰는 거라 같은 값이면 안전),
       // 시트를 다시 읽어 실제로 들어갔는지 확인해요.
-      try { await postBody({ action: "markChecked", rows: want, checked: checked, sheet: SHEET_TAB }, "no-cors"); } catch {}
+      try { await postBody({ action: "markChecked", rows: want, checked: checked, sheet: SHEET_TAB, pin: syncPin() }, "no-cors"); } catch {}
       const ok = await verify(rows, checked);
       if (ok) { if (!quiet) toast(want.length + "개가 시트에 반영된 걸 확인했어요"); return true; }
       for (const [r, was] of before) { const it = map.get(r); if (it && was != null) it.checked = was; }

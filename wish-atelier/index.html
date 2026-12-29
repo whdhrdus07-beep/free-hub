@@ -64,22 +64,26 @@ function push(){const p=pin();if(!p)return;clearTimeout(tm);tm=setTimeout(()=>fe
 function pull(){const p=pin();if(!p)return Promise.resolve();return fetch(EXEC+'?action=get&site='+SITE+'&pin='+encodeURIComponent(p)).then(r=>r.json()).then(r=>{if(r.ok&&r.payload&&r.payload.keys&&r.payload.keys[KEY]){S={...JSON.parse(r.payload.keys[KEY]),...S};localStorage.setItem(KEY,JSON.stringify(S));sy('☁ 동기화됨')}}).catch(()=>sy('☁ 오프라인'))}
 const sy=t=>document.getElementById('sy').textContent=t;
 const save=()=>{localStorage.setItem(KEY,JSON.stringify(S));push()};
-const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^img\/[a-z0-9_-]+\.jpg$/i.test(String(u||''))?String(u):'';
+const rawOrder=o=>/^\d{10,}$/.test(String(o||''))?String(o):'';
+/* 예전 id(주문번호-해시)로 저장된 ❤️/😩 분류를 새 id(해시)로 한 번만 옮겨요 */
+function migrateS(){let n=0;Object.keys(S).forEach(k=>{const m=/^\d{15,}-([0-9a-f]{6})$/.exec(k);if(m){if(!(m[1] in S))S[m[1]]=S[k];delete S[k];n++}});if(n){localStorage.setItem(KEY,JSON.stringify(S));push()}return n}
 function draw(){const q=document.getElementById('q').value.trim().toLowerCase(),y=document.getElementById('yr').value;
-const v=items.filter(i=>(F=='all'||(F=='none'?!S[i.id]:S[i.id]==F))&&(!y||i.date.startsWith(y))&&(!q||(i.title+' '+(i.option||'')).toLowerCase().includes(q)));
+const v=items.filter(i=>(F=='all'||(F=='none'?!S[i.id]:S[i.id]==F))&&(!y||String(i.date||'').startsWith(y))&&(!q||(String(i.title||'')+' '+(i.option||'')).toLowerCase().includes(q)));
 const c=Object.values(S);document.getElementById('st').textContent=`${v.length}개 · ❤️ ${c.filter(x=>x=='love').length} · 😩 ${c.filter(x=>x=='ugh').length}`;
-document.getElementById('g').innerHTML=v.map(i=>{const s=S[i.id]||'';
-return `<article class="card ${s}"><div class="ph ${i.thumb?'':'gone'}">${i.thumb?`<img src="${i.thumb}" alt="" loading="lazy" onerror="this.parentNode.classList.add('gone')">`:''}<span class="tag">단종</span></div>
+document.getElementById('g').innerHTML=v.map(i=>{const raw=S[i.id],s=(raw==='love'||raw==='ugh')?raw:'';const th=safeUrl(i.thumb);const o=rawOrder(i.order),om=esc(i.order||'');
+return `<article class="card ${s}"><div class="ph ${th?'':'gone'}">${th?`<img src="${esc(th)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('gone')">`:''}<span class="tag">단종</span></div>
 <div class="bd"><div class="t">${esc(i.title)}</div>${i.option?`<div class="o">${esc(i.option)}</div>`:''}
-<div class="p">${esc(i.price||'')}</div><div class="o">${i.date} · <a class="lk" href="https://www.aliexpress.com/p/order/detail.html?orderId=${i.order}" target="_blank" rel="noopener">주문보기</a></div>
-<div class="row"><button class="btn h ${s=='love'?'on':''}" data-id="${i.id}" data-v="love" aria-label="재구매">❤️</button><button class="btn u ${s=='ugh'?'on':''}" data-id="${i.id}" data-v="ugh" aria-label="블랙리스트">😩</button></div></div></article>`}).join('')}
+<div class="p">${esc(i.price||'')}</div><div class="o">${esc(i.date||'')} · ${o?`<a class="lk" href="https://www.aliexpress.com/p/order/detail.html?orderId=${encodeURIComponent(o)}" target="_blank" rel="noopener">주문보기</a>`:(om?`<span>주문번호 ${om}</span>`:'')}</div>
+<div class="row"><button class="btn h ${s=='love'?'on':''}" data-id="${esc(i.id)}" data-v="love" aria-label="재구매">❤️</button><button class="btn u ${s=='ugh'?'on':''}" data-id="${esc(i.id)}" data-v="ugh" aria-label="블랙리스트">😩</button></div></div></article>`}).join('')}
 document.getElementById('g').addEventListener('click',e=>{const b=e.target.closest('.btn');if(!b)return;const id=b.dataset.id,val=b.dataset.v;S[id]==val?delete S[id]:S[id]=val;save();draw()});
 document.querySelectorAll('.tab[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;document.querySelectorAll('.tab[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==t));draw()});
 document.getElementById('q').oninput=draw;document.getElementById('yr').onchange=draw;
 document.getElementById('ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='wish-atelier-backup.json';a.click()};
 document.getElementById('im').onchange=async e=>{const f=e.target.files[0];if(!f)return;S={...S,...JSON.parse(await f.text())};save();draw()};
 document.getElementById('sy').onclick=()=>{const p=prompt('아틀리에 동기화 PIN',pin());if(p){localStorage.setItem(PK,p.trim());pull().then(()=>{draw();push()})}};
-Promise.all([fetch('items.json').then(r=>r.json()),pull()]).then(([d])=>d).then(d=>{items=d;[...new Set(d.map(i=>i.date.slice(0,4)))].sort().reverse().forEach(y=>document.getElementById('yr').insertAdjacentHTML('beforeend',`<option>${y}</option>`));draw()});
+Promise.all([fetch('items.json').then(r=>r.json()),pull()]).then(([d])=>d).then(d=>{items=d;migrateS();[...new Set(d.map(i=>String(i.date||'').slice(0,4)))].sort().reverse().forEach(y=>document.getElementById('yr').insertAdjacentHTML('beforeend',`<option>${esc(y)}</option>`));draw()});
 
 </script>
 </body>
