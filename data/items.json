@@ -1,63 +1,6 @@
 {
- "updated": "2026-12-30T18:52:00+09:00",
+ "updated": "2026-12-30T22:37:14.596739+09:00",
  "items": [
-  {
-   "id": "a97e6a11c64f",
-   "category": "3d",
-   "title": "농구공 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-100",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/6d36987c-b4ea-4bc2-8225-4f3aea6a7f72-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-09T19:45:00+09:00"
-  },
-  {
-   "id": "a92699e3c193",
-   "category": "3d",
-   "title": "축구공 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-99",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/4dea3ee3-6351-40d9-a76e-89a5173dca4a-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-09T19:45:00+09:00"
-  },
-  {
-   "id": "d6b5981c9f1f",
-   "category": "3d",
-   "title": "야구공·야구배트 (Cheonjun Outline · 클립스튜디오)",
-   "url": "https://cheonjun.com/products/cheonjun-store-98",
-   "source": "천준스토어",
-   "deadline": "2026-12-16T17:15:00+09:00",
-   "summary": "12/16 17:15 무료 종료 → 유료 전환 확인(무료 목록에서 빠짐, 전환 개수 17개). 클립스튜디오 외곽선 3D 소품. 무료 파일은 downloads/free-assets/cheonjun/에 받아 둠.",
-   "image": "https://cheonjun.com/api/product-images/9402cb9c-59a2-49a1-8467-4fb442cf8caa-image.jpg",
-   "tags": [
-    "클립스튜디오",
-    "3D 소품",
-    "무료→유료 전환"
-   ],
-   "first_seen": "2026-12-09T19:45:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
-   "notified": false,
-   "addedAt": "2026-12-09T19:45:00+09:00"
-  },
   {
    "id": "f78acb31a2c3",
    "category": "game",
@@ -762,7 +705,7 @@
    ],
    "first_seen": "2026-12-30T08:02:08.354913+09:00",
    "addedAt": "2026-12-30T08:02:08.354913+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -781,7 +724,7 @@
     "정가 $6.99"
    ],
    "first_seen": "2026-11-28T10:01:39.183151+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-11-28T10:01:39.183151+09:00"
   },
@@ -802,7 +745,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -862,7 +805,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -879,7 +822,7 @@
    ],
    "first_seen": "2026-12-28T13:36:38.828441+09:00",
    "addedAt": "2026-12-28T13:36:38.828441+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -896,7 +839,7 @@
    ],
    "first_seen": "2026-12-28T13:36:38.828441+09:00",
    "addedAt": "2026-12-28T13:36:38.828441+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -913,7 +856,7 @@
    ],
    "first_seen": "2026-12-28T13:36:38.828441+09:00",
    "addedAt": "2026-12-28T13:36:38.828441+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -930,7 +873,7 @@
    ],
    "first_seen": "2026-12-28T13:36:38.828441+09:00",
    "addedAt": "2026-12-28T13:36:38.828441+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -941,13 +884,13 @@
    "source": "Creative Market",
    "deadline": "2027-01-05T14:59:59+09:00",
    "summary": "",
-   "image": "https://tint.creativemarket.com/QvW5jF-DCByn5dGWUpfjeWGADXfPKL2i6a2W_5t9XaE/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUwNjQvNTA2NDQvNTA2NDQ0NzQvMS1vLmpwZw?1714363722",
+   "image": "https://tint.creativemarket.com/74IzjFj-XM12BkuQVKlnrke5ULcetFo8D4aiH7Se5NM/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzMzNTcvMzM1NzAvMzM1NzAyNDkvNC1vLmpwZw?1689396049",
    "tags": [
     "이번 주 무료"
    ],
    "first_seen": "2026-12-29T18:20:00+09:00",
    "addedAt": "2026-12-29T18:20:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -958,13 +901,13 @@
    "source": "Creative Market",
    "deadline": "2027-01-05T14:59:59+09:00",
    "summary": "",
-   "image": "https://tint.creativemarket.com/AcyboA5mtiPN50A7jSqBBdHxl7TZ_Ah2p6gbdfXbW_4/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNTQvNTE1NDYvNTE1NDY3MDUvNC1vLmpwZyMxNzI1ODcyMjky?1725872292",
+   "image": "https://tint.creativemarket.com/vbH8Qr-MELYYvIAtgga-R5UCWXCGblcYaWdSd6vqHCI/width:600/height:400/gravity:nowe/rt:fill-down/el:1/czM6Ly9maWxlcy5jcmVhdGl2ZW1hcmtldC5jb20vaW1hZ2VzL3NjcmVlbnNob3RzL3Byb2R1Y3RzLzUxNTQvNTE1NDYvNTE1NDY3MDIvMS1vLmpwZyMxNzI1ODcyMjky?1725872292",
    "tags": [
     "이번 주 무료"
    ],
    "first_seen": "2026-12-29T18:20:00+09:00",
    "addedAt": "2026-12-29T18:20:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -981,7 +924,7 @@
    ],
    "first_seen": "2026-12-29T18:20:00+09:00",
    "addedAt": "2026-12-29T18:20:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -998,7 +941,7 @@
    ],
    "first_seen": "2026-12-29T18:20:00+09:00",
    "addedAt": "2026-12-29T18:20:00+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1018,7 +961,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1038,7 +981,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1058,7 +1001,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1078,7 +1021,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1097,7 +1040,7 @@
     "정가 $2.99"
    ],
    "first_seen": "2026-12-12T18:08:38.574600+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-12-12T18:08:38.574600+09:00"
   },
@@ -1108,17 +1051,16 @@
    "url": "https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3",
    "source": "Fab (Epic Games)",
    "deadline": "2027-01-12T23:59:00+09:00",
-   "summary": "ithappy · 3d-model · 5개 바이옴 애니메이션 동물 100종 + 환경 소품 210종, 데모 씬·아이콘 포함 (상세 페이지 정가 $99.99)",
+   "summary": "ithappy · 3D 모델",
    "image": "https://media.fab.com/image_previews/gallery_images/f2aac058-ea38-4409-8693-938a9d114120/f9917ea5-6276-446d-bb40-de1f4b13f93a.jpg",
    "tags": [
     "기간한정 무료",
-    "3d-model",
-    "동물",
-    "로우폴리"
+    "3D 모델",
+    "원래 $49.99"
    ],
    "first_seen": "2026-12-30T08:02:08.354913+09:00",
    "addedAt": "2026-12-30T08:02:08.354913+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1128,17 +1070,16 @@
    "url": "https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa",
    "source": "Fab (Epic Games)",
    "deadline": "2027-01-12T23:59:00+09:00",
-   "summary": "EzBiomes · 3d-model · 절차적(PCG) 숲 바이옴 생성기 (상세 페이지 정가 $19.99)",
+   "summary": "EzBiomes · 3D 모델",
    "image": "https://media.fab.com/image_previews/gallery_images/895a48af-4658-402a-b937-69166e9be02b/d7639bb9-3696-47c8-9949-3e04f45edee9.jpg",
    "tags": [
     "기간한정 무료",
-    "3d-model",
-    "PCG",
-    "언리얼"
+    "3D 모델",
+    "원래 $13.99"
    ],
    "first_seen": "2026-12-30T08:02:08.354913+09:00",
    "addedAt": "2026-12-30T08:02:08.354913+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -1148,16 +1089,16 @@
    "url": "https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8",
    "source": "Fab (Epic Games)",
    "deadline": "2027-01-12T23:59:00+09:00",
-   "summary": "VFX4GAME · vfx · 모래폭풍·토네이도·모래 이펙트 (상세 페이지 정가 $39.99)",
+   "summary": "VFX4GAME · VFX",
    "image": "https://media.fab.com/image_previews/gallery_images/d5716146-17e0-4b12-945f-5150fdcc8917/73ede84e-97cf-4117-aeb4-591c57567b76.jpg",
    "tags": [
     "기간한정 무료",
-    "vfx",
-    "이펙트"
+    "VFX",
+    "원래 $19.99"
    ],
    "first_seen": "2026-12-30T08:02:08.354913+09:00",
    "addedAt": "2026-12-30T08:02:08.354913+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   },
   {
@@ -2244,7 +2185,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -2265,7 +2206,7 @@
     "정가 $29.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -2306,7 +2247,7 @@
     "정가 $24.99"
    ],
    "first_seen": "2026-10-20T20:01:43.907865+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-10-20T20:01:43.907865+09:00"
   },
@@ -2327,7 +2268,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-27T07:15:10.713096+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-10-27T07:15:10.713096+09:00"
   },
@@ -2348,7 +2289,7 @@
     "정가 $4.99"
    ],
    "first_seen": "2026-10-31T06:54:27.269674+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-10-31T06:54:27.269674+09:00"
   },
@@ -2369,7 +2310,7 @@
     "정가 $0.99"
    ],
    "first_seen": "2026-11-28T01:03:34.296025+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false,
    "addedAt": "2026-11-28T01:03:34.296025+09:00"
   },
@@ -2433,7 +2374,7 @@
    ],
    "first_seen": "2026-12-26T07:26:42.235667+09:00",
    "addedAt": "2026-12-26T07:26:42.235667+09:00",
-   "last_seen": "2026-12-30T18:52:00+09:00",
+   "last_seen": "2026-12-30T22:37:14.596739+09:00",
    "notified": false
   }
  ]
