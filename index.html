@@ -580,7 +580,7 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
 
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} try { window.dispatchEvent(new CustomEvent("fih:store", { detail: { key: k, value: v } })); } catch {} }, /* [fih-key-sync] 로컬 변경 알림 */
   };
   // 저장해 둔 정렬을 읽어요. 값이 없거나 예전 값이면 마감 임박순으로 시작해요.
   const sortSaved = () => { const v = store.get(K_SORT, "deadline"); return SORT_VALUES.includes(v) ? v : "deadline"; };
@@ -1657,6 +1657,22 @@ html.hwani-owner-capable:not(.hwani-owner) #hwaniOwnerBadge:focus-visible{
 
   $("#sort").value = state.sort; // 저장해 둔 정렬을 드롭다운에 먼저 보여줘요
   load();
+
+  /* [fih-key-sync] 실시간 키 동기화 스니펫이 서버 상태를 화면에 바로 반영하는 다리 — 쓰는 함수는 setDoneIds·refresh 둘뿐이에요. */
+  window.__FIH__ = {
+    setDoneIds: (ids) => {
+      const next = new Set((ids || []).map(String).filter((id) => /^[A-Za-z0-9_.:-]{1,64}$/.test(id)));
+      let changed = false;
+      for (const id of [...state.done]) if (!next.has(id)) { state.done.delete(id); changed = true; }
+      for (const id of next) if (!state.done.has(id)) { state.done.add(id); changed = true; }
+      if (changed) {
+        try { localStorage.setItem(K_DONE, JSON.stringify([...state.done])); } catch {}
+        render();
+      }
+      return changed;
+    },
+    refresh: () => render(),
+  };
 })();
 </script>
 <!-- ATELIER_SYNC_WIDGET -->
@@ -1758,8 +1774,10 @@ html.hwani-owner #atelierSyncModal .as-owner-only{display:block !important}
 <script>
 (function(){
   var EXEC_URL = "https://script.google.com/macros/s/AKfycbycBeEfuSastU5Vj52OqKh-ULce6eHFr_Aq9lsMn8lDj_z2cUk8NkFyg3CGiO5yFIjjcg/exec";
+  try { window.__FIH_DEFAULT_EXEC_URL__ = EXEC_URL; } catch (e) {} /* [fih-key-sync] 설정칸 미리 채우기 (이미 공개된 주소) */
   var SITE_KEY = "free-hub";
   var PREFIXES = ["fih."];
+  var FIH_SYNC_LOCAL_ONLY = ["fih.syncApiKey", "fih.syncQueue", "fih.syncMeta"]; // [fih-key-sync] 이 브라우저에만 두는 실시간 동기화 값
   var PIN_KEY = "atelier.syncPin";
   var btn = document.getElementById("atelierSyncBtn");
   var modal = document.getElementById("atelierSyncModal");
@@ -1783,6 +1801,7 @@ html.hwani-owner #atelierSyncModal .as-owner-only{display:block !important}
     for(var i=0; i<localStorage.length; i++){
       var k = localStorage.key(i);
       if(!k) continue;
+      if(FIH_SYNC_LOCAL_ONLY.indexOf(k) >= 0) continue; // [fih-key-sync] 실시간 키·대기열은 아틀리에 동기화에 넣지 않아요
       for(var j=0; j<PREFIXES.length; j++){
         if(k.indexOf(PREFIXES[j]) === 0){
           out[k] = localStorage.getItem(k);
@@ -1855,7 +1874,7 @@ html.hwani-owner #atelierSyncModal .as-owner-only{display:block !important}
     var G_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra.", "ca.", "yt.", "aa.", "ga."];
     var G_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"], ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"],
       ["ca.", "cafe-atelier"], ["yt.", "youtube-atelier"], ["aa.", "archive-atelier"], ["ga.", "gifticon-atelier"]];
-    var G_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "hwani_owner_mode", "ga.vault.v1", "ga.email.v1"]; /* 진짜 기프티콘 보관함·알림 설정은 방문자 코드 동기화에 절대 넣지 않아요 */
+    var G_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "hwani_owner_mode", "ga.vault.v1", "ga.email.v1", "fih.syncApiKey", "fih.syncQueue", "fih.syncMeta"]; /* [fih-key-sync] */ /* 진짜 기프티콘 보관함·알림 설정은 방문자 코드 동기화에 절대 넣지 않아요 */
     var G_SKIP_PREFIX = ["hwani_", "ia.k.", "atelier_sync_"];
     var G_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue", "locked_until"];
 
@@ -2164,7 +2183,7 @@ html.hwani-owner #atelierSyncModal .as-owner-only{display:block !important}
   var MASTER_PREFIXES = ["fih.", "builditHub.", "cutatelier.", "cutAtelier.", "aiAtelier.", "ba.", "fa.", "ia.", "ra.", "ca.", "yt.", "aa.", "ga."];
   var MASTER_LABELS = [["fih.", "free-hub"], ["builditHub.", "buildit-hub"], ["cutatelier.", "cut-atelier"], ["cutAtelier.", "cut-atelier"], ["aiAtelier.", "ai-atelier"], ["ba.", "beauty-atelier"], ["fa.", "font-atelier"], ["ia.", "illustration-atelier"], ["ra.", "review-atelier"],
     ["ca.", "cafe-atelier"], ["yt.", "youtube-atelier"], ["aa.", "archive-atelier"], ["ga.", "gifticon-atelier"]];
-  var MASTER_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until"];
+  var MASTER_SKIP_EXACT = ["atelier.syncPin", "atelier_sync_fail_count", "atelier_sync_locked_until", "fih.syncApiKey", "fih.syncQueue", "fih.syncMeta"]; /* [fih-key-sync] */
   var MASTER_SKIP_PREFIX = ["hwani_", "ia.k."];          /* 본인 모드·피드백·금고 열쇠는 저장하지 않아요 */
   var MASTER_SKIP_TAIL = [".pin", ".outbox", ".cache", ".queue"];
   var MASTER_MAX_CHARS = 45000;                          /* 구글 시트 한 칸 50,000자에서 여유를 둬요 */
@@ -2352,6 +2371,8 @@ html.hwani-owner #atelierSyncModal .as-owner-only{display:block !important}
   /* 피드백·방문자 코드 동기화·배포 확인(ping)은 운영자 PIN 동기화가 아니므로 이 가드가 건드리지 않습니다.
      (방문자 코드 동기화가 성공해도 운영자 모드를 켜지 않고, 3회 오류 잠금에도 막히지 않아요) */
   function isNotSync(url, init){
+    /* [fih-key-sync] API 키 실시간 동기화(fih_*)는 운영자 PIN 동기화가 아니므로 이 가드가 건드리지 않아요 */
+    try{ var _fihB = init && init.body; if(typeof _fihB === "string" && /"action"\s*:\s*"fih_/i.test(_fihB)) return true; }catch(e){}
     return isFeedbackRequest(init) || isGuestRequest(init) || /[?&]action=(ping|guest_load|guest_save)(&|$)/i.test(String(url || ""));
   }
 
@@ -2951,5 +2972,529 @@ html.hwani-owner #atelierSyncModal .as-owner-only{display:block !important}
 })();
 </script>
 <!-- /HWANI_FEEDBACK -->
+<!-- FIH_KEY_SYNC_START -->
+<script id="fih-key-sync">
+/*! free-hub-key-sync-frontend.js — free-hub 실시간 키 동기화 프론트 스니펫 (초안)
+ * ============================================================================
+ *  index.html 맨 끝 </body> 앞에 <script id="fih-key-sync"> 이 내용으로 넣어요.
+ *  (본문 스크립트 패치 4곳은 frontend-patch-notes.md 참고 — apply_frontend_patch.py 가 자동 적용)
+ *
+ *  · 이 파일에는 실제 API 키 · /exec 주소 · PIN · 이메일을 적지 않아요.
+ *  · 사용자가 운영자 모드 🔄 동기화 모달의 '⚡ 실시간 키 동기화' 칸에 한 번 넣으면
+ *    이 브라우저의 localStorage 에만 저장돼요:
+ *        fih.syncExecUrl · fih.syncApiKey · fih.syncQueue · fih.syncMeta
+ *    (fih.syncApiKey · fih.syncQueue · fih.syncMeta 는 아틀리에 동기화 페이로드에서 빼요 — 패치 C)
+ *  · 페이지를 열 때 · 45초마다 · 탭으로 돌아올 때(visibilitychange) · online 일 때 자동 Pull.
+ *  · fih.done(확인함) / fih.cf_visited_YYYY-MM-DD 가 바뀌면 0.8초 묶어서 자동 Push.
+ *  · 서버에 아직 못 보낸 로컬 변경(fih.syncQueue)은 Pull 결과 위에 덧입혀서 안 날아가요.
+ */
+(function () {
+  "use strict";
+  if (window.__FIH_KEY_SYNC__) return;
+
+  var K_URL = "fih.syncExecUrl";
+  var K_KEY = "fih.syncApiKey";
+  var K_QUEUE = "fih.syncQueue";
+  var K_META = "fih.syncMeta";
+  var K_DONE = "fih.done";
+  var K_CF = "fih.cf_visited_";
+
+  var URL_RE = /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]{20,}\/exec$/;
+  var DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+  var ID_RE = /^[A-Za-z0-9_.:-]{1,64}$/;
+
+  var PULL_EVERY_MS = 45000;     /* 45초마다 자동 Pull (30~60초 범위) */
+  var PUSH_DEBOUNCE_MS = 800;    /* 로컬 변경 → 서버 Push 묶음 지연 */
+  var CF_KEEP_DAYS = 7;          /* 앱의 pruneCfVisited 와 같은 7일 */
+  var MAX_IDS = 300;             /* 서버 상한(FIH_MAX_ITEMS=300)과 맞춤 */
+
+  /* ───────── 작은 도우미 ───────── */
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function jGet(k, d) { try { var v = JSON.parse(lsGet(k)); return v == null ? d : v; } catch (e) { return d; } }
+  function jSet(k, v) { lsSet(k, JSON.stringify(v)); }
+  function nowIso() { return new Date().toISOString(); }
+  function arrStr(v) {
+    if (!v || Object.prototype.toString.call(v) !== "[object Array]") return [];
+    var out = [];
+    for (var i = 0; i < v.length; i++) { var s = String(v[i] == null ? "" : v[i]); if (s) out.push(s); }
+    return out;
+  }
+  function isSyncableId(id) { return ID_RE.test(String(id || "")); }
+
+  function kstDate(d) {
+    var t = d || new Date();
+    try {
+      var p = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(t);
+      var g = function (ty) { var f = p.filter(function (x) { return x.type === ty; })[0] || {}; return f.value; };
+      return g("year") + "-" + g("month") + "-" + g("day");
+    } catch (e) {
+      return new Date(t.getTime() + 9 * 36e5).toISOString().slice(0, 10);
+    }
+  }
+  /* ───────── 설정(브라우저에만) ───────── */
+
+  function getCfg() {
+    var url = String(lsGet(K_URL) || "").trim();
+    var key = String(lsGet(K_KEY) || "").trim();
+    var ok = URL_RE.test(url) && key.length >= 8 && key.length <= 128 && !/\s/.test(key);
+    return { url: url, key: key, ok: ok };
+  }
+  function getMeta() { var m = jGet(K_META, {}); return (m && typeof m === "object") ? m : {}; }
+  function setMeta(patch) {
+    var m = getMeta();
+    for (var k in patch) { if (Object.prototype.hasOwnProperty.call(patch, k)) m[k] = patch[k]; }
+    jSet(K_META, m);
+    renderStatus();
+  }
+
+  /* ───────── 확인함 목록·대기열 ───────── */
+
+  function getDoneLocal() {
+    return arrStr(jGet(K_DONE, []));
+  }
+
+  function emptyQueue() { return { markIds: [], unmarkIds: [], markCf: [], t: 0 }; }
+  function loadQueue() {
+    var q = jGet(K_QUEUE, null);
+    var out = emptyQueue();
+    if (q && typeof q === "object") {
+      out.markIds = arrStr(q.markIds).filter(isSyncableId);
+      out.unmarkIds = arrStr(q.unmarkIds).filter(isSyncableId);
+      out.markCf = arrStr(q.markCf).filter(function (d) { return DATE_RE.test(d); });
+      out.t = Number(q.t) || 0;
+    }
+    return out;
+  }
+  function saveQueue(q) { q.t = Date.now(); jSet(K_QUEUE, q); }
+  function queueSize(q) { return q.markIds.length + q.unmarkIds.length + q.markCf.length; }
+
+  function queueMarkDone(ids) {
+    var q = loadQueue();
+    for (var i = 0; i < ids.length; i++) {
+      var id = ids[i];
+      if (!isSyncableId(id)) continue;
+      q.unmarkIds = q.unmarkIds.filter(function (x) { return x !== id; });
+      if (q.markIds.indexOf(id) < 0) q.markIds.push(id);
+    }
+    saveQueue(q);
+  }
+  function queueUnmarkDone(ids) {
+    var q = loadQueue();
+    for (var i = 0; i < ids.length; i++) {
+      var id = ids[i];
+      if (!isSyncableId(id)) continue;
+      q.markIds = q.markIds.filter(function (x) { return x !== id; });
+      if (q.unmarkIds.indexOf(id) < 0) q.unmarkIds.push(id);
+    }
+    saveQueue(q);
+  }
+  function queueMarkCf(date) {
+    var d = String(date || "");
+    if (!DATE_RE.test(d)) return;
+    var q = loadQueue();
+    if (q.markCf.indexOf(d) < 0) q.markCf.push(d);
+    saveQueue(q);
+  }
+
+  /* ───────── 로컬 변경 감지 (index.html store.set 패치가 쏘는 fih:store 이벤트) ───────── */
+
+  var lastDone = null;
+  var applyingRemote = false;
+
+  function snapshotDone() {
+    var s = {};
+    getDoneLocal().forEach(function (id) { if (isSyncableId(id)) s[id] = 1; });
+    lastDone = s;
+  }
+  function onStoreEvent(e) {
+    if (applyingRemote) return;
+    var d = (e && e.detail) || {};
+    var key = String(d.key || "");
+    if (key === K_DONE) {
+      var nowObj = {};
+      var list = arrStr(d.value);
+      for (var i = 0; i < list.length; i++) { if (isSyncableId(list[i])) nowObj[list[i]] = 1; }
+      var added = [], removed = [];
+      if (lastDone) {
+        for (var id in nowObj) { if (Object.prototype.hasOwnProperty.call(nowObj, id) && !lastDone[id]) added.push(id); }
+        for (var old in lastDone) { if (Object.prototype.hasOwnProperty.call(lastDone, old) && !nowObj[old]) removed.push(old); }
+      }
+      lastDone = nowObj;
+      if (added.length) queueMarkDone(added);
+      if (removed.length) queueUnmarkDone(removed);
+      if (added.length || removed.length) schedulePush();
+    } else if (key.indexOf(K_CF) === 0 && d.value === true) {
+      queueMarkCf(key.slice(K_CF.length));
+      schedulePush();
+    }
+  }
+
+  /* ───────── 통신 ───────── */
+
+  var pushing = false, pushAgain = false, pulling = false;
+  var pushTimer = null, pullTimer = null;
+  var stoppedAuth = false;   /* API 키 오류가 나면 사용자가 다시 저장할 때까지 자동 재시도를 멈춤 */
+
+  function apiPost(cfg, body) {
+    return fetch(cfg.url, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(body),
+      redirect: "follow"
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res || typeof res !== "object") throw new Error("응답을 읽지 못했어요.");
+      if (!res.ok) {
+        var err = new Error(res.error || ("오류 (" + (res.code || "unknown") + ")"));
+        err.code = res.code || "";
+        throw err;
+      }
+      return res;
+    });
+  }
+
+  function handleErr(err) {
+    var code = (err && err.code) || "";
+    if (code === "api_key_mismatch" || code === "api_key_locked" || code === "api_key_missing" || code === "api_key_not_configured") {
+      stoppedAuth = true;
+    }
+    setMeta({ lastError: (err && err.message) ? err.message : String(err || "알 수 없는 오류") });
+  }
+
+  function schedulePush() {
+    clearTimeout(pushTimer);
+    pushTimer = setTimeout(function () {
+      push().then(function (did) { if (did) pull(); });
+    }, PUSH_DEBOUNCE_MS);
+  }
+
+  function push() {
+    var cfg = getCfg();
+    if (!cfg.ok || stoppedAuth) return Promise.resolve(false);
+    if (pushing) { pushAgain = true; return Promise.resolve(false); }
+    var q0 = loadQueue();
+    if (!queueSize(q0)) return Promise.resolve(false);
+
+    pushing = true;
+    var sentMarkIds = q0.markIds.slice(0, MAX_IDS);
+    var sentCf = q0.markCf.slice(0, MAX_IDS);
+    var sentUnmarkIds = q0.unmarkIds.slice(0, MAX_IDS);
+    var did = false;
+    var chain = Promise.resolve();
+
+    if (sentMarkIds.length || sentCf.length) {
+      var markBody = { action: "fih_mark", apiKey: cfg.key, status: "checked", source: "user" };
+      if (sentMarkIds.length) markBody.item_ids = sentMarkIds;
+      if (sentCf.length) markBody.cf_visited = sentCf;
+      chain = chain.then(function () { return apiPost(cfg, markBody); }).then(function () {
+        did = true;
+        var q = loadQueue();
+        q.markIds = q.markIds.filter(function (x) { return sentMarkIds.indexOf(x) < 0; });
+        q.markCf = q.markCf.filter(function (x) { return sentCf.indexOf(x) < 0; });
+        saveQueue(q);
+      });
+    }
+    if (sentUnmarkIds.length) {
+      chain = chain.then(function () {
+        return apiPost(cfg, { action: "fih_unmark", apiKey: cfg.key, item_ids: sentUnmarkIds });
+      }).then(function () {
+        did = true;
+        var q = loadQueue();
+        q.unmarkIds = q.unmarkIds.filter(function (x) { return sentUnmarkIds.indexOf(x) < 0; });
+        saveQueue(q);
+      });
+    }
+
+    return chain.then(function () {
+      if (did) setMeta({ lastPushAt: nowIso(), lastError: "" });
+      return did;
+    }).catch(function (err) {
+      handleErr(err);
+      return false;
+    }).then(function (did2) {
+      pushing = false;
+      pushAgain = false;
+      var left = loadQueue();
+      if (queueSize(left) > 0 && !stoppedAuth) schedulePush();
+      return did2;
+    });
+  }
+
+  function pull() {
+    var cfg = getCfg();
+    if (!cfg.ok || stoppedAuth) return Promise.resolve(false);
+    if (pulling) return Promise.resolve(false);
+    pulling = true;
+    return apiPost(cfg, { action: "fih_state_get", apiKey: cfg.key })
+      .then(function (res) {
+        applyRemoteState(res);
+        setMeta({ lastPullAt: nowIso(), serverUpdatedAt: res.updated_at || "", lastError: "" });
+        return true;
+      })
+      .catch(function (err) { handleErr(err); return false; })
+      .then(function (ok) { pulling = false; return ok; });
+  }
+
+  /* ───────── 서버 상태 → 브라우저 ───────── */
+
+  function applyRemoteState(res) {
+    applyingRemote = true;
+    try {
+      var changedAny = false;
+
+      /* 1) Creative Fabrica 확인 날짜: 서버에 있으면 로컬에 채워요 (지우지 않음) */
+      var cfDates = arrStr(res.cf_visited).filter(function (d) { return DATE_RE.test(d); });
+      var cut = kstDate(new Date(Date.now() - CF_KEEP_DAYS * 864e5));
+      var cfChanged = false;
+      for (var i = 0; i < cfDates.length; i++) {
+        var d = cfDates[i];
+        if (d < cut) continue;
+        var k = K_CF + d;
+        if (lsGet(k) !== "true") { lsSet(k, "true"); cfChanged = true; }
+      }
+
+      /* 2) 확인함 목록: 서버가 기준 + 아직 못 보낸 로컬 변경(대기열)을 덧입혀요 */
+      var q = loadQueue();
+      var next = {};
+      arrStr(res.checked_ids).forEach(function (id) { if (isSyncableId(id)) next[id] = 1; });
+      arrStr(res.claimed_ids).forEach(function (id) { if (isSyncableId(id)) next[id] = 1; });
+      q.unmarkIds.forEach(function (id) { delete next[id]; });
+      q.markIds.forEach(function (id) { next[id] = 1; });
+
+      var ids = Object.keys(next);
+      var doneChanged = false;
+      var bridge = window.__FIH__;
+      if (bridge && typeof bridge.setDoneIds === "function") {
+        doneChanged = !!bridge.setDoneIds(ids);
+      } else {
+        var cur = getDoneLocal();
+        var same = cur.length === ids.length;
+        if (same) { for (var c = 0; c < cur.length; c++) { if (!next[cur[c]]) { same = false; break; } } }
+        if (!same) { lsSet(K_DONE, JSON.stringify(ids)); doneChanged = true; }
+      }
+      lastDone = next;
+      if (doneChanged) {
+        if (bridge && typeof bridge.setDoneIds !== "function") { try { location.reload(); } catch (eReload) {} }
+        else if (cfChanged && bridge && typeof bridge.refresh === "function" && !document.hidden) bridge.refresh();
+        changedAny = true;
+      } else if (cfChanged && bridge && typeof bridge.refresh === "function" && !document.hidden) {
+        bridge.refresh();
+        changedAny = true;
+      }
+      return changedAny;
+    } finally {
+      applyingRemote = false;
+    }
+  }
+
+  /* ───────── 첫 연결: 이 브라우저에 이미 쌓인 기록을 서버로 올려요 ───────── */
+
+  function bootstrapIfNeeded() {
+    var cfg = getCfg();
+    if (!cfg.ok) return Promise.resolve(false);
+    var meta = getMeta();
+    if (meta.bootstrappedAt) return Promise.resolve(false);
+
+    var q = loadQueue();
+    getDoneLocal().forEach(function (id) {
+      if (isSyncableId(id) && q.markIds.indexOf(id) < 0 && q.unmarkIds.indexOf(id) < 0) q.markIds.push(id);
+    });
+    var cut = kstDate(new Date(Date.now() - CF_KEEP_DAYS * 864e5));
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k || k.indexOf(K_CF) !== 0) continue;
+        var d = k.slice(K_CF.length);
+        if (DATE_RE.test(d) && d >= cut && lsGet(k) === "true" && q.markCf.indexOf(d) < 0) q.markCf.push(d);
+      }
+    } catch (e) {}
+    saveQueue(q);
+    setMeta({ bootstrappedAt: nowIso() });
+    return Promise.resolve(true);
+  }
+
+  function syncNow(manual) {
+    if (manual) stoppedAuth = false;
+    return bootstrapIfNeeded().then(function () {
+      var q = loadQueue();
+      if (queueSize(q) > 0) return push();
+      return false;
+    }).then(function () { return pull(); });
+  }
+
+  /* ───────── 자동 스케줄 ───────── */
+
+  function startAuto() {
+    if (pullTimer) clearInterval(pullTimer);
+    pullTimer = setInterval(function () { if (!document.hidden) pull(); }, PULL_EVERY_MS);
+  }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) pull(); });
+  window.addEventListener("online", function () { pull(); });
+
+  /* ───────── 설정 패널 (운영자 모드 🔄 동기화 모달 안) ───────── */
+
+  var panelEl = null;
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    if (attrs) { for (var k in attrs) { if (Object.prototype.hasOwnProperty.call(attrs, k)) { if (k === "class") n.className = attrs[k]; else n.setAttribute(k, attrs[k]); } } }
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function fmtTime(iso) {
+    try { return new Date(iso).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" }); } catch (e) { return ""; }
+  }
+
+  function renderStatus() {
+    var st = document.getElementById("fihKsStatus");
+    if (!st) return;
+    var cfg = getCfg();
+    if (!cfg.ok) {
+      st.style.color = "#9aa7ba";
+      st.textContent = "아직 설정 전 — exec 주소와 API 키를 넣고 저장해 주세요.";
+      return;
+    }
+    var m = getMeta();
+    if (m.lastError) {
+      st.style.color = "#ff7b7b";
+      st.textContent = "⚠️ " + m.lastError;
+      return;
+    }
+    var parts = [];
+    if (m.lastPullAt) parts.push("마지막 동기화 " + fmtTime(m.lastPullAt));
+    if (m.serverUpdatedAt) parts.push("서버 기록 " + String(m.serverUpdatedAt).replace("T", " ").slice(0, 16));
+    st.style.color = "#8ee6a8";
+    st.textContent = parts.length ? ("🟢 실시간 동기화 켜짐 · " + parts.join(" · ")) : "🟢 실시간 동기화 켜짐";
+  }
+
+  function prefillPanel() {
+    if (!panelEl) return;
+    var urlEl = document.getElementById("fihKsUrl");
+    var keyEl = document.getElementById("fihKsKey");
+    if (!urlEl || !keyEl) return;
+    if (!urlEl.value) {
+      var saved = lsGet(K_URL) || window.__FIH_DEFAULT_EXEC_URL__ || "";
+      urlEl.value = saved || "";
+    }
+    if (!keyEl.value) keyEl.value = lsGet(K_KEY) || "";
+    renderStatus();
+  }
+
+  function buildPanel() {
+    if (panelEl) return;
+    var host = document.querySelector("#atelierSyncModal .as-owner-only") || document.querySelector("#atelierSyncModal .as-card");
+    if (!host) return;
+    if (document.getElementById("fihKeySyncPanel")) { panelEl = document.getElementById("fihKeySyncPanel"); return; }
+
+    var style = el("style");
+    style.textContent = "#fihKeySyncPanel{margin:2px 0 14px;padding:0 0 12px;border-bottom:1px solid #2b3547}"
+      + "#fihKeySyncPanel .fih-ks-h{font-size:13px;font-weight:800;color:#eef2f7;margin:0 0 6px}"
+      + "#fihKeySyncPanel .fih-ks-badge{font-size:10.5px;font-weight:700;color:#ffd18a;border:1px solid #6b4a1d;border-radius:999px;padding:1px 7px;margin-left:4px;vertical-align:1px}"
+      + "#fihKeySyncPanel .fih-ks-desc{font-size:11.5px;color:#9aa7ba;line-height:1.5;margin:0 0 8px}"
+      + "#fihKeySyncPanel .as-input{width:100%;box-sizing:border-box;margin:0 0 6px}"
+      + "#fihKeySyncPanel .fih-ks-row{display:flex;gap:6px}"
+      + "#fihKeySyncPanel .fih-ks-row .as-btn{margin-top:2px}"
+      + "#fihKeySyncPanel .fih-ks-note{font-size:10.5px;line-height:1.5;color:#77839a;margin:8px 0 0}";
+    document.head.appendChild(style);
+
+    panelEl = el("div", { id: "fihKeySyncPanel", "aria-label": "실시간 키 동기화" });
+    var head = el("div", { class: "fih-ks-h" }, "⚡ 실시간 키 동기화");
+    head.appendChild(el("span", { class: "fih-ks-badge" }, "free-hub 전용 · 운영자 PIN과 분리"));
+    panelEl.appendChild(head);
+    panelEl.appendChild(el("p", { class: "fih-ks-desc" }, "폰·PC·화니가 같은 확인/수령 기록을 즉시 나눠요. exec 주소와 전용 API 키는 이 브라우저에만 저장돼요."));
+    var urlIn = el("input", { id: "fihKsUrl", class: "as-input", type: "url", autocomplete: "off", spellcheck: "false", placeholder: "https://script.google.com/macros/s/…/exec", "aria-label": "실시간 동기화 exec 주소" });
+    var keyIn = el("input", { id: "fihKsKey", class: "as-input", type: "password", autocomplete: "off", spellcheck: "false", placeholder: "전용 API 키 (FREE_HUB_API_KEY)", "aria-label": "실시간 동기화 API 키" });
+    panelEl.appendChild(urlIn);
+    panelEl.appendChild(keyIn);
+
+    var row = el("div", { class: "fih-ks-row" });
+    var saveBtn = el("button", { id: "fihKsSave", class: "as-btn up", type: "button" }, "💾 이 브라우저에 저장");
+    var nowBtn = el("button", { id: "fihKsNow", class: "as-btn down", type: "button" }, "🔄 지금 동기화");
+    row.appendChild(saveBtn);
+    row.appendChild(nowBtn);
+    panelEl.appendChild(row);
+
+    var st = el("div", { id: "fihKsStatus", class: "as-status", role: "status", "aria-live": "polite" });
+    panelEl.appendChild(st);
+    panelEl.appendChild(el("p", { class: "fih-ks-note" }, "※ 키와 주소는 공개 저장소·시트 동기화에 들어가지 않아요. 다른 기기에서는 같은 키를 한 번 더 넣어 주세요."));
+
+    host.insertBefore(panelEl, host.firstChild);
+
+    saveBtn.addEventListener("click", function () {
+      var url = String(urlIn.value || "").trim();
+      var key = String(keyIn.value || "").trim();
+      if (!URL_RE.test(url)) {
+        st.style.color = "#ff7b7b";
+        st.textContent = "exec 주소 형식이 올라요. https://script.google.com/macros/s/…/exec 전체를 붙여 넣어 주세요.";
+        urlIn.focus();
+        return;
+      }
+      if (key.length < 8 || key.length > 128 || /\s/.test(key)) {
+        st.style.color = "#ff7b7b";
+        st.textContent = "API 키가 비었거나 형식이 올라요 (8~128자 · 공백 없음).";
+        keyIn.focus();
+        return;
+      }
+      lsSet(K_URL, url);
+      lsSet(K_KEY, key);
+      stoppedAuth = false;
+      setMeta({ lastError: "" });
+      syncNow(true);
+    });
+
+    nowBtn.addEventListener("click", function () {
+      var url = String(urlIn.value || "").trim();
+      var key = String(keyIn.value || "").trim();
+      if (URL_RE.test(url) && key.length >= 8 && !/\s/.test(key)) {
+        lsSet(K_URL, url);
+        lsSet(K_KEY, key);
+      }
+      syncNow(true);
+    });
+
+    var openBtn = document.getElementById("atelierSyncBtn");
+    if (openBtn) openBtn.addEventListener("click", function () { setTimeout(prefillPanel, 0); });
+  }
+
+  /* ───────── 시작 ───────── */
+
+  function init() {
+    snapshotDone();
+    window.addEventListener("fih:store", onStoreEvent);
+    buildPanel();
+    prefillPanel();
+    renderStatus();
+
+    var cfg = getCfg();
+    if (cfg.ok) {
+      bootstrapIfNeeded().then(function () {
+        var q = loadQueue();
+        if (queueSize(q) > 0) return push().then(function (did) { if (did) return pull(); });
+        return pull();
+      });
+    }
+    startAuto();
+  }
+
+  window.__FIH_KEY_SYNC__ = {
+    pull: pull,
+    push: push,
+    syncNow: syncNow,
+    getCfg: getCfg,
+    getMeta: getMeta,
+    loadQueue: loadQueue,
+    applyRemoteState: applyRemoteState,
+    renderStatus: renderStatus,
+    keys: { K_URL: K_URL, K_KEY: K_KEY, K_QUEUE: K_QUEUE, K_META: K_META, K_DONE: K_DONE, K_CF: K_CF },
+    pullEveryMs: PULL_EVERY_MS
+  };
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+<!-- FIH_KEY_SYNC_END -->
 </body>
 </html>
